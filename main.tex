@@ -1,3 +1,4 @@
+% !TeX program = xelatex
 % !TeX encoding = UTF-8
 % !TeX TXS-program:compile = txs:///latexmk/{-pdf} -xelatex
 % !TeX TXS-program:recompile-bibliography = txs:///latexmk/{} -v
@@ -21,6 +22,9 @@
 
 \begin{document}
 
+% 按参考文献表顺序固定编号，正文 \cite 与原稿 [n] 对应
+\nocite{ref1,ref2,ref3,ref4,ref5,ref6,ref7,ref8,ref9,ref10,ref11,ref12,ref13,ref14,ref15,ref16,ref17,ref18,ref19,ref20,ref21,ref22,ref23,ref24,ref25,ref26,ref27,ref28,ref29,ref30,ref31,ref32,ref33,ref34,ref35,ref36,ref37,ref38,ref39,ref40,ref41,ref42,ref43,ref44,ref45,ref46,ref47,ref48,ref49,ref50,ref51,ref52,ref53,ref54,ref55,ref56,ref57,ref58,ref59,ref60,ref61,ref62,ref63,ref64,ref65,ref66,ref67,ref68,ref69,ref70,ref71,ref72,ref73,ref74,ref75,ref76,ref77,ref78,ref79,ref80,ref81,ref82,ref83,ref84,ref85,ref86,ref87,ref88,ref89,ref90,ref91,ref92,ref93,ref94,ref95,ref96,ref97,ref98,ref99,ref100,ref101,ref102,ref103,ref104,ref105,ref106,ref107,ref108,ref109,ref110,ref111,ref112,ref113,ref114,ref115,ref116,ref117,ref118,ref119,ref120,ref121,ref122,ref123}
+
 %TC:ignore
 
 % 标题页
@@ -28,9 +32,6 @@
 
 % 原创性声明及使用授权书
 \copyrightpage
-% 插入外置原创性声明及使用授权书
-% 此时必须在导言区使用 \usepackage{pdfpages}
-% \copyrightpage[file=scans/sample-copyright-a.pdf]
 
 % 前置部分
 \frontmatter
@@ -44,11 +45,6 @@
 \listoffigures
 % 表格索引
 \listoftables
-% 算法索引
-\listofalgorithms
-
-% 符号对照表
-\input{contents/nomenclature}
 
 %TC:endignore
 
@@ -56,44 +52,34 @@
 \mainmatter
 
 % 正文内容
-\input{contents/intro}
-\input{contents/math_and_citations}
-\input{contents/floats}
-\input{contents/summary}
+\input{contents/chap01.tex}
+\input{contents/chap02.tex}
+\input{contents/chap03.tex}
+\input{contents/chap04.tex}
+\input{contents/chap05.tex}
+\input{contents/chap06.tex}
 
 %TC:ignore
 
 % 参考文献
 \printbibliography[heading=bibintoc]
 
-% 附录
-\appendix
-
-% 附录中图表不加入索引
-\captionsetup{list=no}
-
-% 附录内容
-\input{contents/app_maxwell_equations}
-\input{contents/app_flow_chart}
-
 % 结尾部分
 \backmatter
-
-% 用于盲审的论文需隐去致谢、发表论文、科研成果、简历
 
 % 致谢
 \input{contents/acknowledgements}
 
 % 发表论文及科研成果
-% 盲审论文中，发表论文及科研成果等仅以第几作者注明即可，不要出现作者或他人姓名
 \input{contents/achievements}
 
 % 简历
 \input{contents/resume}
 
-% 学士学位论文要求在最后有一个大摘要，单独编页码
-\input{contents/digest}
-
 %TC:endignore
 
 \end{document}
+
+
+
+
