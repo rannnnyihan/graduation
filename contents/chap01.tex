@@ -39,21 +39,19 @@
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{专用有形控制器产品对比}{Table}
+  \zihao{5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+  \bicaption{专用有形控制器产品对比}{Comparison of dedicated tangible controllers}
   \label{tab:001}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{ccccc}
+  \begin{tabular}{@{}>{\centering\arraybackslash}m{2.15cm}>{\raggedright\arraybackslash}m{2.45cm}>{\raggedright\arraybackslash}m{3.45cm}>{\raggedright\arraybackslash}m{3.15cm}>{\raggedright\arraybackslash}m{3.15cm}@{}}
     \toprule
-     & \textbf{华为 智能MINI Pro (2025)} \includegraphics[width=2.4cm]{fig-001.png} & \textbf{Aqara 触屏旋钮 (2026)} \includegraphics[width=2.4cm]{fig-002.png} & \textbf{Flic Duo (2025)} \includegraphics[width=2.4cm]{fig-003.png} & \textbf{IKEA 滚轮遥控器 (2025)} \includegraphics[width=2.4cm]{fig-004.png} \\
+    \textbf{产品} & \textbf{形态与位置} & \textbf{输入方式} & \textbf{控制能力} & \textbf{局限} \\
     \midrule
-    \textbf{形态与位置} & 无线旋钮，可移动摆放 & 桌面旋钮，固定在手边 & 双按键，可墙面可手持 & 滚轮遥控器，手持使用 \\
-    \textbf{输入方式} & 按键+旋转，灯环震动反馈 & 滑动切换设备，旋钮调节，屏幕显示 & 按压/双击/长按/旋转，声光反馈 & 按键+滚轮，指示点区分设备组 \\
-    \textbf{控制能力} & 场景触发+灯光音量窗帘调节 & 最多18个设备，灯光窗帘空调 & 按键组合控制灯光音乐 & 3组设备，开关调光场景 \\
-    \textbf{局限} & 需专用硬件，设备切换方式有限 & 需看屏幕，仍依赖视觉确认 & 需组合动作，手持会离开原位 & 设备组数量少，反馈弱 \\
+    \includegraphics[width=1.9cm]{fig-001.png}\newline 华为智能 MINI Pro（2025） & 无线旋钮，\newline 可移动摆放 & 按键+旋转，\newline 灯环震动反馈 & 场景触发\newline 灯光、音量\newline 与窗帘调节 & 需专用硬件，\newline 设备切换方式有限 \\
+    \includegraphics[width=1.9cm]{fig-002.png}\newline Aqara 触屏旋钮（2026） & 桌面旋钮，\newline 固定在手边 & 滑动切换设备，\newline 旋钮调节，屏幕显示 & 最多18个设备\newline 灯光、窗帘、空调 & 需看屏幕，\newline 仍依赖视觉确认 \\
+    \includegraphics[width=1.9cm]{fig-003.png}\newline Flic Duo（2025） & 双按键，\newline 可墙面可手持 & 按压、双击、长按、旋转，\newline 声光反馈 & 按键组合控制\newline 灯光、音乐 & 需组合动作，\newline 手持会离开原位 \\
+    \includegraphics[width=1.9cm]{fig-004.png}\newline IKEA 滚轮遥控器（2025） & 滚轮遥控器，\newline 手持使用 & 按键+滚轮，\newline 指示点区分设备组 & 3组设备，\newline 开关、调光、场景 & 设备组数量少，\newline 反馈弱 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 这些产品表明，专用有形控制器已经能够支持多种设备与场景操作，并非只能承担简单的开关功能。实体旋钮、按键与触觉反馈能够提供直接的操作入口，但控制功能通常依赖特定硬件及预先建立的操作映射。触屏与旋钮结合的产品可以提高目标选择的可见性和控制范围，却也保留了部分视觉导航过程。不同设计实际上是在实体操作的直接性、目标选择的灵活性、反馈的明确性与配置复杂度之间进行权衡。因此，不能仅根据是否采用实体输入判断交互方式的优劣，还需要考察物理对象、控制动作与数字功能之间的关系如何组织。

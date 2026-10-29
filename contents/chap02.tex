@@ -29,26 +29,65 @@ Fishkin从具身程度、表达方式和物理对象与数字对象的映射关�
 
 表2-1将既有研究所涉及的实体属性和交互方式归纳为六类，说明有形界面设计需要同时回答三个问题：选用什么物理信息、用户通过什么动作表达输入、该输入将影响哪个数字对象或状态。
 
-\begin{table}[!htp]
-  \centering
-  \small
-  \bicaption{\textbf{有形界面的交互方式分类}}{Table}
-  \label{tab:002}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{ccccccc}
-    \toprule
-    \textbf{有形界面类别} & \textbf{交互方式} & \textbf{核心变量} & \textbf{常见动作} & \textbf{适合探索的智能家居控制} & \textbf{主要体验风险} & \textbf{代表性研究来源} \\
-    \midrule
-    物体自身属性 & 形态型 & 形状、尺寸、材质、表面、重量 & 抓握、触摸、按压 & 功能提示、控制入口识别、特定控制器 & 物体原有用途与新增控制冲突；不同用户理解不同 & Ishii \& Ullmer（1997）\cite{ref39}；Hornecker \& Buur（2006）\cite{ref41}；Chamunorwa et al.（2024，2025）\cite{ref52,ref53} \\
-    \multirow{3}{*}{物体状态变化} & 姿态型 & 朝向、角度、倾斜 & 旋转、翻转、倾斜 & 连续调节、模式选择 & 角度与数值对应不清；操作边界不明显 & Fishkin（2004）\cite{ref54}；Monteiro et al.（2023）\cite{ref49}；Chamunorwa et al.（2025）\cite{ref53,ref81} \\
-     & 位移型 & 位置、距离、方向、速度 & 推、拉、滑动、移动 & 参数增减、设备选择、空间导航 & 目标选择和参数调节混淆；移动误差和跟踪丢失 & Hornecker \& Buur（2006）\cite{ref41}；Ye et al.（2024）\cite{ref45}；Schäfer et al.（2024）\cite{ref59} \\
-     & 形变型 & 弯曲、压缩、拉伸、扭转程度 & 挤压、弯折、拉伸 & 连续输入、强度或状态表达 & 施力差异、材料疲劳、输入精度不足 & Chamunorwa et al.（2022）\cite{ref51}；Zhou et al.（2025）\cite{ref78} \\
-    \multirow{2}{*}{物体间关系} & 空间关系型 & 邻近、距离、相对位置、排列 & 靠近、远离、放置、排列 & 目标设备选择、设备分组 & 位置含义依赖视角；家庭空间变化造成歧义 & Ishii \& Ullmer（1997）\cite{ref39}；Underkoffler \& Ishii（1999）\cite{ref76}；Nowak et al.（2024）\cite{ref70}；Rekimoto et al.（2001）\cite{ref75} \\
-     & 组合结构型 & 连接、分离、插入、组合 & 拼接、拆分、插入、重组 & 场景联动、设备分组、控制组合 & 结构状态与数字状态不同步；组合规则学习成本高 & Ullmer \& Ishii（2000）\cite{ref40}；Pruszko et al.（2023）\cite{ref47}；Rekimoto et al.（2001）\cite{ref75}；Ullmer et al.（2005）\cite{ref77} \\
-    \bottomrule
-  \end{tabular}
-  }
-\end{table}
+{\zihao{5}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}%
+  \begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.45cm}>{\raggedright\arraybackslash}p{10.7cm}@{}}
+  \bicaption{有形界面的交互方式分类}{Classification of tangible interaction styles}
+  \label{tab:002} \\
+  \toprule
+  \textbf{项目} & \textbf{内容} \\
+  \midrule
+  \endfirsthead
+  \multicolumn{2}{r}{\textbf{续表~\thetable}} \\
+  \toprule
+  \textbf{项目} & \textbf{内容} \\
+  \midrule
+  \endhead
+  \multicolumn{2}{r}{续下页} \\
+  \endfoot
+  \bottomrule
+  \endlastfoot
+  \multicolumn{2}{@{}l}{\textbf{物体自身属性 · 形态型}} \\*
+  核心变量 & 形状、尺寸、材质、表面、重量 \\*
+  常见动作 & 抓握、触摸、按压 \\*
+  适合探索的智能家居控制 & 功能提示、控制入口识别、特定控制器 \\*
+  主要体验风险 & 物体原有用途与新增控制冲突；不同用户理解不同 \\*
+  代表性研究来源 & Ishii \& Ullmer（1997）\cite{ref39}；Hornecker \& Buur（2006）\cite{ref41}；Chamunorwa et al.（2024，2025）\cite{ref52,ref53} \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{物体状态变化 · 姿态型}} \\*
+  核心变量 & 朝向、角度、倾斜 \\*
+  常见动作 & 旋转、翻转、倾斜 \\*
+  适合探索的智能家居控制 & 连续调节、模式选择 \\*
+  主要体验风险 & 角度与数值对应不清；操作边界不明显 \\*
+  代表性研究来源 & Fishkin（2004）\cite{ref54}；Monteiro et al.（2023）\cite{ref49}；Chamunorwa et al.（2025）\cite{ref53,ref81} \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{物体状态变化 · 位移型}} \\*
+  核心变量 & 位置、距离、方向、速度 \\*
+  常见动作 & 推、拉、滑动、移动 \\*
+  适合探索的智能家居控制 & 参数增减、设备选择、空间导航 \\*
+  主要体验风险 & 目标选择和参数调节混淆；移动误差和跟踪丢失 \\*
+  代表性研究来源 & Hornecker \& Buur（2006）\cite{ref41}；Ye et al.（2024）\cite{ref45}；Schäfer et al.（2024）\cite{ref59} \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{物体状态变化 · 形变型}} \\*
+  核心变量 & 弯曲、压缩、拉伸、扭转程度 \\*
+  常见动作 & 挤压、弯折、拉伸 \\*
+  适合探索的智能家居控制 & 连续输入、强度或状态表达 \\*
+  主要体验风险 & 施力差异、材料疲劳、输入精度不足 \\*
+  代表性研究来源 & Chamunorwa et al.（2022）\cite{ref51}；Zhou et al.（2025）\cite{ref78} \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{物体间关系 · 空间关系型}} \\*
+  核心变量 & 邻近、距离、相对位置、排列 \\*
+  常见动作 & 靠近、远离、放置、排列 \\*
+  适合探索的智能家居控制 & 目标设备选择、设备分组 \\*
+  主要体验风险 & 位置含义依赖视角；家庭空间变化造成歧义 \\*
+  代表性研究来源 & Ishii \& Ullmer（1997）\cite{ref39}；Underkoffler \& Ishii（1999）\cite{ref76}；Nowak et al.（2024）\cite{ref70}；Rekimoto et al.（2001）\cite{ref75} \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{物体间关系 · 组合结构型}} \\*
+  核心变量 & 连接、分离、插入、组合 \\*
+  常见动作 & 拼接、拆分、插入、重组 \\*
+  适合探索的智能家居控制 & 场景联动、设备分组、控制组合 \\*
+  主要体验风险 & 结构状态与数字状态不同步；组合规则学习成本高 \\*
+  代表性研究来源 & Ullmer \& Ishii（2000）\cite{ref40}；Pruszko et al.（2023）\cite{ref47}；Rekimoto et al.（2001）\cite{ref75}；Ullmer et al.（2005）\cite{ref77} \\
+\end{longtable}}
 
 六类方式在智能家居中的验证程度并不均衡：形态型和姿态型已有较多日常物体原型研究支持\cite{ref58,ref90}，位移型和形变型主要在材料感知和柔性输入等相邻领域获得证据\cite{ref88,ref89}，空间关系型和组合结构型则更多停留在TUI基础研究中，尚未在家庭设备控制场景下得到充分检验。对居家学习人机交互的综述也显示，实体交互、增强现实与多模态交互是居家场景的三类主要技术路径，其中实体交互在能力发展与学习过程方面具有积极作用\cite{ref110}。
 
@@ -68,21 +107,19 @@ Fishkin从具身程度、表达方式和物理对象与数字对象的映射关�
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{有形交互的输入方式}{Table}
+  \zihao{5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.25}
+  \bicaption{有形交互的输入方式}{Input styles of tangible interaction}
   \label{tab:003}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{ccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{3.35cm}>{\raggedright\arraybackslash}p{3.45cm}>{\raggedright\arraybackslash}p{2.05cm}@{}}
     \toprule
     \textbf{研究路径} & \textbf{典型交互动作} & \textbf{关键设计变量} & \textbf{局限与潜在风险} & \textbf{代表性研究} \\
     \midrule
-    物体属性驱动 & 触摸、推动、移动、握持；刚性与柔性表面输入 & 材质、形状、尺寸、摆放与已有用途；触发阈值、力度或移动范围 & 自然操作不等于稳定识别；普通生活动作可能误触发 & \cite{ref51,ref52,ref53}、\cite{ref59}、\cite{ref81} \\
-    整体运动与组合手势 & 平移、旋转、握持、触碰及其时序组合 & 运动方向、距离、持续时间、动作分段、交互状态 & 动作边界与有意输入难区分；不同物体运动可观察性不一致 & \cite{ref51}、\cite{ref53}、\cite{ref80} \\
-    用户配置与可重定义 & 用户示范的自定义动作、触发条件 & 配置成本、功能可转移性、状态提示 & 配置步骤增加使用负担；用户对映射关系的理解不一致 & \cite{ref49}、\cite{ref82} \\
-    局部几何特征识别 & 基于角点、边缘、表面的微手势 & 几何显著性、可达性、人体工学、歧义控制 & 识别精度依赖视角；局部操作的可发现性较低 & \cite{ref83} \\
+    物体属性驱动 & 触摸、推动、移动、握持；\newline 刚性与柔性表面输入 & 材质、形状、尺寸、\newline 摆放与已有用途；\newline 触发阈值、\newline 力度或移动范围 & 自然操作不等于\newline 稳定识别；\newline 普通生活动作\newline 可能误触发 & \cite{ref51,ref52,ref53}、\newline \cite{ref59}、\cite{ref81} \\
+    整体运动与\newline 组合手势 & 平移、旋转、握持、\newline 触碰及其时序组合 & 运动方向、距离、\newline 持续时间、\newline 动作分段、交互状态 & 动作边界与\newline 有意输入难区分；\newline 不同物体运动\newline 可观察性不一致 & \cite{ref51}、\cite{ref53}、\newline \cite{ref80} \\
+    用户配置与\newline 可重定义 & 用户示范的\newline 自定义动作、\newline 触发条件 & 配置成本、\newline 功能可转移性、\newline 状态提示 & 配置步骤增加\newline 使用负担；\newline 用户对映射关系\newline 的理解不一致 & \cite{ref49}、\cite{ref82} \\
+    局部几何\newline 特征识别 & 基于角点、边缘、\newline 表面的微手势 & 几何显著性、\newline 可达性、人体工学、\newline 歧义控制 & 识别精度依赖视角；\newline 局部操作的\newline 可发现性较低 & \cite{ref83} \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 \textbf{表2-2 日常物体有形交互的研究路径归纳}
@@ -131,24 +168,22 @@ Zaidi等人的研究则从用户日常行为的角度出发，发现智能家居
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{\textbf{跨设备目标选择方式对比}}{Table}
+  \zihao{5}\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.25}
+  \bicaption{跨设备目标选择方式对比}{Comparison of cross-device target selection}
   \label{tab:004}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}p{2.05cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.35cm}>{\centering\arraybackslash}p{1.55cm}@{}}
     \toprule
     \textbf{选择方式} & \textbf{基本原理} & \textbf{硬件依赖} & \textbf{注意力占用} & \textbf{主要局限} & \textbf{代表研究} \\
     \midrule
-    列表式 & 设备名称与图标语义选择 & 手机/中控屏 & 视觉浏览，占用较高 & 设备增多后浏览成本上升，命名不统一 & \cite{ref64} \\
-    语音指向 & 说出设备名称 & 麦克风 & 视觉占用低，语言/听觉占用 & 同名设备或语义模糊时出现目标歧义 & \cite{ref65} \\
-    增强现实 & 摄像场景叠加高亮，注视/点击选中 & 摄像头/AR设备 & 视觉占用中等 & 需视角对齐，遮挡时受限 & \cite{ref66} \\
-    直接指向 & 指向方向与设备方向向量对齐 & UWB手表/单锚点 & 视觉占用低 & 遮挡、多设备邻近时精度下降 & \cite{ref67,ref68} \\
-    触碰选择 & 手机/戒指触碰设备触发 & NFC手机/戒指 & 视觉占用低 & 需物理靠近设备 & \cite{ref69} \\
-    空间映射 & 将操作对象移近设备完成选择 & 定位/视觉识别 & 视觉占用低 & 位置接近、垂直分布或遮挡时精度下降 & \cite{ref70} \\
-    桌面平台 & 桌面位置与虚拟控件触发 & 电容触摸桌面 & 视觉占用中等 & 依赖桌面特定场景，难以覆盖全家 & \cite{ref97} \\
+    列表式 & 设备名称与\newline 图标语义选择 & 手机/中控屏 & 视觉浏览，\newline 占用较高 & 设备增多后，\newline 浏览成本上升，\newline 命名不统一 & \cite{ref64} \\
+    语音指向 & 说出设备名称 & 麦克风 & 视觉占用低，\newline 语言或听觉占用 & 同名设备或\newline 语义模糊时，\newline 出现目标歧义 & \cite{ref65} \\
+    增强现实 & 摄像场景\newline 叠加高亮，\newline 注视或点击选中 & 摄像头/\newline AR设备 & 视觉占用中等 & 需视角对齐，\newline 遮挡时受限 & \cite{ref66} \\
+    直接指向 & 指向方向与\newline 设备方向向量对齐 & UWB手表/\newline 单锚点 & 视觉占用低 & 遮挡、多设备\newline 邻近时精度下降 & \cite{ref67,ref68} \\
+    触碰选择 & 手机或戒指\newline 触碰设备触发 & NFC手机/\newline 戒指 & 视觉占用低 & 需物理靠近设备 & \cite{ref69} \\
+    空间映射 & 将操作对象\newline 移近设备完成选择 & 定位/\newline 视觉识别 & 视觉占用低 & 位置接近、\newline 垂直分布或遮挡时，\newline 精度下降 & \cite{ref70} \\
+    桌面平台 & 桌面位置与\newline 虚拟控件触发 & 电容触摸\newline 桌面 & 视觉占用中等 & 依赖桌面特定场景，\newline 难以覆盖全家 & \cite{ref97} \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 上述方式各有适用条件，但也存在共同局限。列表和语音要求用户在视觉或听觉通道上投入注意力，看屏幕浏览列表或说出设备名称，这些方式可能与当前活动争夺注意力资源，其影响程度受任务类型及使用环境制约。指向类方式虽然摆脱了屏幕，但依赖专用硬件（超宽带模块、摄像头、可穿戴戒指），且在遮挡、多设备邻近时精度下降。无论采用哪种方式，选择后都需要即时反馈，否则用户无法分辨是目标识别错误还是设备本身未响应。总体而言，各类方式在硬件依赖、视觉占用与选择精度之间存在权衡，低视觉占用下的目标选择需要在这三者之间寻求平衡。

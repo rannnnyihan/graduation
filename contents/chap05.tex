@@ -50,24 +50,67 @@
 
 实验过程中，系统推荐依据预设任务节点呈现，设备自动执行由实验者通过绿野仙踪方法控制。即实验者按照实验流程，在相应阶段呈现推荐内容，并控制设备变化至预设状态。随后，被试根据推荐内容决定是否介入设备调节。实验组通过水杯、纸巾盒或眼镜盒等有形控制物选择目标设备并调整参数；对照组则通过手机 App 选择目标设备并进行相同的参数调整。
 
-\begin{table}[!htp]
-  \centering
-  \small
-  \bicaption{实验刺激物与控制条件}{Table}
-  \label{tab:009}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccc}
-    \toprule
-    \textbf{场景阶段} & \textbf{用户行为} & \textbf{系统识别与用户任务} & \textbf{目标设备及设备参数变化} \\
-    \midrule
-    阅读准备 & 坐到电脑前，打开阅读材料；根据系统推荐选择是否开启阅读照明 & \textbf{推荐：开启阅读照明} Label：阅读准备 Object：长方盒体 ObjectState：旋转 Action：旋转选择设备；平移调节参数 ActionRange：旋转至“灯1”对应位置；平移0–60 mm，对应亮度60\%–100\% Trigger：阅读任务开始 & 灯1、灯2、加湿器、窗帘机 灯1：50\% 灯2：关闭 加湿器：中档 窗帘机：100\% \\
-    持续阅读 & 阅读文章并回答阶段性理解题；根据系统推荐选择是否调整湿度 & \textbf{推荐：开启加湿器} Label：持续阅读 Object：长方盒体 ObjectState：握持 Action：旋转切换目标；平移调节档位 ActionRange：旋转至“加湿器”对应位置；平移0–30 mm，分为低／中／高三档 Trigger：预设阅读时间节点 & \textbf{加湿器} 开关：关闭→开启 档位：低→中 \\
-    阅读中段 & 在阅读阶段性停顿时，根据系统推荐选择是否调节窗帘 & \textbf{推荐：调整自然光与室内照明} Label：持续阅读 Object：长方盒体 ObjectState：平移 Action：旋转切换目标；平移调节开合度 ActionRange：旋转依次至“窗帘机”“灯2”对应位置；窗帘平移0–100 mm映射开合度0\%–100\%；灯2平移0–60 mm映射亮度0\%–100\% Trigger：预设阅读阶段节点 & \textbf{窗帘机}：开合度100\%（全开）→50\%（半闭） \textbf{灯2}：关闭→开启；亮度0\%→60\% \\
-    阅读结束 & 完成最后一道题；根据系统推荐确认结束阅读场景 & \textbf{推荐：关闭全部实验设备} Label：阅读结束 Object：长方盒体 ObjectState：离开 Action：旋转选择“结束场景”并确认 ActionRange：离散指令，不进行连续参数调节 Trigger：完成最后一道题并确认结束 & \textbf{灯1、灯2、加湿器、窗帘机} 灯1：关闭 灯2：关闭 加湿器：关闭 窗帘机：关闭（停止运行） \\
-    \bottomrule
-  \end{tabular}
-  }
-\end{table}
+{\zihao{5}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.25}%
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{11.7cm}@{}}
+  \bicaption{实验刺激物与控制条件}{Stimuli and control conditions}
+  \label{tab:009} \\
+  \toprule
+  \textbf{项目} & \textbf{内容} \\
+  \midrule
+  \endfirsthead
+  \multicolumn{2}{r}{\textbf{续表~\thetable}} \\
+  \toprule
+  \textbf{项目} & \textbf{内容} \\
+  \midrule
+  \endhead
+  \multicolumn{2}{r}{续下页} \\
+  \endfoot
+  \bottomrule
+  \endlastfoot
+  \multicolumn{2}{@{}l}{\textbf{阅读准备}} \\*
+  用户行为 & 坐到电脑前，打开阅读材料；根据系统推荐选择是否开启阅读照明 \\*
+  系统推荐 & 开启阅读照明 \\*
+  Label & 阅读准备 \\*
+  Object & 长方盒体 \\*
+  ObjectState & 旋转 \\*
+  Action & 旋转选择设备；平移调节参数 \\*
+  ActionRange & 旋转至“灯1”对应位置；平移0–60\,mm，对应亮度60\%–100\% \\*
+  Trigger & 阅读任务开始 \\*
+  设备及参数 & 灯1、灯2、加湿器、窗帘机。灯1：50\%；灯2：关闭；加湿器：中档；窗帘机：100\% \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{持续阅读}} \\*
+  用户行为 & 阅读文章并回答阶段性理解题；根据系统推荐选择是否调整湿度 \\*
+  系统推荐 & 开启加湿器 \\*
+  Label & 持续阅读 \\*
+  Object & 长方盒体 \\*
+  ObjectState & 握持 \\*
+  Action & 旋转切换目标；平移调节档位 \\*
+  ActionRange & 旋转至“加湿器”对应位置；平移0–30\,mm，分为低／中／高三档 \\*
+  Trigger & 预设阅读时间节点 \\*
+  设备及参数 & 加湿器。开关：关闭→开启；档位：低→中 \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{阅读中段}} \\*
+  用户行为 & 在阅读阶段性停顿时，根据系统推荐选择是否调节窗帘 \\*
+  系统推荐 & 调整自然光与室内照明 \\*
+  Label & 持续阅读 \\*
+  Object & 长方盒体 \\*
+  ObjectState & 平移 \\*
+  Action & 旋转切换目标；平移调节开合度 \\*
+  ActionRange & 旋转依次至“窗帘机”“灯2”对应位置；窗帘平移0–100\,mm，映射开合度0\%–100\%；灯2平移0–60\,mm，映射亮度0\%–100\% \\*
+  Trigger & 预设阅读阶段节点 \\*
+  设备及参数 & 窗帘机：开合度100\%（全开）→50\%（半闭）。灯2：关闭→开启，亮度0\%→60\% \\
+  \midrule
+  \multicolumn{2}{@{}l}{\textbf{阅读结束}} \\*
+  用户行为 & 完成最后一道题；根据系统推荐确认结束阅读场景 \\*
+  系统推荐 & 关闭全部实验设备 \\*
+  Label & 阅读结束 \\*
+  Object & 长方盒体 \\*
+  ObjectState & 离开 \\*
+  Action & 旋转选择“结束场景”并确认 \\*
+  ActionRange & 离散指令，不进行连续参数调节 \\*
+  Trigger & 完成最后一道题并确认结束 \\*
+  设备及参数 & 灯1、灯2、加湿器、窗帘机均关闭；窗帘机停止运行 \\
+\end{longtable}}
 
 在表5-2中，采用元组方式表示场景触发条件。其中，Label表示当前任务场景，State表示场景所处阶段，Trigger表示触发事件；Object表示用户选用的控制物及其形态，Action表示用户执行的动作类型，ActionRange表示动作的有效范围或参数映射区间，Target表示当前控制目标。被试根据推荐内容选择是否介入调节：实验组通过有形控制物选择目标设备并调整参数，对照组则通过手机米家App完成相同的设备选择与参数调整。两组的任务阶段、推荐内容、设备及自动化状态变化保持一致，交互方式分别见表5-2和表5-3。
 
@@ -166,11 +209,10 @@
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{配对样本t检验}{Table}
+  \zihao{-5}\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.15}
+  \bicaption{配对样本t检验}{Paired \textit{t}-test of flow experience}
   \label{tab:010}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}*{2}{>{\centering\arraybackslash}p{1.55cm}}>{\centering\arraybackslash}p{1.05cm}>{\centering\arraybackslash}p{2.25cm}>{\centering\arraybackslash}p{0.95cm}>{\centering\arraybackslash}p{1.2cm}>{\centering\arraybackslash}p{1.15cm}>{\centering\arraybackslash}p{0.9cm}>{\centering\arraybackslash}p{1.05cm}@{}}
     \toprule
     \textbf{指标} & \textbf{GUI M±SD} & \textbf{TUI M±SD} & \textbf{ΔM} & \textbf{95\% CI} & \textbf{t(33)} & \textbf{F(1,33)} & \textbf{Holm p} & \textbf{dz} & \textbf{偏η²} \\
     \midrule
@@ -179,7 +221,6 @@
     活动沉浸度 & 4.41±1.24 & 5.35±1.14 & 0.93 & [0.53, 1.34] & 4.72 & 22.28 & <0.001 & 0.81 & 0.403 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 \begin{figure}[!htp]
@@ -193,11 +234,10 @@
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{配对样本t检验}{Table}
+  \zihao{-5}\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.15}
+  \bicaption{配对样本t检验}{Paired \textit{t}-test of task load}
   \label{tab:011}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}*{2}{>{\centering\arraybackslash}p{1.55cm}}>{\centering\arraybackslash}p{1.05cm}>{\centering\arraybackslash}p{2.25cm}>{\centering\arraybackslash}p{0.95cm}>{\centering\arraybackslash}p{1.2cm}>{\centering\arraybackslash}p{1.15cm}>{\centering\arraybackslash}p{0.9cm}>{\centering\arraybackslash}p{1.05cm}@{}}
     \toprule
     \textbf{指标} & \textbf{GUI M±SD} & \textbf{TUI M±SD} & \textbf{ΔM} & \textbf{95\% CI} & \textbf{t(33)} & \textbf{F(1,33)} & \textbf{Holm p} & \textbf{dz} & \textbf{偏η²} \\
     \midrule
@@ -210,7 +250,6 @@
     挫败感 & 2.53±1.50 & 1.82±0.97 & -0.71 & [-1.12, -0.29] & -3.45 & 11.88 & 0.0078 & -0.59 & 0.265 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 \begin{figure}[!htp]
@@ -224,11 +263,10 @@
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{配对样本t检验}{Table}
+  \zihao{-5}\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.15}
+  \bicaption{配对样本t检验}{Paired \textit{t}-test of user experience}
   \label{tab:012}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}*{2}{>{\centering\arraybackslash}p{1.55cm}}>{\centering\arraybackslash}p{1.05cm}>{\centering\arraybackslash}p{2.25cm}>{\centering\arraybackslash}p{0.95cm}>{\centering\arraybackslash}p{1.2cm}>{\centering\arraybackslash}p{1.15cm}>{\centering\arraybackslash}p{0.9cm}>{\centering\arraybackslash}p{1.05cm}@{}}
     \toprule
     \textbf{指标} & \textbf{GUI M±SD} & \textbf{TUI M±SD} & \textbf{ΔM} & \textbf{95\% CI} & \textbf{t(33)} & \textbf{F(1,33)} & \textbf{Holm p} & \textbf{dz} & \textbf{偏η²} \\
     \midrule
@@ -236,7 +274,6 @@
     享乐质量 & -1.45±1.20 & 2.11±0.74 & +3.56 & [3.10, 4.02] & 15.63 & 244.45 & <0.001 & 2.68 & 0.881 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 \begin{figure}[!htp]
@@ -250,11 +287,10 @@ UEQ-S的配对检验结果显示，TUI条件下实用质量（M＝1.35±1.11 vs 
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{配对样本t检验}{Table}
+  \zihao{-5}\setlength{\tabcolsep}{1.2pt}\renewcommand{\arraystretch}{1.15}
+  \bicaption{配对样本t检验}{Paired \textit{t}-test of technology acceptance}
   \label{tab:013}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}*{2}{>{\centering\arraybackslash}p{1.55cm}}>{\centering\arraybackslash}p{1.05cm}>{\centering\arraybackslash}p{2.25cm}>{\centering\arraybackslash}p{0.95cm}>{\centering\arraybackslash}p{1.2cm}>{\centering\arraybackslash}p{1.15cm}>{\centering\arraybackslash}p{0.9cm}>{\centering\arraybackslash}p{1.05cm}@{}}
     \toprule
     \textbf{指标} & \textbf{GUI M±SD} & \textbf{TUI M±SD} & \textbf{ΔM} & \textbf{95\% CI} & \textbf{t(33)} & \textbf{F(1,33)} & \textbf{Holm p} & \textbf{dz} & \textbf{偏η²} \\
     \midrule
@@ -264,7 +300,6 @@ UEQ-S的配对检验结果显示，TUI条件下实用质量（M＝1.35±1.11 vs 
     使用意愿 & 4.90±1.26 & 5.97±1.11 & +1.07 & [0.55, 1.59] & 4.19 & 17.59 & <0.001 & 0.72 & 0.348 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 \begin{figure}[!htp]
@@ -284,11 +319,10 @@ ETAM的配对检验结果显示，TUI条件下感知有用性（M＝5.70±1.09 v
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{多变量联合效应分析}{Table}
+  \zihao{5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.2}
+  \bicaption{多变量联合效应分析}{Multivariate joint-effect tests}
   \label{tab:014}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{4.5cm}*{4}{>{\centering\arraybackslash}p{1.45cm}}@{}}
     \toprule
     \textbf{联合体验主题} & \textbf{纳入指标} & \textbf{T²} & \textbf{F(3,31)} & \textbf{原始p} & \textbf{Holm p} \\
     \midrule
@@ -296,7 +330,6 @@ ETAM的配对检验结果显示，TUI条件下感知有用性（M＝5.70±1.09 v
     实用性与技术接受 & 实用质量、感知有用性、使用意愿 & 17.79 & 5.571 & 0.00355 & 0.00355 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 配对Hotelling's T²检验结果显示，两组联合均值变化均达到统计显著。静态专注体验与主观负荷组合中，T²＝34.407，F(3,31)＝10.774，Holm校正p＜0.001：TUI相对GUI条件下流畅体验平均升高0.838分、努力程度平均降低0.765分、挫败感平均降低0.706分，三个指标的平均变化向量整体偏离零，方向与单指标配对检验一致。交互实用性与技术接受组合中，T²＝17.790，F(3,31)＝5.571，Holm校正p＝0.0036：实用质量、感知有用性与使用意愿的平均变化分别为＋0.801、＋0.971与＋1.069分，整体评分模式在两条件间存在显著差异，表明TUI的实用体验与接受评价在整体上优于GUI。
@@ -314,23 +347,21 @@ ETAM的配对检验结果显示，TUI条件下感知有用性（M＝5.70±1.09 v
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{两个联合指标组的单项配对变化描述}{Table}
+  \zihao{5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+  \bicaption{两个联合指标组的单项配对变化描述}{Paired changes within the joint indicator groups}
   \label{tab:015}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{ccccc}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.5cm}>{\raggedright\arraybackslash}p{2.3cm}*{2}{>{\centering\arraybackslash}p{1.9cm}}>{\centering\arraybackslash}p{3.8cm}@{}}
     \toprule
-    \textbf{联合主题} & \textbf{指标} & \textbf{平均变化} & \textbf{变化量SD} & \textbf{95\%CI（近似）} \\
+    \textbf{联合主题} & \textbf{指标} & \textbf{平均变化} & \textbf{变化量SD} & \textbf{95\% CI（近似）} \\
     \midrule
-    \multirow{3}{*}{静态专注体验与主观负荷} & 流畅体验 & +0.838 & 1.162 & [+0.448, +1.229] \\
+    \multirow{3}{=}{静态专注体验与主观负荷} & 流畅体验 & +0.838 & 1.162 & [+0.448, +1.229] \\
      & 努力程度 & -0.765 & 1.182 & [-1.162, -0.367] \\
      & 挫败感 & -0.706 & 1.194 & [-1.107, -0.304] \\
-    \multirow{3}{*}{交互实用性与技术接受} & 实用质量 & +0.801 & 1.696 & [+0.231, +1.372] \\
+    \multirow{3}{=}{交互实用性与技术接受} & 实用质量 & +0.801 & 1.696 & [+0.231, +1.372] \\
      & 感知有用性 & +0.971 & 1.724 & [+0.391, +1.550] \\
      & 使用意愿 & +1.069 & 1.486 & [+0.569, +1.568] \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 综合来看，两组联合检验均表明，TUI 与 App-GUI 在上述两类体验指标组合上的整体变化存在统计学差异。这一结果从多变量层面补充了单指标差异分析，进一步呈现了 TUI 在主观活动体验、部分任务负荷及交互接受评价方面的整体优势。
@@ -384,18 +415,16 @@ ETAM的配对检验结果显示，TUI条件下感知有用性（M＝5.70±1.09 v
 
 \begin{table}[!htp]
   \centering
-  \small
-  \bicaption{可用性量表分析}{Table}
+  \zihao{5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+  \bicaption{可用性量表分析}{System Usability Scale summary}
   \label{tab:016}
-  \resizebox{\textwidth}{!}{%
-  \begin{tabular}{cccccccccc}
+  \begin{tabular}{@{}*{8}{>{\centering\arraybackslash}p{1.12cm}}>{\centering\arraybackslash}p{2.9cm}>{\centering\arraybackslash}p{2.05cm}@{}}
     \toprule
-    \textbf{样本量 N} & \textbf{均值 M} & \textbf{标准差 SD} & \textbf{中位数 Mdn} & \textbf{Q1} & \textbf{Q3} & \textbf{最小值} & \textbf{最大值} & \textbf{95\% CI} & \textbf{Cronbach's α} \\
+    \textbf{样本量} & \textbf{均值} & \textbf{标准差} & \textbf{中位数} & \textbf{Q1} & \textbf{Q3} & \textbf{最小值} & \textbf{最大值} & \textbf{95\% CI} & \textbf{Cronbach's $\alpha$} \\
     \midrule
     34 & 72.65 & 17.87 & 73.75 & 67.5 & 85 & 60 & 97.5 & [66.41, 78.88] & 0.884 \\
     \bottomrule
   \end{tabular}
-  }
 \end{table}
 
 由表5-X可知，手机端控制器配置界面的SUS平均得分为72.65分，标准差为17.87分，中位数为73.75分。参考SUS相关研究中常用的68分基准值，该界面的平均得分高于参考水平，表明参与者对配置界面的整体可用性评价较为积极，界面在操作便利性、功能整合及使用体验等方面具有一定的可接受性。
