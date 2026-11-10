@@ -41,38 +41,29 @@
 
 视觉语言模型对每个候选物体分别输出物体名称、形态类别、四项操作条件、场景指示意义及判断依据。Harness要求模型将所有候选物体结果写入同一个objects数组，主要输出字段及其处理方式见表~\ref{tab:harness-config}~。
 
-\begin{table*}[H]
-\centering
-\small
-\caption{候选物体与场景联合判定的 Harness 配置}
-\label{tab:harness-config}
-\begin{tabular}{@{}p{2.1cm}p{1.6cm}p{4.1cm} p{2.1cm}p{1.6cm}p{4.1cm}@{}}
-\toprule
-\multicolumn{3}{c}{候选物体} & \multicolumn{3}{c}{场景} \\
-\cmidrule(lr){1-3}\cmidrule(lr){4-6}
-字段 & 类型及取值 & 含义与本地处理 & 字段 & 类型及取值 & 含义与本地处理 \\
-\midrule
-candidate\_id & 字符串 & 候选区域编号，与裁剪图像及追踪目标对应
-& office\_score & 0--100 整数 & 与办公场景的语义匹配程度 \\
-object\_name & 字符串 & 物体名称，用于状态提示与日志记录
-& viewing\_score & 0--100 整数 & 与观影场景的语义匹配程度 \\
-shape\_class & 枚举 & 长方盒体、纹理圆柱、组合形态或不匹配
-& gaming\_score & 0--100 整数 & 与游戏场景的语义匹配程度 \\
-graspable & 布尔值 & 是否能够单手稳定握持
-& recommended\_scene & 枚举 & 三个闭集标签中得分最高的候选场景 \\
-translatable & 布尔值 & 是否能够在桌面上稳定平移
-& scene\_evidence & 字符串数组 & 支持场景判断的主要物品及组合关系 \\
-rotatable & 布尔值 & 是否能够绕近似竖直轴转动
-& uncertainty & 字符串 & 场景线索不足或候选结果接近时的说明 \\
-observable & 布尔值 & 相应动作是否产生可辨识的视觉变化
-& & & \\
-scene\_cue & 布尔值 & 是否具有当前活动的场景指示意义
-& & & \\
-evidence & 字符串 & 物体属性及角色判断的简要依据
-& & & \\
-\bottomrule
-\end{tabular}
-\end{table*}
+\begin{table}[!htp]
+  \centering
+  \zihao{5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
+  \bicaption{候选物体与场景联合判定的Harness配置}{Harness configuration for joint object and scene judgment}
+  \label{tab:harness-config}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.15cm}>{\raggedright\arraybackslash}p{1.45cm}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}p{1.55cm}>{\raggedright\arraybackslash}p{2.85cm}@{}}
+    \toprule
+    \multicolumn{3}{c}{\textbf{候选物体}} & \multicolumn{3}{c}{\textbf{场景}} \\
+    \cmidrule(lr){1-3}\cmidrule(lr){4-6}
+    \textbf{字段} & \textbf{类型及取值} & \textbf{含义与本地处理} & \textbf{字段} & \textbf{类型及取值} & \textbf{含义与本地处理} \\
+    \midrule
+    candidate\_id & 字符串 & 候选区域编号，与裁剪图像及追踪目标对应 & office\_score & 0--100整数 & 与办公场景的语义匹配程度 \\
+    object\_name & 字符串 & 物体名称，用于状态提示与日志记录 & viewing\_score & 0--100整数 & 与观影场景的语义匹配程度 \\
+    shape\_class & 枚举 & 长方盒体、纹理圆柱、组合形态或不匹配 & gaming\_score & 0--100整数 & 与游戏场景的语义匹配程度 \\
+    graspable & 布尔值 & 是否能够单手稳定握持 & recommended\_scene & 枚举 & 三个闭集标签中得分最高的候选场景 \\
+    translatable & 布尔值 & 是否能够在桌面上稳定平移 & scene\_evidence & 字符串数组 & 支持场景判断的主要物品及组合关系 \\
+    rotatable & 布尔值 & 是否能够绕近似竖直轴转动 & uncertainty & 字符串 & 场景线索不足或候选结果接近时的说明 \\
+    observable & 布尔值 & 相应动作是否产生可辨识的视觉变化 & & & \\
+    scene\_cue & 布尔值 & 是否具有当前活动的场景指示意义 & & & \\
+    evidence & 字符串 & 物体属性及角色判断的简要依据 & & & \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 系统首先校验模型输出的结构化格式、必需字段、数据类型及枚举取值。校验通过后，依据第3.3.4节规定的合取规则判定物体准入结果。仅当候选物体的形态类别与用户预设类型一致，且可握持、可平移、可旋转和可观测四项属性均为真时，该物体才被标记为控制物并进入后续目标追踪。场景线索作为独立属性记录，不参与控制物资质计算。因此，同一候选物体可同时承担控制物与场景线索两种角色；未通过控制物准入但具有活动指示意义的物体，也可仅作为场景线索参与场景判定。
 
