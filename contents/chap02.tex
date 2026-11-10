@@ -107,17 +107,17 @@ Fishkin从具身程度、表达方式和物理对象与数字对象的映射关�
 
 \begin{table}[!htp]
   \centering
-  \zihao{5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.25}
+  \zihao{-5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.25}
   \bicaption{有形交互的输入方式}{Input styles of tangible interaction}
   \label{tab:003}
-  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{3.35cm}>{\raggedright\arraybackslash}p{3.45cm}>{\raggedright\arraybackslash}p{2.05cm}@{}}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.0cm}>{\centering\arraybackslash}p{1.2cm}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.4cm}>{\centering\arraybackslash}p{1.8cm}@{}}
     \toprule
-    \textbf{研究路径} & \textbf{典型交互动作} & \textbf{关键设计变量} & \textbf{局限与潜在风险} & \textbf{代表性研究} \\
+    \textbf{实现路径} & \textbf{输入依据} & \textbf{代表性动作} & \textbf{是否改造物体} & \textbf{主要优势} & \textbf{主要限制} & \textbf{文献依据} \\
     \midrule
-    物体属性驱动 & 触摸、推动、移动、握持；\newline 刚性与柔性表面输入 & 材质、形状、尺寸、\newline 摆放与已有用途；\newline 触发阈值、\newline 力度或移动范围 & 自然操作不等于\newline 稳定识别；\newline 普通生活动作\newline 可能误触发 & \cite{ref51,ref52,ref53}、\newline \cite{ref59}、\cite{ref81} \\
-    整体运动与\newline 组合手势 & 平移、旋转、握持、\newline 触碰及其时序组合 & 运动方向、距离、\newline 持续时间、\newline 动作分段、交互状态 & 动作边界与\newline 有意输入难区分；\newline 不同物体运动\newline 可观察性不一致 & \cite{ref51}、\cite{ref53}、\newline \cite{ref80} \\
-    用户配置与\newline 可重定义 & 用户示范的\newline 自定义动作、\newline 触发条件 & 配置成本、\newline 功能可转移性、\newline 状态提示 & 配置步骤增加\newline 使用负担；\newline 用户对映射关系\newline 的理解不一致 & \cite{ref49}、\cite{ref82} \\
-    局部几何\newline 特征识别 & 基于角点、边缘、\newline 表面的微手势 & 几何显著性、\newline 可达性、人体工学、\newline 歧义控制 & 识别精度依赖视角；\newline 局部操作的\newline 可发现性较低 & \cite{ref83} \\
+    内嵌或附加传感器 & 触摸、压力、形变或惯性信号 & 按压、挤压、倾斜、移动 & 通常需要 & 信号直接，输入边界相对明确 & 增加硬件与配置成本，削弱日常物体的开放性 & \cite{ref51,ref80,ref104} \\
+    外部整体视觉追踪 & 物体轮廓、位置与整体姿态 & 平移、旋转、翻转 & 不需要 & 可利用未经改造的日常物体，支持空间动作 & 易受遮挡、视角和光照影响 & \cite{ref49,ref80,ref82,ref114} \\
+    局部视觉特征识别 & 边缘、角点、表面纹理与局部几何关系 & 局部触碰、微手势、表面操作 & 不需要 & 可在不同物体上复用局部几何特征 & 依赖特征显著性，操作可发现性较弱 & \cite{ref45,ref83} \\
+    用户示范与可重定义 & 用户提供的姿态、轨迹或动作样本 & 自定义姿态与手势 & 视系统而定 & 允许用户建立个性化的动作映射 & 需要示范或训练，映射一致性难以保证 & \cite{ref49,ref98,ref103} \\
     \bottomrule
   \end{tabular}
 \end{table}
