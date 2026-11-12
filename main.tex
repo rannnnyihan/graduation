@@ -62,8 +62,11 @@
 \printbibliography[heading=bibintoc]
 
 % 附录
+\begingroup
+\renewcommand{\cleardoublepage}{\clearpage}
 \appendix
 \input{contents/appendix}
+\endgroup
 
 % 结尾部分
 \backmatter
