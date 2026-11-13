@@ -29,7 +29,7 @@
 
 有形用户界面（Tangible User Interface，TUI）通过物理实体及其操作过程承载数字信息，使用户能够借助触摸、握持、移动和旋转等身体动作参与数字系统控制\cite{ref39,ref40,ref142}。相较于将输入和信息呈现集中在屏幕中的图形用户界面，有形交互能够使物体的形态、位置及运动成为数字状态的组成部分，并利用用户已有的身体经验帮助理解操作\cite{ref41,ref43,ref58}。早期研究通常围绕特定任务设计专用实体，例如利用可移动模块组织信息，或者通过具有明确空间约束的实体操作数字内容\cite{ref75,ref76,ref77}。这类系统具有清晰的物理边界和稳定的输入方式，但物体、动作与功能之间的关系通常在设计阶段预先确定。
 
-在智能家居中，这种思路主要表现为按键、旋钮、触屏面板和场景控制器等专用实体产品。它们通过按压、旋转或滑动完成设备开关、连续参数调节与场景触发，为用户提供区别于手机应用的直接操作入口。相关研究表明，桌面、墙面及软质家居物品均可以被设计为智能设备的控制界面，实体材质、摆放位置与操作方式会共同影响用户对控制功能的理解\cite{ref51,ref97}。目前市场上的实体控制产品进一步扩展了设备数量和操作范围，但仍普遍依赖专用硬件及预先配置的控制关系。表~\ref{tab:001}选取具有代表性的产品，对其形态、输入方式、控制能力和使用限制进行比较。
+在智能家居中，这种思路主要表现为按键、旋钮、触屏面板和场景控制器等专用实体产品。它们通过按压、旋转或滑动完成设备开关、连续参数调节与场景触发，为用户提供区别于手机应用的直接操作入口。相关研究表明，桌面、墙面及软质家居物品均可以被设计为智能设备的控制界面，实体材质、摆放位置与操作方式会共同影响用户对控制功能的理解\cite{ref51,ref97}。目前市场上的实体控制产品进一步扩展了设备数量和操作范围，但仍普遍依赖专用硬件及预先配置的控制关系。表~\ref{tab:001}选取具有代表性的产品，对其形态、输入方式、控制能力和控制媒介与交互特征进行比较。
 
 \begin{table}[H]
   \centering
@@ -38,12 +38,12 @@
   \label{tab:001}
   \begin{tabular}{@{}>{\centering\arraybackslash}m{2.15cm}>{\raggedright\arraybackslash}m{2.45cm}>{\raggedright\arraybackslash}m{3.45cm}>{\raggedright\arraybackslash}m{3.15cm}>{\raggedright\arraybackslash}m{3.15cm}@{}}
     \toprule
-    \textbf{产品} & \textbf{形态与位置} & \textbf{输入方式} & \textbf{控制能力} & \textbf{局限} \\
+    \textbf{产品} & \textbf{形态与位置} & \textbf{输入方式} & \textbf{控制能力} & \textbf{控制媒介与交互特征} \\
     \midrule
-    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-001.png}\newline 华为智能 MINI Pro（2025） & 无线旋钮，\newline 可移动摆放 & 按键+旋转，\newline 灯环震动反馈 & 场景触发\newline 灯光、音量\newline 与窗帘调节 & 需专用硬件，\newline 设备切换方式有限 \\
-    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-002.png}\newline Aqara 触屏旋钮（2026） & 桌面旋钮，\newline 固定在手边 & 滑动切换设备，\newline 旋钮调节，屏幕显示 & 灯光、窗帘、空调\newline 等多设备 & 需看屏幕，\newline 仍依赖视觉确认 \\
-    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-003.png}\newline Flic Duo（2025） & 双按键，\newline 可墙面可手持 & 按压、双击、长按、旋转，\newline 声光反馈 & 按键组合控制\newline 灯光、音乐 & 需组合动作，\newline 手持会离开原位 \\
-    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-004.png}\newline IKEA 滚轮遥控器（2025） & 滚轮遥控器，\newline 手持使用 & 按键+滚轮，\newline 指示点区分设备组 & 开关、调光与场景 & 设备组数量少，\newline 反馈弱 \\
+    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-001.png}\newline 华为智能 MINI Pro（2025） & 无线旋钮，\newline 可移动摆放 & 按键+旋转，\newline 灯环震动反馈 & 场景触发\newline 灯光、音量\newline 与窗帘调节 & 以专用旋钮作为实体输入媒介。 \\
+    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-002.png}\newline Aqara 触屏旋钮（2026） & 桌面旋钮，\newline 固定在手边 & 滑动切换设备，\newline 旋钮调节，屏幕显示 & 灯光、窗帘、空调\newline 等多设备 & 通过旋钮和触屏实现多设备控制与状态反馈。 \\
+    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-003.png}\newline Flic Duo（2025） & 双按键，\newline 可墙面可手持 & 按压、双击、长按、旋转，\newline 声光反馈 & 按键组合控制\newline 灯光、音乐 & 通过专用按键及组合动作执行控制。 \\
+    \includegraphics[width=1.9cm,height=1.4cm,keepaspectratio]{fig-004.png}\newline IKEA 滚轮遥控器（2025） & 滚轮遥控器，\newline 手持使用 & 按键+滚轮，\newline 指示点区分设备组 & 开关、调光与场景 & 通过滚轮与按键操作预设设备或设备组。 \\
     \bottomrule
   \end{tabular}
   \par\vspace{3pt}{\raggedright\zihao{-5}资料来源：华为、Aqara、Flic与IKEA官方产品资料，由作者整理。\par}
