@@ -460,7 +460,7 @@
 
 上述判定由语义约束编排模块统一组织，各组成环节与相应的计算、判定规则如表~\ref{tab:3-harness}~所示。
 
-\begin{table}[!htb]
+\begin{table}[H]
   \centering
   \zihao{5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
   \bicaption{语义约束编排模块的组成与判定依据}{Components and judgment criteria of the semantic constraint orchestration module}
@@ -469,12 +469,12 @@
     \toprule
     \textbf{模块组成} & \textbf{约束类型} & \textbf{主要功能与判定依据} \\
     \midrule
-    输入组织 & 前馈 & 整合桌面图像、用户配置和场景原型，提供判断规则与输出要求 \\
+    输入组织 & 前馈 & 整合桌面图像、用户配置和场景，提供判断规则与输出要求 \\
     结果校验 & 反馈 & 检查模型输出的完整性、合法性及证据一致性 \\
-    控制物准入 & 反馈决策 & 匹配预设形态，依据操作适用性评分与阈值筛选控制物（式\ref{eq:3-min}、\ref{eq:3-geo}） \\
+    控制物准入 & 反馈决策 & 匹配预设形态，依据操作适用性评分筛选控制物（式\ref{eq:3-min}、\ref{eq:3-geo}） \\
     场景识别 & 反馈决策 & 比较桌面物品及空间关系与场景原型的匹配程度（式\ref{eq:3-jaccard}） \\
     记忆管理 & 反馈 & 保存控制物身份，融合当前与历史场景判断（式\ref{eq:3-memory}） \\
-    工作流管理 & 流程控制 & 管理目标追踪、异常重识别及场景更新，生成控制物与设备集合 \\
+    工作流管理 & 流程控制 & 管理目标追踪及场景更新，生成控制物与设备集合 \\
     \bottomrule
   \end{tabular}
 \end{table}
