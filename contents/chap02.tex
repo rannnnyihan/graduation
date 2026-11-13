@@ -95,7 +95,7 @@ Fishkin从具身程度和表达方式两个维度对有形界面进行分类，�
 
 随着家庭设备数量增加，如何快速选择设备并完成调节，成为智能家居交互研究的重要内容。现有研究探索了图形界面、语音指令、空间指向和实体操作等多种目标选择方式。图形界面通过设备列表与图标帮助用户识别目标，但设备数量较多时，界面导航与视觉搜索容易增加操作负担\cite{ref70}；语音交互能够通过设备名称或自然语言指代完成选择，但容易受到设备命名及语义歧义的影响\cite{ref65}；增强现实交互则通过在真实空间中叠加设备标记，帮助用户根据空间位置识别目标\cite{ref66}。这些方式在操作便利性、注意力需求和适用情境方面具有不同特点。
 
-空间指向与实体交互进一步将设备选择融入用户的身体动作。SeleCon利用超宽带技术识别指向方向，并结合空中手势完成设备控制\cite{ref67}；PnPSelect采用单锚点超宽带方案实现设备指向识别，降低了硬件部署需求\cite{ref68}。触碰式交互通过物理接触确定目标设备\cite{ref69}，空间映射则利用用户或控制物与设备的位置关系完成选择\cite{ref70}。针对多设备控制，ActPad将触摸操作与物体摆放结合，在共享桌面空间内支持多个物联网设备的操作\cite{ref97}。此外，家庭智能设备使用研究发现，用户会根据任务、空间位置与操作条件，在实体开关、手机应用和语音助手之间切换\cite{ref37}。相关研究表明，设备选择方式的适用性与家庭空间布局、设备分布及用户当前活动密切相关。表2-3从硬件依赖、注意力占用与适用条件等维度，对上述目标选择方式进行归纳。
+空间指向与实体交互进一步将设备选择融入用户的身体动作。SeleCon利用超宽带技术识别指向方向，并结合空中手势完成设备控制\cite{ref67}；PnPSelect采用单锚点超宽带方案实现设备指向识别，降低了硬件部署需求\cite{ref68}。触碰式交互通过物理接触确定目标设备\cite{ref69}，空间映射则利用用户或控制物与设备的位置关系完成选择\cite{ref70}。针对多设备控制，ActPad将触摸操作与物体摆放结合，在共享桌面空间内支持多个物联网设备的操作\cite{ref97}。此外，家庭智能设备使用研究发现，用户会根据任务、空间位置与操作条件，在实体开关、手机应用和语音助手之间切换\cite{ref37}。相关研究表明，设备选择方式的适用性与家庭空间布局、设备分布及用户当前活动密切相关。表~\ref{tab:004}~从硬件依赖、主要注意需求和使用局限等方面，对不同跨设备目标选择方式进行比较。
 
 \begin{table}[H]
   \centering
@@ -104,15 +104,15 @@ Fishkin从具身程度和表达方式两个维度对有形界面进行分类，�
   \label{tab:004}
   \begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{3.15cm}>{\raggedright\arraybackslash}p{2.05cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.35cm}>{\centering\arraybackslash}p{1.55cm}@{}}
     \toprule
-    \textbf{选择方式} & \textbf{基本原理} & \textbf{硬件依赖} & \textbf{注意力占用} & \textbf{主要局限} & \textbf{代表研究} \\
+    \textbf{选择方式} & \textbf{基本原理} & \textbf{硬件依赖} & \textbf{主要注意需求} & \textbf{主要局限} & \textbf{代表研究} \\
     \midrule
-    列表式 & 设备名称与\newline 图标语义选择 & 手机/中控屏 & 视觉浏览，\newline 占用较高 & 设备增多后，\newline 浏览成本上升，\newline 命名不统一 & \cite{ref70} \\
-    语音指向 & 说出设备名称 & 麦克风 & 视觉占用低，\newline 语言或听觉占用 & 同名设备或\newline 语义模糊时，\newline 出现目标歧义 & \cite{ref65} \\
-    增强现实 & 摄像场景\newline 叠加高亮，\newline 注视或点击选中 & 摄像头/\newline AR设备 & 视觉占用中等 & 需视角对齐，\newline 遮挡时受限 & \cite{ref66} \\
-    直接指向 & 指向方向与\newline 设备方向向量对齐 & UWB手表/\newline 单锚点 & 视觉占用低 & 遮挡、多设备\newline 邻近时精度下降 & \cite{ref67,ref68} \\
-    触碰选择 & 手机或戒指\newline 触碰设备触发 & NFC手机/\newline 戒指 & 视觉占用低 & 需物理靠近设备 & \cite{ref69} \\
-    空间映射 & 将操作对象\newline 移近设备完成选择 & 定位/\newline 视觉识别 & 视觉占用低 & 位置接近、\newline 垂直分布或遮挡时，\newline 精度下降 & \cite{ref70} \\
-    桌面平台 & 桌面位置与\newline 虚拟控件触发 & 电容触摸\newline 桌面 & 视觉占用中等 & 依赖桌面特定场景，\newline 难以覆盖全家 & \cite{ref97} \\
+    列表式 & 设备名称与\newline 图标语义选择 & 手机/中控屏 & 屏幕浏览与目标查找 & 设备增多后，\newline 浏览成本上升，\newline 命名不统一 & \cite{ref70} \\
+    语音指向 & 说出设备名称 & 麦克风 & 语言表达与听觉确认 & 同名设备或\newline 语义模糊时，\newline 出现目标歧义 & \cite{ref65} \\
+    增强现实 & 摄像场景\newline 叠加高亮，\newline 注视或点击选中 & 摄像头/\newline AR设备 & 视觉定位与画面确认 & 需视角对齐，\newline 遮挡时受限 & \cite{ref66} \\
+    直接指向 & 指向方向与\newline 设备方向向量对齐 & UWB手表/\newline 单锚点 & 目标观察与空间对准 & 遮挡、多设备\newline 邻近时精度下降 & \cite{ref67,ref68} \\
+    触碰选择 & 手机或戒指\newline 触碰设备触发 & NFC手机/\newline 戒指 & 近距离目标确认与触碰 & 需物理靠近设备 & \cite{ref69} \\
+    空间映射 & 将操作对象\newline 移近设备完成选择 & 定位/\newline 视觉识别 & 空间位置判断与物体摆放 & 位置接近、\newline 垂直分布或遮挡时，\newline 精度下降 & \cite{ref70} \\
+    桌面平台 & 桌面位置与\newline 虚拟控件触发 & 电容触摸\newline 桌面 & 桌面界面查看与触控 & 依赖桌面特定场景，\newline 难以覆盖全家 & \cite{ref97} \\
     \bottomrule
   \end{tabular}
 \end{table}
