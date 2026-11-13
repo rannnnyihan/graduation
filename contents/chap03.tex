@@ -465,21 +465,18 @@
   \zihao{5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.25}
   \bicaption{语义约束编排模块的组成与判定依据}{Components and judgment criteria of the semantic constraint orchestration module}
   \label{tab:3-harness}
-  \begin{tabular}{@{}>{\centering\arraybackslash}m{2.3cm}>{\centering\arraybackslash}m{1.5cm}>{\raggedright\arraybackslash}m{4.8cm}>{\raggedright\arraybackslash}m{5.6cm}@{}}
+  \begin{tabular}{@{}>{\centering\arraybackslash}m{2.2cm}>{\centering\arraybackslash}m{1.8cm}>{\raggedright\arraybackslash}m{10.2cm}@{}}
     \toprule
-    \textbf{模块组成} & \textbf{约束类型} & \textbf{本研究中的具体内容} & \textbf{计算与判定依据} \\
+    \textbf{模块组成} & \textbf{约束类型} & \textbf{主要功能与判定依据} \\
     \midrule
-    上下文管理 & 前馈 & 组织桌面图像、候选物体区域、用户配置及历史场景信息 & 构建控制物与场景判定的输入上下文 \\
-    知识调用 & 前馈 & 提供候选形态、操作适用性标准、场景原型及否决条件 & 语义等级映射为0、0.5、1，未知状态独立记录 \\
-    输出约束 & 前馈 & 规范物体属性、评价等级、场景线索及视觉依据 & 采用受控标签与结构化字段 \\
-    反馈校验 & 反馈 & 检查输出完整性、标签合法性及证据一致性 & 筛选具有有效依据的语义判断 \\
-    控制物准入 & 反馈决策 & 先进行形态匹配$S$，再由VLM评价$G$、$T$、$R$和$O$ & $Q=\min(G,T,R,O)$；$A=(GTRO)^{1/4}$，结合阈值与否决条件 \\
-    场景识别 & 反馈决策 & 比较桌面物品、共现关系及空间布局与场景原型的符合程度 & 模糊Jaccard相似度，结合证据覆盖与冲突检查 \\
-    记忆管理 & 反馈 & 保存控制物身份与历史场景状态，融合连续判断 & $M_t(c)=(1-\lambda)E_t(c)+\lambda M_{t-1}(c)$ \\
-    工作流管理 & 流程控制 & 管理目标身份绑定、视觉追踪交接、异常重定位与场景更新 & 根据目标及环境变化触发模型，生成集合$P$与$D$ \\
+    输入组织 & 前馈 & 整合桌面图像、用户配置和场景原型，提供判断规则与输出要求 \\
+    结果校验 & 反馈 & 检查模型输出的完整性、合法性及证据一致性 \\
+    控制物准入 & 反馈决策 & 匹配预设形态，依据操作适用性评分与阈值筛选控制物（式\ref{eq:3-min}、\ref{eq:3-geo}） \\
+    场景识别 & 反馈决策 & 比较桌面物品及空间关系与场景原型的匹配程度（式\ref{eq:3-jaccard}） \\
+    记忆管理 & 反馈 & 保存控制物身份，融合当前与历史场景判断（式\ref{eq:3-memory}） \\
+    工作流管理 & 流程控制 & 管理目标追踪、异常重识别及场景更新，生成控制物与设备集合 \\
     \bottomrule
   \end{tabular}
-  \par\vspace{3pt}{\raggedright\zihao{-5}注：$S$表示形态匹配；$G$、$T$、$R$、$O$分别表示握持、平移、旋转及视觉可观测性；$Q$与$A$分别表示最低适用性水平和综合适用性得分。$E_t(c)$表示当前场景匹配得分，$M_t(c)$表示融合后的场景状态得分，$\lambda$为历史状态权重。相关阈值与权重根据系统运行需求设定。\par}
 \end{table}
 
 语义判定主要在交互初始化及环境变化时执行。约束编排模块根据新候选物体出现、控制物持续丢失、桌面组成变化及历史状态有效性管理模型调用。当控制物身份与场景状态保持有效时，系统沿用已有结果，由本地视觉模块持续完成目标追踪与动作识别；当相关条件发生变化时，再重新执行对应的语义分析与状态更新。通过这种工作流组织方式，能够减少重复模型调用，并保持交互过程的连续性。
