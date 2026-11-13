@@ -46,66 +46,68 @@
 
 实验中，HomeCue实体终端放置于桌面环境，上部摄像头模块持续采集控制物与手部动作，系统通过MediaPipe手部关键点检测判定握持与长握状态，借助OpenCV视觉跟踪算法识别物体的旋转与平移动作，并基于MQTT协议与Home Assistant平台实时驱动设备执行。实体终端下部屏幕同步呈现控制物识别、控制激活和当前对象等状态；参与者在iPad上完成阅读与答题任务时，屏幕顶部的悬浮组件同步提示目标切换、参数变化及执行结果。为排除无关物体干扰，控制物固定为两件预先标定的长方盒体（方形水杯与眼镜盒），二者为等效控制媒介，任一件均可控制全部受控设备；为控制场景判断对主实验结果的影响，实验统一采用办公情境，并调用第四章联动测试中已经建立的控制物、场景与设备关系，各阶段的调节提示嵌入在阅读理解的题目中出现。主试不介入物体动作的识别与状态判断，仅当系统已经生成正确控制事件，而目标设备因网络或平台执行异常未在 2 秒内响应时，通过 Home Assistant 补发同一指令。
 
-{\zihao{5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}%
-\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{5.5cm}>{\raggedright\arraybackslash}p{4.2cm}@{}}
-  \bicaption{实验任务阶段、预设推荐与设备参数变化}{Task stages, TUI operations and device-parameter changes}
-  \label{tab:5-1} \\
+\begin{table}[!htp]
+  \centering
+  \zihao{-5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+  \bicaption{实验任务阶段、TUI操作与设备参数变化}{Task stages, TUI operations and device-parameter changes}
+  \label{tab:5-1}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.1cm}>{\raggedright\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{5.3cm}>{\raggedright\arraybackslash}p{3.9cm}@{}}
   \toprule
-  \textbf{场景阶段} & \textbf{用户行为} & \textbf{TUI条件操作} & \textbf{目标设备及设备参数变化} \\
+  \textbf{场景} & \textbf{任务阶段} & \textbf{用户行为} & \textbf{TUI条件操作} & \textbf{目标设备及设备参数变化} \\
   \midrule
-  \endfirsthead
-  \multicolumn{4}{r}{\textbf{续表~\thetable}} \\
-  \toprule
-  \textbf{场景阶段} & \textbf{用户行为} & \textbf{TUI条件操作} & \textbf{目标设备及设备参数变化} \\
+  \multirow{8}{=}{观影\newline 场景} & 观影准备 & 准备观看短视频，开启观影场景 &
+  识别场景：观影\newline
+  识别物体：纹理圆柱\newline
+  Action：旋转；Effect：进入调节状态\newline
+  Action：长握；Effect：开启观影场景 &
+  吊灯：关闭→亮度30\%\newline
+  加湿器：关闭→中档 \\*
+  \cmidrule(l){2-5}
+  & 观影结束 & 结束短视频，关闭观影场景 &
+  识别场景：观影\newline
+  识别物体：纹理圆柱\newline
+  Action：旋转；Effect：进入调节状态\newline
+  Action：长握；Effect：关闭观影场景 &
+  吊灯：亮度30\%→关闭\newline
+  加湿器：中档→关闭 \\
   \midrule
-  \endhead
-  \multicolumn{4}{r}{续下页} \\
-  \endfoot
+  场景\newline 切换 & 活动转换 & 在桌面放置笔，准备开始办公阅读 &
+  检测桌面物品变化\newline
+  识别场景：办公\newline
+  识别物体：长方盒体\newline
+  Effect：更新场景、控制物及可控设备范围 &
+  场景：观影→办公\newline
+  控制物：纹理圆柱→长方盒体\newline
+  设备范围：吊灯、加湿器→台灯、窗帘 \\
+  \midrule
+  \multirow{14}{=}{办公\newline 场景} & 阅读准备 & 打开阅读材料，开启办公场景 &
+  识别场景：办公\newline
+  识别物体：长方盒体\newline
+  Action：旋转；Effect：进入调节状态\newline
+  Action：长握；Effect：开启办公场景 &
+  台灯：关闭→亮度50\%\newline
+  窗帘：关闭→开合度100\% \\*
+  \cmidrule(l){2-5}
+  & 阅读中段 & 阅读文章并回答阶段性理解题；发现桌面照明不足且屏幕反光，依次调节台灯和窗帘 &
+  识别场景：办公\newline
+  识别物体：长方盒体\newline
+  Action：旋转；Effect：切换至台灯\newline
+  Action：平移；Effect：调节台灯亮度\newline
+  Action：旋转；Effect：切换至窗帘\newline
+  Action：平移；Effect：调节窗帘开合度 &
+  台灯：亮度50\%→70\%\newline
+  窗帘：开合度100\%→50\% \\*
+  \cmidrule(l){2-5}
+  & 阅读结束 & 完成阅读和答题任务，关闭办公场景 &
+  识别场景：办公\newline
+  识别物体：长方盒体\newline
+  Action：旋转；Effect：进入调节状态\newline
+  Action：长握；Effect：关闭办公场景 &
+  台灯：亮度70\%→关闭\newline
+  窗帘：开合度50\%→关闭 \\
   \bottomrule
-  \endlastfoot
-  阅读准备 & 准备开始阅读办公，打开场景 &
-  识别场景：办公\newline
-  识别物体：长方盒体\newline
-  Action：旋转；Effect：进入调节状态\newline
-  Action：长握；Effect：开启场景预设 &
-  灯1、灯2、加湿器、窗帘机\newline
-  灯1：亮度50\%\newline
-  灯2：关闭\newline
-  加湿器：中档\newline
-  窗帘机：开合度100\% \\
-  \midrule
-  持续阅读 & 阅读文章并回答阶段性理解题；调节设备 &
-  识别场景：办公\newline
-  识别物体：长方盒体\newline
-  Action：旋转；Effect：进入调节状态\newline
-  Action：旋转；Effect：切换到加湿器\newline
-  Action：平移；Effect：调节 &
-  加湿器\newline
-  档位：中→高 \\
-  \midrule
-  阅读中段 & 阅读文章并回答阶段性理解题；调节设备 &
-  识别场景：办公\newline
-  识别物体：长方盒体\newline
-  Action：旋转；Effect：进入调节状态\newline
-  Action：旋转；Effect：切换到窗帘机\newline
-  Action：平移；Effect：调节\newline
-  Action：旋转；Effect：切换到灯2\newline
-  Action：长握；Effect：开启灯2 &
-  窗帘机、灯2\newline
-  窗帘机：开合度100\%→50\%\newline
-  灯2：亮度0\%→60\% \\
-  \midrule
-  阅读结束 & 完成阅读办公任务；关闭场景 &
-  识别场景：办公\newline
-  识别物体：长方盒体\newline
-  Action：旋转；Effect：进入调节状态\newline
-  Action：长握；Effect：关闭场景预设 &
-  灯1、灯2、加湿器、窗帘机\newline
-  灯1：关闭\newline
-  灯2：关闭\newline
-  加湿器：关闭\newline
-  窗帘机：关闭 \\
-\end{longtable}}
+  \end{tabular}
+\end{table}
 
 表~\ref{tab:5-1}~展示了办公情境下四个任务阶段的用户行为、TUI操作及设备参数变化。表中Action表示执行动作，Effect表示系统响应。TUI条件下，旋转用于激活控制状态并在设备间循环切换，进入调节状态时默认控制整个场景；平移采用相对映射，以握持起始点为基准继承当前参数值，实现连续调节并避免参数跳变；长握用于切换当前控制目标的开关状态，目标为场景预设时按预设开启或关闭场景内全部设备，目标为单台设备时只作用于该设备。App-GUI条件在相同任务节点通过手机应用完成相应的设备选择与参数调整。
 
