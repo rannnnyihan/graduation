@@ -333,36 +333,41 @@
 方案评价采用统一排版的图文材料呈现四种方案，通过控制物、动作规则与目标设备之间的关系示意图，配合简短文字说明操作过程。其中，动作规则规定实体动作与控制功能的对应关系，交互状态机呈现各动作的触发条件及状态转换。研究从前期96名问卷参与者中邀请34名具有智能家居使用经验的用户，依次阅读四组材料，并依据对方案的理解和使用预期完成评价，以比较不同策略的主观接受情况，为后续设计选择提供依据。参与者采用7点李克特量表，从映射理解、交互接受和使用意向三个层面评价各方案，共设置五个题项。映射理解考察物体动作与设备控制结果之间的对应关系是否清晰（Q1）；交互接受涵盖操作方式的自然流畅程度（Q2）、对日常使用中误触的担忧程度（Q3，反向计分），以及对物体原有用途的兼容程度（Q4）；使用意向考察参与者未来采用该方案的意愿（Q5）。五个维度共同反映参与者对方案操作逻辑、日常适用性及使用价值的预期评价。
 
 
-\begin{figure}[!htp]
+四种候选方案的具体评价结果如图~\ref{fig:3-14}和表~\ref{tab:3-4}所示。
+
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.8\textwidth]{fig-3-14.png}
-  \bicaption{交互方案评价框架}{Evaluation framework for the interaction schemes}
-  \label{fig:3-14}
+  \begin{minipage}[c]{0.34\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{fig-3-14.png}
+    \bicaption{交互方案评价框架}{Evaluation framework for the interaction schemes}
+    \label{fig:3-14}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.64\textwidth}
+    \centering
+    \captionsetup{type=table}
+    \zihao{6}\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.05}
+    \bicaption{四种候选方案在各评价维度上的平均得分}{Scores of the four candidate schemes}
+    \label{tab:3-4}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.55cm}*{4}{>{\centering\arraybackslash}p{1.55cm}}@{}}
+      \toprule
+      \textbf{评价维度} & \textbf{方案A} & \textbf{方案B} & \textbf{方案C} & \textbf{方案D} \\
+      \midrule
+      映射可理解性（Q1） & 5.59 $\pm$ 0.92 & 5.09 $\pm$ 1.03 & 4.91 $\pm$ 1.08 & 6.00 $\pm$ 0.82 \\
+      操作自然度（Q2） & 5.50 $\pm$ 0.96 & 4.91 $\pm$ 1.06 & 4.71 $\pm$ 1.12 & 5.91 $\pm$ 0.90 \\
+      误触担忧（Q3，反向计分） & 5.57 $\pm$ 0.94 & 5.09 $\pm$ 1.00 & 4.79 $\pm$ 1.01 & 6.09 $\pm$ 0.79 \\
+      原用途兼容性（Q4） & 5.79 $\pm$ 0.95 & 4.79 $\pm$ 1.07 & 4.41 $\pm$ 1.16 & 5.71 $\pm$ 0.91 \\
+      使用意向（Q5） & 5.29 $\pm$ 0.97 & 5.09 $\pm$ 1.03 & 5.00 $\pm$ 1.07 & 5.94 $\pm$ 0.89 \\
+      五项综合均分 & 5.55 & 4.99 & 4.76 & 5.93 \\
+      平均排名 & 2.06 & 3.09 & 3.47 & 1.38 \\
+      第一名票数 & 10 & 2 & 0 & 22 \\
+      第一名票数占比(\%) & 29.41 & 5.88 & 0.00 & 64.71 \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}
 \end{figure}
 
-四种候选方案的具体评价结果详见表~\ref{tab:3-4}。描述性结果显示，方案D的映射可理解性、操作自然度、误触担忧反向得分和使用意向分别为6.00、5.91、6.09和5.94，均高于其余三种方案。原用途兼容性方面，方案A为5.79，方案D为5.71。五项综合均分上，方案D为5.93，方案A、方案B和方案C分别为5.55、4.99和4.76。34名参与者中，方案D获得22票第一名，占比64.71\%，平均排名为1.38。
-
-\begin{table}[H]
-  \centering
-  \zihao{5}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}
-  \bicaption{四种候选方案在各评价维度上的平均得分}{Scores of the four candidate schemes}
-  \label{tab:3-4}
-  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.7cm}*{4}{>{\centering\arraybackslash}p{2.5cm}}@{}}
-    \toprule
-    \textbf{评价维度} & \textbf{方案A} & \textbf{方案B} & \textbf{方案C} & \textbf{方案D} \\
-    \midrule
-    映射可理解性（Q1） & 5.59 $\pm$ 0.92 & 5.09 $\pm$ 1.03 & 4.91 $\pm$ 1.08 & 6.00 $\pm$ 0.82 \\
-    操作自然度（Q2） & 5.50 $\pm$ 0.96 & 4.91 $\pm$ 1.06 & 4.71 $\pm$ 1.12 & 5.91 $\pm$ 0.90 \\
-    误触担忧（Q3，反向计分） & 5.57 $\pm$ 0.94 & 5.09 $\pm$ 1.00 & 4.79 $\pm$ 1.01 & 6.09 $\pm$ 0.79 \\
-    原用途兼容性（Q4） & 5.79 $\pm$ 0.95 & 4.79 $\pm$ 1.07 & 4.41 $\pm$ 1.16 & 5.71 $\pm$ 0.91 \\
-    使用意向（Q5） & 5.29 $\pm$ 0.97 & 5.09 $\pm$ 1.03 & 5.00 $\pm$ 1.07 & 5.94 $\pm$ 0.89 \\
-    五项综合均分 & 5.55 & 4.99 & 4.76 & 5.93 \\
-    平均排名 & 2.06 & 3.09 & 3.47 & 1.38 \\
-    第一名票数 & 10 & 2 & 0 & 22 \\
-    第一名票数占比(\%) & 29.41 & 5.88 & 0.00 & 64.71 \\
-    \bottomrule
-  \end{tabular}
-\end{table}
+描述性结果显示，方案D的映射可理解性、操作自然度、误触担忧反向得分和使用意向分别为6.00、5.91、6.09和5.94，均高于其余三种方案。原用途兼容性方面，方案A为5.79，方案D为5.71。五项综合均分上，方案D为5.93，方案A、方案B和方案C分别为5.55、4.99和4.76。34名参与者中，方案D获得22票第一名，占比64.71\%，平均排名为1.38。
 
 图文评价结果显示，参与者整体更倾向于方案D，其综合均分为5.93，首选率为64.71\%。该方案通过统一不同形态物体的操作规则，支持操作经验复用，并允许单一物体在多个设备之间切换控制，兼顾了规则一致性与控制灵活性。因此，本研究将跨形态共享规则与跨设备映射作为后续设计的默认交互策略，同时保留方案A，为偏好特定物体与设备固定对应的用户提供个性化配置选择。
 
