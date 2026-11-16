@@ -26,9 +26,9 @@ Fishkin从具身程度和表达方式两个维度对有形界面进行分类，�
 
 日常物体能够提供多种物理输入。现有研究利用物体的形态属性、姿态变化、空间位移与结构形变，以及多个物体之间的空间关系和组合方式实现数字控制\cite{ref39,ref49,ref54}。这些输入既包括旋转、移动和挤压等连续动作，也包括按压、翻转和组合等离散操作，可用于参数调节、功能切换及设备选择等任务。相关研究还从输入主体、连续或离散类型，以及朝向、形变和多物体关系等角度，系统梳理了日常物体可提供的输入与输出形式（图~\ref{fig:2-ref-teachable}）\cite{ref49}。表\ref{tab:002}归纳了日常物体交互的主要输入维度、典型动作及其特点。
 
-\begin{figure}[!htb]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.72\textwidth]{fig-2-ref-teachable.png}
+  \includegraphics[width=0.8\textwidth]{fig-2-ref-teachable.png}
   \bicaption{日常物体有形输入与输出的设计空间（引自文献\cite{ref49}）}{Design space of tangible input and output with everyday objects}
   \label{fig:2-ref-teachable}
 \end{figure}
@@ -85,7 +85,7 @@ Fishkin从具身程度和表达方式两个维度对有形界面进行分类，�
 
 视觉感知技术的发展进一步拓展了日常物体的识别范围。传统视觉方法主要依据物体轮廓、关键点、颜色或纹理等特征完成检测与追踪，适合识别位置和姿态变化。随着视觉语言模型（Vision-Language Model，VLM）及多模态模型的发展，系统还能够结合物体外观、周围环境与语言描述理解物体的语义属性，为识别开放类别的日常物体及其潜在交互功能提供了新的技术路径\cite{ref114}。例如，系统可以先完成物体检测与空间定位，再借助多模态大语言模型理解物体语义并生成对应的交互菜单，使可识别的物体不再局限于预先定义的类别（图~\ref{fig:2-ref-xrobjects}）\cite{ref114}。在实际交互中，物体语义识别与连续动作追踪具有不同的任务特点，前者侧重理解物体及其使用情境，后者需要及时检测动作变化与操作状态。因此，面向日常物体的交互系统需要区分低频的物体语义判断与高频的动作状态识别，并根据两类任务的特点选择相应的感知方式。
 
-\begin{figure}[!htb]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-2-ref-xrobjects.png}
   \bicaption{结合物体检测、空间定位与多模态大语言模型的物体识别流程（引自文献\cite{ref114}）}{Object recognition pipeline combining detection, spatial tracking and an MLLM}
@@ -113,15 +113,7 @@ Fishkin从具身程度和表达方式两个维度对有形界面进行分类，�
 
 随着家庭设备数量增加，如何快速选择设备并完成调节，成为智能家居交互研究的重要内容。现有研究探索了图形界面、语音指令、空间指向和实体操作等多种目标选择方式。图形界面通过设备列表与图标帮助用户识别目标，但设备数量较多时，界面导航与视觉搜索容易增加操作负担\cite{ref70}；语音交互能够通过设备名称或自然语言指代完成选择，但容易受到设备命名及语义歧义的影响\cite{ref65}；增强现实交互则通过在真实空间中叠加设备标记，帮助用户根据空间位置识别目标\cite{ref66}。这些方式在操作便利性、注意力需求和适用情境方面具有不同特点。
 
-空间指向与实体交互进一步将设备选择融入用户的身体动作。SeleCon利用超宽带技术识别指向方向，并结合空中手势完成设备控制\cite{ref67}；PnPSelect采用单锚点超宽带方案实现设备指向识别，降低了硬件部署需求\cite{ref68}。也有研究将摄像头集成在指环中，用户指向设备即可完成选择，随后转动手腕调节参数，使目标选择与连续调节在同一组手部动作中完成（图~\ref{fig:2-ref-iris}）\cite{ref88}。触碰式交互通过物理接触确定目标设备\cite{ref69}，空间映射则利用用户或控制物与设备的位置关系完成选择\cite{ref70}。针对多设备控制，ActPad将触摸操作与物体摆放结合，在共享桌面空间内支持多个物联网设备的操作\cite{ref97}。此外，家庭智能设备使用研究发现，用户会根据任务、空间位置与操作条件，在实体开关、手机应用和语音助手之间切换\cite{ref37}。相关研究表明，设备选择方式的适用性与家庭空间布局、设备分布及用户当前活动密切相关。
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{fig-2-ref-iris.png}
-  \bicaption{通过指向选择设备并以手部转动调节参数（引自文献\cite{ref88}）}{Selecting a device by pointing and adjusting it by rotating the hand}
-  \label{fig:2-ref-iris}
-\end{figure}
-表~\ref{tab:004}~从硬件依赖、主要注意需求和使用局限等方面，对不同跨设备目标选择方式进行比较。
+空间指向与实体交互进一步将设备选择融入用户的身体动作。SeleCon利用超宽带技术识别指向方向，并结合空中手势完成设备控制\cite{ref67}；PnPSelect采用单锚点超宽带方案实现设备指向识别，降低了硬件部署需求\cite{ref68}。也有研究将摄像头集成在指环中，用户指向设备即可完成选择，随后转动手腕调节参数，使目标选择与连续调节在同一组手部动作中完成\ref{fig:2-ref-iris}\cite{ref88}。触碰式交互通过物理接触确定目标设备\cite{ref69}，空间映射则利用用户或控制物与设备的位置关系完成选择\cite{ref70}。针对多设备控制，ActPad将触摸操作与物体摆放结合，在共享桌面空间内支持多个物联网设备的操作\cite{ref97}。此外，家庭智能设备使用研究发现，用户会根据任务、空间位置与操作条件，在实体开关、手机应用和语音助手之间切换\cite{ref37}。相关研究表明，设备选择方式的适用性与家庭空间布局、设备分布及用户当前活动密切相关。表~\ref{tab:004}~从硬件依赖、主要注意需求和使用局限等方面，对不同跨设备目标选择方式进行比较。
 
 \begin{table}[H]
   \centering
