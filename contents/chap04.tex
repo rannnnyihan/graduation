@@ -48,8 +48,6 @@
 \section{交互系统设计}
 \label{sec:4-system}
 
-基于第三章提出的跨设备有形交互设计方法，本研究构建HomeCue交互原型，将日常物体的情境识别与实体操作应用于智能家居设备控制。系统结合桌面物品及其空间关系确定当前场景与可控设备范围，通过连续视觉观测识别用户对日常物体的操作，并由交互状态机完成控制指令的转换。本节以居家办公为案例，介绍交互场景与系统架构，进一步阐述物体准入、场景匹配及动作控制的实现过程。
-
 \subsection{办公场景案例与交互流程}
 \label{sec:4-case}
 
@@ -130,7 +128,7 @@ HomeCue通过单目RGB摄像头采集桌面操作区域的视频，以略俯视�
 
 上述视觉特征分别构成不同动作的判断依据，系统结合连续观测结果确认有效操作，并将动作事件传递至交互状态机。对于短暂的追踪波动，系统通过持续观测与动作确认条件减少重复触发。当追踪中断时，暂停新的控制事件，恢复后重新建立相应的操作基准。
 
-\begin{figure}[!htp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-4-04.png}
   \bicaption{旋转、平移与长握的视觉识别过程}{Visual recognition of rotation, translation and long hold}
@@ -147,7 +145,7 @@ HomeCue通过单目RGB摄像头采集桌面操作区域的视频，以略俯视�
 
 当用户松开控制物后，系统保留当前控制目标；若手部离开且物体持续静止5秒，则返回普通状态。再次操作时，用户需要重新完成接触与旋转激活。
 
-\begin{figure}[!htp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-4-03.png}
   \bicaption{交互事件监听与设备控制流程}{Interaction-event monitoring and device-control flow}
@@ -164,7 +162,7 @@ HomeCue通过单目RGB摄像头采集桌面操作区域的视频，以略俯视�
 
 该实例展示了HomeCue从桌面物体识别、动作输入到设备响应的完整交互链路。通过情境判定与统一动作控制的结合，原型能够在不改造日常物体的条件下，将实体操作应用于智能家居设备的选择与即时调节，为后续实体终端设计及用户体验实验提供系统基础。
 
-\begin{figure}[!htp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-4-05.png}
   \bicaption{办公场景下的连续操作与设备响应}{Continuous operation and device response in the office scene}
