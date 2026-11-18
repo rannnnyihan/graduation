@@ -75,7 +75,11 @@
 \input{contents/acknowledgements}
 
 % 发表论文及科研成果
-\input{contents/achievements}
+% 致谢结束在奇数页时，默认双面分页会再插入一张空白偶数页
+\begingroup
+  \ctexset{chapter/break=\clearpage}
+  \input{contents/achievements}
+\endgroup
 
 %TC:endignore
 
