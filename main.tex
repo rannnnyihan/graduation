@@ -69,17 +69,15 @@
 \endgroup
 
 % 结尾部分
-\backmatter
-
-% 致谢
-\input{contents/acknowledgements}
-
-% 发表论文及科研成果
-% 致谢结束在奇数页时，默认双面分页会再插入一张空白偶数页
+% 批件在奇数页结束时，\backmatter 会按双面规则再插入一张空白偶数页
+\makeatletter
 \begingroup
-  \ctexset{chapter/break=\clearpage}
+  \@openrightfalse
+  \@mainmatterfalse
+  \input{contents/acknowledgements}
   \input{contents/achievements}
 \endgroup
+\makeatother
 
 %TC:endignore
 
