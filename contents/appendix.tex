@@ -1,5 +1,471 @@
 % !TEX root = ../main.tex
 
+\chapter{HomeCue情境判定与交互识别实现说明}
+\label{app:impl}
+
+本附录补充第~\ref{sec:3-3-4}~节与第~\ref{sec:4-1-2}~节所述机制的实现细节，包括系统运行流程、模块划分、主要参数、视觉语言模型提示词、准入与场景匹配计算、动作识别与确认流程、交互状态转换及控制事件格式。文中参数与第三、四章保持一致，标注为示例的内容用于说明数据格式。
+
+\section{总体结构与运行流程}
+
+HomeCue的识别过程分为低频语义循环与逐帧动作循环。低频语义循环调用视觉语言模型分析桌面，确定控制物集合$P$、当前场景$c^*$及可控设备集合$D$，仅在交互初始化、桌面出现新物体、控制物持续丢失或用户修改配置时触发。逐帧动作循环在$P$与$D$确定后持续运行，不调用视觉语言模型，由本地程序完成物体追踪、手部检测、动作识别与状态转换，并将控制事件发送至设备执行模块。两个循环的数据流如下：
+
+\begin{codeblock}[breaklines=true]
+摄像头图像（1920x1080）
+ |
+ |-[低频] 候选提取 -> 视觉语言模型语义判定 -> 输出校验
+ |          |-> 控制物准入计算 -> 控制物集合 P
+ |          |-> 场景匹配与历史融合 -> 当前场景 c* -> 场景-设备关联表 -> 设备集合 D
+ |
+ |-[逐帧] 物体追踪（OpenCV）+ 手部关键点（MediaPipe）
+            -> 动作证据计算 -> 观测质量 -> 置信度更新 -> 动作确认
+            -> 交互状态机 -> 控制事件 -> MQTT -> Node-RED -> Home Assistant
+                                  |-> 实体终端屏幕 / 移动端悬浮组件反馈
+\end{codeblock}
+
+\section{模块划分}
+
+系统各模块的功能及输入输出如表~\ref{tab:app-modules}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{HomeCue识别系统模块划分}{Modules of the HomeCue recognition system}
+  \label{tab:app-modules}
+  \begin{tabular}{@{}p{2.0cm}p{4.4cm}p{3.8cm}p{4.0cm}@{}}
+    \toprule
+    \textbf{模块} & \textbf{主要功能} & \textbf{输入} & \textbf{输出} \\
+    \midrule
+    图像采集 & 读取摄像头画面，维护背景模型 & 视频流 & 当前帧、背景帧 \\
+    候选提取 & 背景差分、轮廓提取、面积过滤与编号标注 & 当前帧、背景帧 & 候选列表、标注图 \\
+    语义判定 & 组织提示词并调用视觉语言模型 & 完整图像、标注图、局部图像、用户配置 & 结构化JSON结果 \\
+    输出校验 & 检查JSON格式、标签范围与数值范围 & 模型输出 & 合法结果或失败标记 \\
+    控制物准入 & 评分归一化、几何平均、阈值与排除判断 & 四项评分、排除条件 & 控制物集合$P$ \\
+    场景匹配 & 模糊杰卡德匹配、历史融合与更新判断 & 特征支持度、场景原型、历史得分 & 当前场景$c^*$、设备集合$D$ \\
+    物体追踪 & 逐帧更新控制物位置与姿态 & 控制物初始区域 & 边界框、中心、宽高比、纹理方向 \\
+    手部检测 & 获取手部关键点并判断接触 & 当前帧 & 关键点、接触程度 \\
+    动作识别 & 证据计算、观测质量、置信度更新与确认 & 追踪与手部检测结果 & 确认后的动作事件 \\
+    交互状态机 & 维护普通、追踪、控制三种状态 & 动作事件、接触状态 & 控制事件 \\
+    设备执行 & 发布MQTT消息并控制指令频率 & 控制事件 & 设备状态更新 \\
+    反馈同步 & 向实体终端与移动端推送状态 & 交互状态、设备状态 & 界面显示内容 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{运行参数}
+
+原型的主要运行参数以配置文件形式统一管理，内容如下：
+
+\begin{codeblock}[breaklines=true]
+{
+  "camera":    {"width": 1920, "height": 1080},
+  "candidate": {"min_area_ratio": 0.005, "max_candidates": 10},
+  "vlm":       {"model": "DeepSeek-VL2", "temperature": 0.1, "max_tokens": 4096},
+  "admission": {
+    "candidate_shapes": ["长方盒体", "纹理圆柱", "组合形态"],
+    "min_item_score": 0.5,
+    "min_overall_score": 0.7
+  },
+  "scene": {
+    "scenes": ["办公", "观影", "游戏"],
+    "history_weight": 0.6,
+    "update_score": 70,
+    "update_margin": 15
+  },
+  "action": {
+    "weights": {
+      "rotate":    {"contact": 0.20, "pose": 0.65, "direction": 0.15},
+      "translate": {"contact": 0.20, "displacement": 0.60, "direction": 0.20},
+      "hold":      {"contact": 0.30, "stillness": 0.50, "regrasp": 0.20}
+    },
+    "alpha": 0.35,
+    "u_min": 0.60,
+    "threshold":  {"rotate": 0.80, "translate": 0.75, "hold": 0.80},
+    "min_frames": {"rotate": 6, "translate": 4, "hold": 8}
+  },
+  "rules": {
+    "rotate_aspect_ratio": 1.70,
+    "rotate_min_duration_s": 0.3,
+    "translate_deadzone_ratio": 0.1,
+    "hold_duration_s": 1.5,
+    "exit_still_s": 5.0,
+    "min_command_interval_s": 0.2
+  }
+}
+\end{codeblock}
+
+\section{候选物体提取}
+
+候选物体提取在完整桌面图像上进行，步骤如下：
+
+\begin{codeblock}[breaklines=true]
+输入：当前帧 I_t，背景帧 B
+1. 计算差分图 |I_t - B|，二值化后进行形态学开闭运算，去除噪点并填补空洞
+2. 提取外部轮廓，计算各轮廓的外接矩形与面积
+3. 过滤面积小于画面 0.5% 的区域
+4. 按面积降序保留前 10 个区域，依次编号 c1, c2, ...
+5. 对每个候选裁剪局部图像，边界框适当外扩以保留边缘信息
+6. 在完整图像上绘制边界框与编号，生成标注图
+输出：候选列表 {编号, 边界框, 局部图像}，标注图
+\end{codeblock}
+
+候选编号同时用于模型输出与本地追踪，使准入结果能够直接对应到图像区域。
+
+\section{视觉语言模型调用}
+
+\subsection{调用配置}
+
+视觉语言模型的调用配置如表~\ref{tab:app-vlm}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{视觉语言模型调用配置}{Configuration of the vision-language model call}
+  \label{tab:app-vlm}
+  \begin{tabular}{@{}p{3.0cm}p{11.0cm}@{}}
+    \toprule
+    \textbf{项目} & \textbf{设置} \\
+    \midrule
+    模型 & DeepSeek-VL2 \\
+    temperature & 0.1 \\
+    最大输出长度 & 4096 tokens \\
+    输入图像 & 图像1为完整桌面画面；图像2为带候选编号的标注图；另附各候选物体的局部图像 \\
+    文本输入 & 系统提示词，以及包含用户配置与输出格式的用户提示词 \\
+    输出 & 单个JSON对象 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{系统提示词}
+
+\begin{codeblock}[breaklines=true]
+你是HomeCue桌面交互系统中的视觉分析模块。只输出JSON，不输出其他文字。
+你将收到：图像1为完整桌面画面；图像2为标注了候选编号（c1、c2……）的桌面画面；以及各候选物体的局部图像和一份用户配置。
+请仅依据画面中可见的证据作答：
+1. 不要判定物体是否准入，不要计算场景得分，这些由系统在本地完成；
+2. 只使用用户配置中给出的形态类别、场景名称和特征名称；
+3. 不要输出任何设备名称；
+4. 证据不足时如实标记为无法判断，不要推测画面中不可见的信息；
+5. 每项评分都需给出一句对应的可见依据。
+\end{codeblock}
+
+\subsection{用户提示词模板}
+
+模板中花括号内的字段在调用时由系统根据用户配置填充。
+
+\begin{codeblock}[breaklines=true]
+任务一：候选物体评价
+对每个候选物体：
+(a) 给出物体名称，并判断其形态是否属于以下候选形态之一：{candidate_shapes}；均不符合时输出 "no_match"。
+(b) 按0～4分评价以下四项，并各给出一句可见依据：
+    握持可行性：能否单手稳定接触并保持握持；
+    平移可行性：能否在桌面上稳定、连续地移动；
+    旋转可行性：能否在桌面支撑状态下绕近似竖直轴稳定转动；
+    视觉可观测性：旋转或平移时，轮廓、纹理或部件关系是否产生可见变化。
+(c) 标记是否存在排除条件：固定安装、需要双手操作、易碎或易洒。
+(d) 标记该物体是否可作为场景线索。
+
+任务二：场景特征判断
+根据图像1识别桌面上的物品及其相对位置，并针对以下每个候选场景的各项特征给出支持程度：
+1 = 明确支持；0.5 = 部分支持；0 = 可靠确认不存在；null = 无法判断。
+候选场景及特征：{scene_prototypes}
+
+用户配置：{user_config}
+请严格按照以下格式输出：{output_schema}
+\end{codeblock}
+
+\subsection{评分锚点}
+
+四项操作评价采用0～4分，系统在本地除以4完成归一化。各分值的含义如表~\ref{tab:app-rubric}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{操作适用性评分锚点}{Scoring anchors for operational suitability}
+  \label{tab:app-rubric}
+  \begin{tabular}{@{}>{\centering\arraybackslash}p{1.6cm}p{12.4cm}@{}}
+    \toprule
+    \textbf{分值} & \textbf{含义} \\
+    \midrule
+    0 & 明确不满足，或与要求相反 \\
+    1 & 仅有弱线索，存在明显结构性障碍 \\
+    2 & 无法确定，证据不足或正反证据接近 \\
+    3 & 基本满足，存在清楚可复核的视觉证据 \\
+    4 & 充分满足，结构和可见特征均提供强证据 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{输出格式}
+
+模型输出的结构如下，其中物体名称、评分与依据均为示例：
+
+\begin{codeblock}[breaklines=true]
+{
+  "candidates": [
+    {
+      "candidate_id": "c1",
+      "object_name": "纸巾盒",
+      "shape": "长方盒体",
+      "scores": {"grasp": 4, "translate": 4, "rotate": 3, "observe": 4},
+      "evidence": {
+        "grasp": "盒体尺寸适合单手握持",
+        "translate": "底面平整，可在桌面滑动",
+        "rotate": "可绕竖直轴转动，边角略有阻碍",
+        "observe": "长宽比例差异明显，转动时轮廓变化清楚"
+      },
+      "exclusion": {"fixed": false, "two_hands": false, "fragile_or_spillable": false},
+      "scene_cue": true
+    }
+  ],
+  "scene_features": {
+    "办公": {"笔记本电脑": 1, "笔": 1, "笔靠近笔记本": 0.5, "游戏手柄（冲突）": 0},
+    "观影": {"遥控器": 0, "零食": null}
+  },
+  "uncertainty": "左侧杯体被手部部分遮挡"
+}
+\end{codeblock}
+
+\subsection{输出校验}
+
+模型结果在进入本地计算前需依次通过以下检查：能否解析为JSON；候选编号是否均来自本次候选列表；形态、场景与特征名称是否均来自用户配置；评分是否为0～4的整数，支持程度是否为0、0.5、1或null；是否出现设备名称等不应输出的内容。校验未通过时重新请求，仍未通过则本轮判定作废，系统沿用上一次的控制物与场景结果。
+
+\section{控制物准入计算}
+
+控制物准入在本地完成，流程如下：
+
+\begin{codeblock}[breaklines=true]
+输入：候选列表，模型输出
+P <- 空集
+for 每个候选 i:
+    if shape_i == "no_match": continue
+    if 任一排除条件为真: continue
+    G_i, T_i, R_i, O_i <- 各项评分 / 4
+    if min(G_i, T_i, R_i, O_i) < 0.5: continue
+    A_i <- (G_i * T_i * R_i * O_i)^(1/4)
+    if A_i >= 0.7: 将 i 加入 P
+未进入 P 但 scene_cue 为真的物体，保留为场景线索
+输出：控制物集合 P
+\end{codeblock}
+
+表~\ref{tab:app-admission}~以两个物体为例说明计算过程，其中评分为示例。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{控制物准入计算示例}{Example of control-object admission calculation}
+  \label{tab:app-admission}
+  \begin{tabular}{@{}p{1.9cm}>{\centering\arraybackslash}p{2.1cm}>{\centering\arraybackslash}p{3.3cm}>{\centering\arraybackslash}p{1.2cm}p{5.3cm}@{}}
+    \toprule
+    \textbf{物体} & \textbf{四项评分} & \textbf{归一化得分} & $A_i$ & \textbf{结果} \\
+    \midrule
+    纸巾盒 & 4, 4, 3, 4 & 1, 1, 0.75, 1 & 0.93 & 准入 \\
+    毛绒玩具 & 3, 2, 1, 1 & 0.75, 0.5, 0.25, 0.25 & 0.39 & 旋转与可观测性低于单项阈值，不准入 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{场景原型与匹配}
+
+\subsection{场景原型}
+
+场景原型由典型物品、物品组合、空间关系与冲突线索构成，示例如表~\ref{tab:app-prototype}~所示。每项特征的参考值$p_{c,k}$由场景原型给定。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{场景原型示例}{Examples of scene prototypes}
+  \label{tab:app-prototype}
+  \begin{tabular}{@{}p{1.1cm}p{3.6cm}p{3.2cm}p{3.4cm}p{2.5cm}@{}}
+    \toprule
+    \textbf{场景} & \textbf{典型物品} & \textbf{物品组合} & \textbf{空间关系} & \textbf{冲突线索} \\
+    \midrule
+    办公 & 笔记本电脑、键盘、笔记本、笔、书本 & 电脑与键盘；笔记本与笔 & 键盘位于电脑前方；笔靠近笔记本 & 游戏手柄、零食 \\
+    观影 & 遥控器、播放视频的平板、零食 & 平板与零食；遥控器与屏幕 & 遥控器位于用户操作区 & 键盘、笔记本 \\
+    游戏 & 游戏手柄、游戏键盘、鼠标、耳机 & 手柄与屏幕；键盘与鼠标 & 手柄位于屏幕前方 & 笔记本、书本 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{匹配流程}
+
+场景匹配结合当前匹配度与历史得分，流程如下：
+
+\begin{codeblock}[breaklines=true]
+输入：特征支持度 o_t，场景原型参考值 p_c，上一时刻得分 S_{t-1}，当前场景 c*
+for 每个候选场景 c:
+    K <- o_t 中取值不为 null 的特征
+    if 出现场景 c 的明显冲突组合: S_now(c) <- 0
+    else: S_now(c) <- 100 * sum_K min(o_{t,k}, p_{c,k}) / sum_K max(o_{t,k}, p_{c,k})
+    S_t(c) <- 0.6 * S_{t-1}(c) + 0.4 * S_now(c)
+c1, c2 <- 得分最高与次高的场景
+if S_t(c1) >= 70 and S_t(c1) - S_t(c2) >= 15: c* <- c1
+else: 保持 c* 不变
+D <- 场景-设备关联表[c*]
+输出：当前场景 c*，设备集合 D
+\end{codeblock}
+
+\subsection{场景与设备关联}
+
+场景确定后，系统按移动端预设的关联表生成设备集合$D$，并按预设顺序切换控制目标。办公场景的配置如表~\ref{tab:app-devices}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{办公场景的设备关联与参数映射}{Device association and parameter mapping in the office scene}
+  \label{tab:app-devices}
+  \begin{tabular}{@{}>{\centering\arraybackslash}p{1.6cm}p{2.4cm}p{3.6cm}p{6.4cm}@{}}
+    \toprule
+    \textbf{切换顺序} & \textbf{控制目标} & \textbf{平移调节参数} & \textbf{映射方式} \\
+    \midrule
+    1 & 办公场景 & — & 长握切换场景内设备的预设状态 \\
+    2 & 台灯 & 亮度 & 连续映射 \\
+    3 & 吊灯 & 亮度 & 连续映射 \\
+    4 & 加湿器 & 湿度档位 & 分级阈值切换 \\
+    5 & 窗帘机 & 开合度 & 连续映射 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{动作证据定义}
+
+动作识别所用的各项证据如表~\ref{tab:app-evidence}~所示，均归一化至0～1。观测质量的三项指标中，$r_t$为有效追踪帧比例，$m_t$为轮廓或纹理匹配质量，$s_t$为运动估计的可靠程度。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{动作证据定义}{Definitions of action evidence}
+  \label{tab:app-evidence}
+  \begin{tabular}{@{}>{\centering\arraybackslash}p{1.6cm}p{2.8cm}p{9.6cm}@{}}
+    \toprule
+    \textbf{证据} & \textbf{含义} & \textbf{计算依据} \\
+    \midrule
+    $e_{t,c}$ & 接触 & 手部关键点落入控制物区域的程度及持续时间 \\
+    $e_{t,r}$ & 姿态变化 & 长方盒体依据外接矩形宽高比相对基准的变化；纹理圆柱依据表面纹理方向的变化 \\
+    $e_{t,dr}$ & 旋转方向一致性 & 最近若干帧姿态变化方向是否一致 \\
+    $e_{t,d}$ & 位移 & 物体中心相对操作起点的位移，超过0.1倍物体宽度后开始计入 \\
+    $e_{t,dt}$ & 平移方向一致性 & 最近若干帧中心移动方向是否一致 \\
+    $e_{t,s}$ & 静止程度 & 物体位置与姿态变化是否保持在容差范围内 \\
+    $e_{t,g}$ & 重新握持 & 本次握持是否发生在松手之后，且未伴随旋转或平移 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{动作识别与确认}
+
+动作识别逐帧执行，流程如下：
+
+\begin{codeblock}[breaklines=true]
+初始化：C(R) = C(T) = C(H) <- 0；N(R) = N(T) = N(H) <- 0
+for 每一帧 t:
+    box_t <- 追踪控制物；hand_t <- MediaPipe 手部关键点
+    计算各项动作证据
+    E_t(R) <- 0.20*e_c + 0.65*e_r + 0.15*e_dr
+    E_t(T) <- 0.20*e_c + 0.60*e_d + 0.20*e_dt
+    E_t(H) <- 0.30*e_c + 0.50*e_s + 0.20*e_g
+    U_t <- min(r_t, m_t, s_t)
+    if U_t < 0.60:
+        暂停动作输出；N <- 0
+        追踪恢复后重新建立位置与姿态基准
+        continue
+    for a in {R, T, H}:
+        C_t(a) <- (1 - 0.35*U_t) * C_{t-1}(a) + 0.35*U_t * E_t(a)
+    a_hat <- argmax_a C_t(a)
+    if C_t(a_hat) >= eta(a_hat): N(a_hat) <- N(a_hat) + 1，其余动作 N <- 0
+    else: N(a_hat) <- 0
+    if N(a_hat) >= n(a_hat):          # eta = 0.80 / 0.75 / 0.80，n = 6 / 4 / 8
+        R：宽高比跨越 1.70 且持续 >= 0.3 s -> 输出旋转事件，更新姿态基准，N(R) <- 0
+        T：位移超出死区 -> 按相对位移输出调节量，指令间隔 >= 0.2 s
+        H：松手后重新握持并静止 1.5 s，且本次握持未发生 R 或 T -> 输出长握事件，N(H) <- 0
+\end{codeblock}
+
+\section{交互状态机}
+
+交互状态机的状态转换规则如表~\ref{tab:app-fsm}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{交互状态转换规则}{State transition rules of the interaction state machine}
+  \label{tab:app-fsm}
+  \begin{tabular}{@{}p{1.4cm}p{3.4cm}p{1.4cm}p{4.2cm}p{3.4cm}@{}}
+    \toprule
+    \textbf{当前状态} & \textbf{触发条件} & \textbf{下一状态} & \textbf{系统动作} & \textbf{反馈} \\
+    \midrule
+    普通 & 日常取放或短暂接触 & 普通 & 不输出控制 & 简化显示 \\
+    普通 & 手部与控制物持续稳定接触 & 追踪 & 建立操作基准 & 提示控制准备 \\
+    追踪 & 确认旋转 & 控制 & 默认选中当前场景 & 提示进入控制并显示场景 \\
+    追踪 & 松手 & 普通 & 清除操作基准 & 恢复简化显示 \\
+    控制 & 确认旋转 & 控制 & 切换至下一控制目标 & 显示新目标 \\
+    控制 & 确认平移 & 控制 & 调节当前目标参数 & 显示参数与进度 \\
+    控制 & 确认长握 & 控制 & 切换当前目标开关；目标为场景时切换场景内设备 & 显示开关结果 \\
+    控制 & 松手后5秒内重新握持 & 控制 & 保留当前目标 & 保持显示 \\
+    控制 & 松手且物体静止5秒 & 普通 & 退出控制并保存调节记录 & 提示控制结束后收起 \\
+    任意 & 观测质量低于0.60 & 原状态 & 暂停动作输出 & 保持当前显示 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{控制事件与设备执行}
+
+状态机输出的控制事件类型如表~\ref{tab:app-events}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{控制事件类型}{Types of control events}
+  \label{tab:app-events}
+  \begin{tabular}{@{}p{3.6cm}p{4.6cm}p{5.8cm}@{}}
+    \toprule
+    \textbf{事件} & \textbf{来源动作} & \textbf{携带信息} \\
+    \midrule
+    \texttt{control\_enter} & 追踪状态下的旋转 & 当前场景 \\
+    \texttt{target\_next} & 控制状态下的旋转 & 新控制目标 \\
+    \texttt{parameter\_delta} & 平移 & 控制目标、调节量 \\
+    \texttt{toggle} & 长握 & 控制目标、开关结果 \\
+    \texttt{control\_exit} & 松手且静止5秒 & 本次调节记录 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+控制事件以JSON格式经MQTT发送至Node-RED，消息结构如下，其中各字段取值为示例：
+
+\begin{codeblock}
+{
+  "timestamp": "2026-03-12T10:21:07.312",
+  "state": "control",
+  "scene": "办公",
+  "target": "台灯",
+  "event": "parameter_delta",
+  "value": 12,
+  "confidence": 0.83
+}
+\end{codeblock}
+
+Node-RED根据目标设备与事件类型调用Home Assistant中的对应服务，完成设备状态更新，并将执行结果回传至实体终端与移动端，使两端显示相同的控制对象与参数值。
+
+\section{异常处理}
+
+系统运行中的常见异常及处理方式如表~\ref{tab:app-exception}~所示。
+
+\begin{table}[!htb]
+  \centering
+  \zihao{5}\renewcommand{\arraystretch}{1.25}
+  \bicaption{异常情况及处理方式}{Exceptions and handling strategies}
+  \label{tab:app-exception}
+  \begin{tabular}{@{}p{5.0cm}p{9.0cm}@{}}
+    \toprule
+    \textbf{情况} & \textbf{处理方式} \\
+    \midrule
+    手部遮挡导致观测质量下降 & 暂停动作输出，追踪恢复后重新建立操作基准 \\
+    控制物持续丢失 & 退出当前控制，重新触发语义判定 \\
+    桌面出现新物体 & 重新触发语义判定，场景是否更新仍按70分与领先15分的条件判断 \\
+    模型输出校验未通过 & 重新请求，仍未通过则沿用上一次判定结果 \\
+    候选场景得分接近 & 保留当前场景，不进行切换 \\
+    同一次握持中平移后停住 & 不触发长握，需松手后重新握持 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
 \chapter{系统可用性量表（SUS）}
 \label{app:sus}
 

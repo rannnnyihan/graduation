@@ -51,7 +51,7 @@ HomeCue交互系统由视觉感知、交互控制、设备执行与状态反馈�
 \subsection{控制物准入与场景匹配}
 \label{sec:4-1-1}
 
-HomeCue采用DeepSeek-VL2视觉语言模型分析桌面中的候选物体与场景信息，并结合预设规则确定可操作物体和关联设备。原型设置temperature为0.1、最大输出长度为4096 tokens，以支持相对一致的结构化判断。整体处理流程如图~\ref{fig:4-2}~所示。
+HomeCue采用DeepSeek-VL2视觉语言模型分析桌面中的候选物体与场景信息，并结合预设规则确定可操作物体和关联设备。原型设置temperature为0.1、最大输出长度为4096 tokens，以支持相对一致的结构化判断。整体处理流程如图~\ref{fig:4-2}~所示，提示词、模块划分及主要参数见附录~\ref{app:impl}。
 
 \begin{figure}[H]
   \centering
