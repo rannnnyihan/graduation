@@ -22,34 +22,7 @@
 
 \begin{figure}[H]
   \centering
-  \begin{tikzpicture}[
-      font=\zihao{-5},
-      line width=0.6pt,
-      cell/.style={draw, rounded corners=1.5pt, align=center, text width=2.7cm, minimum height=1.25cm, inner sep=3pt},
-      sub/.style={draw, rounded corners=1.5pt, align=center, text width=3.15cm, minimum height=1.35cm, inner sep=3pt},
-      >={Stealth[length=2mm]}
-    ]
-    \node[draw, rounded corners=1.5pt, align=center, minimum width=14.6cm, minimum height=1.05cm, inner sep=3pt] (act) at (7.6,0)
-      {\textbf{活动情境}\\[1pt]由人、地点、时间与物体共同构成，用于判断活动};
-    \node[cell] (p) at (1.85,-2.35) {\textbf{人}\\在场与动作};
-    \node[cell] (pl) at (5.15,-2.35) {\textbf{地点}\\所在空间};
-    \node[cell] (tm) at (8.45,-2.35) {\textbf{时间}\\发生时刻};
-    \node[cell, line width=1pt, text width=3.3cm] (ob) at (12.35,-2.35) {\textbf{物体}\\类别、位置、使用与关系};
-    \draw[->] (p.north) -- (p.north |- act.south);
-    \draw[->] (pl.north) -- (pl.north |- act.south);
-    \draw[->] (tm.north) -- (tm.north |- act.south);
-    \draw[->] (ob.north) -- (ob.north |- act.south);
-    \node[sub] (id) at (2.05,-4.85) {\textbf{身份}\\物体类别};
-    \node[sub] (lc) at (5.75,-4.85) {\textbf{位置}\\所在空间与邻近};
-    \node[sub] (us) at (9.45,-4.85) {\textbf{使用}\\是否被使用及顺序};
-    \node[sub] (rl) at (13.15,-4.85) {\textbf{关系}\\物体之间的组合};
-    \draw (ob.south) -- ++(0,-0.32) coordinate (mid);
-    \draw (mid -| id.north) -- (mid -| rl.north);
-    \draw (id.north) -- (id.north |- mid);
-    \draw (lc.north) -- (lc.north |- mid);
-    \draw (us.north) -- (us.north |- mid);
-    \draw (rl.north) -- (rl.north |- mid);
-  \end{tikzpicture}
+  \includegraphics[width=\textwidth]{fig-2-object-context.png}
   \bicaption{多类上下文共同构成活动情境（根据文献\cite{ref180,ref199}改绘，物体使用顺序参见文献\cite{ref174}）}{Activity situation jointly constituted by multiple types of context (redrawn from \cite{ref180,ref199}; object-use sequence from \cite{ref174})}
   \label{fig:2-object-context}
 \end{figure}

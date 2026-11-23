@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="48mm" viewBox="0 0 1550 480">
+  <style>
+    text { font-family: "Songti SC", "STSong", "SimSun", serif; fill: #000; }
+    .title { font-size: 32px; font-weight: 700; }
+    .sub { font-size: 24px; font-weight: 400; }
+    .box { fill: #fff; stroke: #000; stroke-width: 1.4; }
+    .emph { stroke-width: 2.2; }
+    .line { fill: none; stroke: #000; stroke-width: 1.4; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#000"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="28" y="12" width="1494" height="96" rx="3"/>
+  <text class="title" x="775" y="50" text-anchor="middle">活动情境</text>
+  <text class="sub" x="775" y="84" text-anchor="middle">由人、地点、时间与物体共同构成，用于判断活动</text>
+
+  <line class="line" x1="196" y1="164" x2="196" y2="108" marker-end="url(#arr)"/>
+  <line class="line" x1="562" y1="164" x2="562" y2="108" marker-end="url(#arr)"/>
+  <line class="line" x1="928" y1="164" x2="928" y2="108" marker-end="url(#arr)"/>
+  <line class="line" x1="1316" y1="164" x2="1316" y2="108" marker-end="url(#arr)"/>
+
+  <rect class="box" x="40" y="164" width="312" height="108" rx="3"/>
+  <text class="title" x="196" y="208" text-anchor="middle">人</text>
+  <text class="sub" x="196" y="244" text-anchor="middle">在场与动作</text>
+
+  <rect class="box" x="406" y="164" width="312" height="108" rx="3"/>
+  <text class="title" x="562" y="208" text-anchor="middle">地点</text>
+  <text class="sub" x="562" y="244" text-anchor="middle">所在空间</text>
+
+  <rect class="box" x="772" y="164" width="312" height="108" rx="3"/>
+  <text class="title" x="928" y="208" text-anchor="middle">时间</text>
+  <text class="sub" x="928" y="244" text-anchor="middle">发生时刻</text>
+
+  <rect class="box emph" x="1138" y="164" width="356" height="108" rx="3"/>
+  <text class="title" x="1316" y="208" text-anchor="middle">物体</text>
+  <text class="sub" x="1316" y="244" text-anchor="middle">类别、位置、使用与关系</text>
+
+  <line class="line" x1="1316" y1="272" x2="1316" y2="318"/>
+  <line class="line" x1="196" y1="318" x2="1316" y2="318"/>
+  <line class="line" x1="196" y1="318" x2="196" y2="352"/>
+  <line class="line" x1="562" y1="318" x2="562" y2="352"/>
+  <line class="line" x1="928" y1="318" x2="928" y2="352"/>
+  <line class="line" x1="1316" y1="318" x2="1316" y2="352"/>
+
+  <rect class="box" x="40" y="352" width="312" height="116" rx="3"/>
+  <text class="title" x="196" y="400" text-anchor="middle">身份</text>
+  <text class="sub" x="196" y="438" text-anchor="middle">物体类别</text>
+
+  <rect class="box" x="406" y="352" width="312" height="116" rx="3"/>
+  <text class="title" x="562" y="400" text-anchor="middle">位置</text>
+  <text class="sub" x="562" y="438" text-anchor="middle">所在空间与邻近</text>
+
+  <rect class="box" x="772" y="352" width="312" height="116" rx="3"/>
+  <text class="title" x="928" y="400" text-anchor="middle">使用</text>
+  <text class="sub" x="928" y="438" text-anchor="middle">是否被使用及顺序</text>
+
+  <rect class="box" x="1138" y="352" width="356" height="116" rx="3"/>
+  <text class="title" x="1316" y="400" text-anchor="middle">关系</text>
+  <text class="sub" x="1316" y="438" text-anchor="middle">物体之间的组合</text>
+</svg>
