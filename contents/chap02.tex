@@ -3,6 +3,78 @@
 \chapter{日常物体跨设备有形交互研究基础}
 \label{chap:2}
 
+随着智能家居主动服务能力的发展，系统能够根据用户活动和家庭环境自动调节设备，但调节结果不一定完全符合用户当下的需求，仍需要用户主动介入。基于第一章的研究背景，本章围绕如何利用日常物体支持用户的即时调节与跨设备控制展开，如图~\ref{fig:2-framework}~所示，分别从主动服务中的用户意图、日常物体的有形交互基础，以及跨设备有形交互的映射与组织三个方面梳理相关研究，为后续交互设计提供理论依据。
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+      font=\zihao{-5},
+      line width=0.7pt,
+      card/.style={draw, rounded corners=1.5pt, align=center, text width=4.15cm, inner sep=3pt, minimum height=1.42cm},
+      pill/.style={draw, rounded corners=8pt, inner xsep=6pt, inner ysep=2pt},
+      frame/.style={draw, minimum width=15.2cm, anchor=north, inner sep=0pt}
+    ]
+    \node[frame, minimum height=0.76cm] (hd) at (7.6,0)
+      {物体情境辅助 $\times$ 有形意图输入 $\rightarrow$ 跨设备交互控制};
+
+    \node[frame, minimum height=5.05cm] (p1) at (7.6,-1.0) {};
+    \node[anchor=north west, inner sep=0pt] at ([xshift=3mm, yshift=-2mm]p1.north west)
+      {\zihao{5}2.1 主动服务中的用户意图};
+    \node[pill] (sys) at (2.62,-2.02) {系统情境推断};
+    \node[pill] (usr) at (10.05,-2.02) {用户主动介入};
+    \node[card] (a) at (2.62,-3.62)
+      {\textbf{2.1.1 用户意图的情境推断}\\[1pt] 以人为核心的感知\\ 物品作为活动情境线索};
+    \node[card] (b) at (7.6,-3.62)
+      {\textbf{2.1.2 用户意图的跨设备介入}\\[1pt] 同意/修正\\ 不中断当前活动};
+    \node[card] (c) at (12.58,-3.62)
+      {\textbf{2.1.3 用户意图的跨设备控制}\\[1pt] 目标确定/连续调节\\ 执行状态反馈};
+    \draw (sys.south) -- (a.north);
+    \draw (usr.south) -- ++(0,-0.26) coordinate (uh);
+    \draw (uh -| b.north) -- (uh -| c.north);
+    \draw (b.north) -- (b.north |- uh);
+    \draw (c.north) -- (c.north |- uh);
+    \draw (a.east) -- node[fill=white, inner sep=1.2pt, font=\zihao{6}] {执行} (b.west);
+    \node at (7.6,-5.42) {现有方式：语音/App/指向/专用控制器};
+    \draw (p1.south) -- ++(0,-0.38);
+
+    \node[frame, minimum height=2.78cm] (p2) at (7.6,-6.43) {};
+    \node[anchor=north west, inner sep=0pt] at ([xshift=3mm, yshift=-2mm]p2.north west)
+      {\zihao{5}2.2 日常物体的有形交互基础};
+    \node[card] (d) at (2.62,-7.85)
+      {\textbf{2.2.1 有形交互的基本原理}\\[1pt] 物理表示/控制耦合};
+    \node[card] (e) at (7.6,-7.85)
+      {\textbf{2.2.2 日常物体作为控制媒介}\\[1pt] 形态/位置/次级可供性};
+    \node[card] (f) at (12.58,-7.85)
+      {\textbf{2.2.3 日常物体的识别方式}\\[1pt] 标记/内置传感/视觉跟踪};
+    \draw (d.east) -- (e.west);
+    \draw (e.east) -- (f.west);
+    \draw (p2.south) -- ++(0,-0.38);
+
+    \node[frame, minimum height=5.85cm] (p3) at (7.6,-9.59) {};
+    \node[anchor=north west, inner sep=0pt] at ([xshift=3mm, yshift=-2mm]p3.north west)
+      {\zihao{5}2.3 跨设备有形交互的映射与组织};
+    \node[card, text width=5.5cm] (g) at (7.6,-11.05)
+      {\textbf{情境 $\times$ 物体 $\times$ 动作}\\[1pt] 如何组织跨设备控制关系};
+    \node[card, text width=4.7cm] (h) at (4.35,-13.05)
+      {\textbf{2.3.1 实体与控制对象的映射}\\[1pt] 固定映射 / 情境动态映射};
+    \node[card, text width=4.7cm] (i) at (10.85,-13.05)
+      {\textbf{2.3.2 动作与控制功能的映射}\\[1pt] 控制激活 / 目标切换 / 参数调节};
+    \node[card, text width=6.2cm] (j) at (7.6,-14.85)
+      {\textbf{2.3.3 交互状态的界定与反馈}\\[1pt] 日常使用 / 主动控制 / 状态反馈};
+    \draw (g.south) -- ++(0,-0.26) coordinate (gh);
+    \draw (gh -| h.north) -- (gh -| i.north);
+    \draw (h.north) -- (h.north |- gh);
+    \draw (i.north) -- (i.north |- gh);
+    \draw (h.south) -- ++(0,-0.26) coordinate (hl);
+    \draw (hl) -- (hl -| i.south);
+    \draw (i.south) -- (i.south |- hl);
+    \path (hl) -- (hl -| i.south) node[midway] (hm) {};
+    \draw (hm) -- (j.north);
+  \end{tikzpicture}
+  \bicaption{日常物体跨设备有形交互的研究框架}{Research framework of cross-device tangible interaction with everyday objects}
+  \label{fig:2-framework}
+\end{figure}
+
 \section{主动服务中的用户意图}
 
 \subsection{用户意图的情境推断}
@@ -23,7 +95,7 @@
 
 即时调节往往伴随其他居家活动发生，当局部调整需要转入完整的手动控制流程时，操作步骤也会增加。控制入口的可达性、操作过程的连贯性及反馈的清晰程度共同影响使用体验。外围交互与任务中断研究关注次要操作如何融入当前活动，为控制入口和反馈方式的设计提供了参考\cite{ref100,ref101,ref102}；智能家居主动交互研究也表明，提示方式的适用性与活动情境及任务要求有关\cite{ref109}。Chamunorwa等人对传统家庭场景的自我民族志考察发现，调整窗帘、开关灯光、改变音乐音量或设定室温，常常要求人们中断当前活动并起身操作\cite{ref53}。由此，用户介入多是在持续活动中对执行结果进行即时调节，介入方式对当前活动的干扰程度，直接影响主动服务的使用体验。
 
-\subsection{用户意图的跨设备流转}
+\subsection{用户意图的跨设备控制}
 
 用户介入后，意图需要落到具体设备上，依次经过确定控制目标、调节设备参数和依据状态反馈确认结果三个环节。目标选择方式影响操作效率与准确性，状态反馈则帮助用户确认结果并继续修正\cite{ref148,ref149}。实际操作中，用户往往根据反馈在多台设备之间切换对象或继续调节，直至设备状态符合预期。
 
@@ -182,7 +254,7 @@
 
 用户参与定义映射，为上述关系提供了进一步的调整空间。通过提出或示范动作，用户能够将个人经验和操作偏好引入控制规则\cite{ref49,ref98,ref103}。这种方式有助于形成符合个人理解的对应关系，同时也涉及配置过程、规则记忆及多人使用时的理解差异。由此，动作映射需要同时顾及单个物体的操作特点，以及不同物体之间规则的一致性。
 
-\subsection{有形交互状态机与反馈}
+\subsection{交互状态的界定与反馈}
 
 交互状态及其转换规定了动作何时生效，以及动作在当前条件下具有何种含义。日常物体原本具有独立的生活用途，其拿取、移动和旋转可能同时出现在普通使用与数字控制中。Chamunorwa等人以杯子为例指出，若调光操作只有在杯子空着或摆成特定朝向时才能进行，用户就要在饮用与控制两种用途之间刻意切换\cite{ref52}。同一动作涉及多个功能时，也需要结合当前对象及操作阶段解释输入。因此，有形交互的组织除了建立动作与功能的对应，还涉及操作的开始、持续和结束，以及不同任务之间的转换。
 
