@@ -2,10 +2,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="113mm" viewBox="0 0 1550 1130">
   <style>
     text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #000; font-weight: 400; text-rendering: geometricPrecision; }
-    .sec { font-size: 29px; font-weight: 500; }
-    .title { font-size: 27px; font-weight: 500; }
+    .sec { font-size: 29px; font-weight: 600; }
+    .title { font-size: 27px; font-weight: 600; }
     .sub { font-size: 23px; font-weight: 400; }
-    .head { font-size: 26px; font-weight: 500; }
+    .head { font-size: 26px; font-weight: 600; }
     .frame { fill: none; stroke: #000; stroke-width: 1.3; stroke-dasharray: 8 6; }
     .box { fill: #fff; stroke: #000; stroke-width: 1.4; }
     .node { fill: #ececec; stroke: #000; stroke-width: 1.5; }
