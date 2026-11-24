@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="72mm" viewBox="0 0 1550 720">
+  <style>
+    text { font-family: "Times New Roman", "Songti SC", "STSong", serif; fill: #000; }
+    .head { font-size: 28px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    .name { font-size: 26px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    .en { font-size: 21px; font-family: "Times New Roman", serif; }
+    .note { font-size: 22px; }
+    .tag { font-size: 22px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    .frame { fill: #fff; stroke: #000; stroke-width: 1.6; }
+    .headbar { fill: #e6e6e6; stroke: #000; stroke-width: 1.6; }
+    .band { fill: #f3f3f3; stroke: none; }
+    .box { fill: #fff; stroke: #000; stroke-width: 1.5; }
+    .join { fill: #fff; stroke: #000; stroke-width: 2.4; }
+    .line { fill: none; stroke: #000; stroke-width: 1.6; }
+    .gap { fill: none; stroke: #000; stroke-width: 1.4; stroke-dasharray: 7 6; }
+  </style>
+
+  <!-- (a) MVC -->
+  <rect class="frame" x="16" y="12" width="748" height="696" rx="6"/>
+  <rect class="headbar" x="16" y="12" width="748" height="62" rx="6"/>
+  <text class="head" x="390" y="52" text-anchor="middle">(a) 图形用户界面的 MVC 模型</text>
+
+  <text class="tag" x="40" y="118">物理层</text>
+  <rect class="box" x="40" y="140" width="250" height="118" rx="4"/>
+  <text class="name" x="165" y="186" text-anchor="middle">操作控制</text>
+  <text class="en" x="165" y="222" text-anchor="middle">Control · 鼠标等输入</text>
+
+  <text class="tag" x="390" y="206" text-anchor="middle">相互分离</text>
+
+  <rect class="box" x="490" y="140" width="250" height="118" rx="4"/>
+  <text class="name" x="615" y="186" text-anchor="middle">图形表示</text>
+  <text class="en" x="615" y="222" text-anchor="middle">View · 屏幕输出</text>
+
+  <line class="gap" x1="40" y1="300" x2="740" y2="300"/>
+  <text class="tag" x="40" y="338">数字层</text>
+  <rect class="band" x="17" y="352" width="746" height="250"/>
+  <line class="line" x1="17" y1="352" x2="763" y2="352"/>
+
+  <line class="line" x1="165" y1="258" x2="165" y2="430"/>
+  <line class="line" x1="615" y1="258" x2="615" y2="430"/>
+  <line class="line" x1="165" y1="430" x2="615" y2="430"/>
+  <line class="line" x1="390" y1="430" x2="390" y2="470"/>
+
+  <rect class="box" x="230" y="470" width="320" height="110" rx="4"/>
+  <text class="name" x="390" y="514" text-anchor="middle">数字模型</text>
+  <text class="en" x="390" y="550" text-anchor="middle">Model</text>
+  <text class="note" x="390" y="660" text-anchor="middle">操作输入与图形输出相互分离</text>
+
+  <!-- (b) MCRpd -->
+  <rect class="frame" x="786" y="12" width="748" height="696" rx="6"/>
+  <rect class="headbar" x="786" y="12" width="748" height="62" rx="6"/>
+  <text class="head" x="1160" y="52" text-anchor="middle">(b) 有形用户界面的 MCRpd 模型</text>
+
+  <text class="tag" x="810" y="118">物理层</text>
+  <rect class="join" x="810" y="132" width="430" height="150" rx="4"/>
+  <text class="tag" x="1025" y="160" text-anchor="middle">同一实体</text>
+  <rect class="box" x="828" y="176" width="186" height="88" rx="4"/>
+  <text class="name" x="921" y="212" text-anchor="middle">操作控制</text>
+  <text class="en" x="921" y="244" text-anchor="middle">Control</text>
+  <line class="line" x1="1014" y1="220" x2="1044" y2="220"/>
+  <rect class="box" x="1044" y="176" width="180" height="88" rx="4"/>
+  <text class="name" x="1134" y="212" text-anchor="middle">物理表示</text>
+  <text class="en" x="1134" y="244" text-anchor="middle">Rep-P</text>
+
+  <rect class="box" x="1270" y="164" width="230" height="100" rx="4"/>
+  <text class="name" x="1385" y="204" text-anchor="middle">数字表示</text>
+  <text class="en" x="1385" y="240" text-anchor="middle">Rep-D · 图像、声音</text>
+
+  <line class="gap" x1="810" y1="300" x2="1510" y2="300"/>
+  <text class="tag" x="810" y="338">数字层</text>
+  <rect class="band" x="787" y="352" width="746" height="250"/>
+  <line class="line" x1="787" y1="352" x2="1533" y2="352"/>
+
+  <line class="line" x1="1025" y1="282" x2="1025" y2="430"/>
+  <line class="line" x1="1385" y1="264" x2="1385" y2="430"/>
+  <line class="line" x1="1025" y1="430" x2="1385" y2="430"/>
+  <line class="line" x1="1205" y1="430" x2="1205" y2="470"/>
+
+  <rect class="box" x="1045" y="470" width="320" height="110" rx="4"/>
+  <text class="name" x="1205" y="514" text-anchor="middle">数字模型</text>
+  <text class="en" x="1205" y="550" text-anchor="middle">Model</text>
+  <text class="note" x="1205" y="660" text-anchor="middle">物理表示与操作控制结合于同一实体</text>
+</svg>
