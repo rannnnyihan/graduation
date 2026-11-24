@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="48mm" viewBox="0 0 1550 480">
   <style>
-    text { font-family: "Songti SC", "STSong", "SimSun", serif; fill: #000; }
-    .title { font-size: 32px; font-weight: 700; }
+    text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #000; font-weight: 400; text-rendering: geometricPrecision; }
+    .title { font-size: 32px; font-weight: 500; }
     .sub { font-size: 24px; font-weight: 400; }
     .box { fill: #fff; stroke: #000; stroke-width: 1.4; }
     .emph { stroke-width: 2.2; }

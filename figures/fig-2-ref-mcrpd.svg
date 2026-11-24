@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="72mm" viewBox="0 0 1550 720">
   <style>
-    text { font-family: "Times New Roman", "Songti SC", "STSong", serif; fill: #000; }
-    .head { font-size: 28px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
-    .name { font-size: 26px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
-    .en { font-size: 21px; font-family: "Times New Roman", serif; }
-    .note { font-size: 22px; }
-    .tag { font-size: 22px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #000; font-weight: 400; text-rendering: geometricPrecision; }
+    .head { font-size: 28px; font-weight: 500; }
+    .name { font-size: 26px; font-weight: 500; }
+    .en { font-size: 21px; font-weight: 400; }
+    .note { font-size: 22px; font-weight: 400; }
+    .tag { font-size: 22px; font-weight: 500; }
     .frame { fill: #fff; stroke: #000; stroke-width: 1.6; }
     .headbar { fill: #e6e6e6; stroke: #000; stroke-width: 1.6; }
     .band { fill: #f3f3f3; stroke: none; }
