@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="60mm" viewBox="0 0 1550 600">
+  <style>
+    text { font-family: "Times New Roman", "Songti SC", "STSong", "SimSun", serif; fill: #000; }
+    .t { font-size: 30px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    .b { font-size: 22px; }
+    .k { font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    .band { font-size: 26px; font-family: "PingFang SC", "Heiti SC", sans-serif; font-weight: 600; }
+    .main { fill: none; stroke: #000; stroke-width: 2; }
+    .up { fill: none; stroke: #7a7a7a; stroke-width: 1.8; }
+    .down { fill: none; stroke: #000; stroke-width: 1.2; stroke-dasharray: 6 5; }
+    .bar { fill: none; stroke: #000; stroke-width: 3; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#000"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#7a7a7a"/>
+    </marker>
+  </defs>
+
+  <!-- 左侧分层 -->
+  <line class="bar" x1="72" y1="12" x2="72" y2="340"/>
+  <text class="band" transform="translate(52 176) rotate(-90)" text-anchor="middle">情境中的用户</text>
+  <line class="bar" x1="72" y1="380" x2="72" y2="592"/>
+  <text class="band" transform="translate(52 486) rotate(-90)" text-anchor="middle">用户界面</text>
+
+  <!-- 用户界面因素指向交互动机 -->
+  <line class="up" x1="340" y1="398" x2="742" y2="158" marker-end="url(#g)"/>
+  <line class="up" x1="680" y1="398" x2="782" y2="158" marker-end="url(#g)"/>
+  <line class="up" x1="975" y1="398" x2="822" y2="158" marker-end="url(#g)"/>
+  <line class="up" x1="1290" y1="398" x2="862" y2="158" marker-end="url(#g)"/>
+
+  <!-- 交互动机 -->
+  <text class="t" x="800" y="44" text-anchor="middle">交互动机</text>
+  <text class="b" x="800" y="80" text-anchor="middle">交互应当值得付出</text>
+  <text class="b" x="800" y="110" text-anchor="middle">意识可能提升回报</text>
+  <text class="b" x="800" y="140" text-anchor="middle">付出与投入本身可能带来回报</text>
+
+  <!-- 照明使用与需求 -->
+  <text class="t" x="330" y="228" text-anchor="middle">照明使用与需求</text>
+  <text class="b" x="330" y="264" text-anchor="middle">照明需求是潜在需求</text>
+  <text class="b" x="330" y="294" text-anchor="middle"><tspan class="k">层次：</tspan>可见性、任务照明、情感</text>
+
+  <!-- 情境与日常规律 -->
+  <text class="t" x="1300" y="228" text-anchor="middle">情境与日常规律</text>
+  <text class="b" x="1300" y="264" text-anchor="middle">照明与控制需求具有情境性</text>
+  <text class="b" x="1300" y="294" text-anchor="middle"><tspan class="k">参数：</tspan>环境、社交、用户意图</text>
+  <text class="b" x="1300" y="324" text-anchor="middle">与活动规律相关</text>
+
+  <!-- 情境层内部关系 -->
+  <path class="main" d="M330 196 V36 H690" marker-end="url(#a)"/>
+  <path class="main" d="M1300 196 V36 H910" marker-end="url(#a)"/>
+  <line class="main" x1="1170" y1="220" x2="462" y2="220" marker-end="url(#a)"/>
+
+  <!-- 情境层影响用户界面因素 -->
+  <line class="down" x1="330" y1="304" x2="330" y2="362"/>
+  <line class="down" x1="1300" y1="334" x2="1300" y2="362"/>
+  <line class="down" x1="230" y1="362" x2="1410" y2="362"/>
+  <line class="down" x1="230" y1="362" x2="230" y2="396" marker-end="url(#a)"/>
+  <line class="down" x1="600" y1="362" x2="600" y2="396" marker-end="url(#a)"/>
+  <line class="down" x1="1050" y1="362" x2="1050" y2="396" marker-end="url(#a)"/>
+  <line class="down" x1="1410" y1="362" x2="1410" y2="396" marker-end="url(#a)"/>
+
+  <!-- 用户界面因素 -->
+  <text class="t" x="270" y="432" text-anchor="middle">控制自由度</text>
+  <text class="b" x="270" y="468" text-anchor="middle">控制与付出之间的权衡</text>
+  <text class="b" x="270" y="498" text-anchor="middle">支持不同程度的控制自由度</text>
+  <text class="b" x="270" y="528" text-anchor="middle">支持现有照明预设</text>
+
+  <text class="t" x="640" y="432" text-anchor="middle">控制位置与可用性</text>
+  <text class="b" x="640" y="468" text-anchor="middle">对交互意愿影响较大</text>
+  <text class="b" x="640" y="498" text-anchor="middle">应符合活动流程</text>
+  <text class="b" x="640" y="528" text-anchor="middle">期望在照明作用位置控制</text>
+  <text class="b" x="640" y="558" text-anchor="middle">遥控器具有明显的优势与局限</text>
+
+  <text class="t" x="1010" y="432" text-anchor="middle">自主行为</text>
+  <text class="b" x="1010" y="468" text-anchor="middle">目前较为基础</text>
+  <text class="b" x="1010" y="498" text-anchor="middle">在严格条件下受到认可</text>
+  <text class="b" x="1010" y="528" text-anchor="middle">用户希望保有控制</text>
+  <text class="b" x="1010" y="558" text-anchor="middle">智能化被视为具有潜力</text>
+
+  <text class="t" x="1360" y="432" text-anchor="middle">交互品质</text>
+  <text class="b" x="1360" y="468" text-anchor="middle">交互方式多样</text>
+  <text class="b" x="1360" y="498" text-anchor="middle">趣味性与挑战性</text>
+  <text class="b" x="1360" y="528" text-anchor="middle">触觉与美学品质</text>
+</svg>
