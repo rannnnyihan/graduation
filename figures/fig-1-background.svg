@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="896" viewBox="0 0 2000 896">
+  <style>
+    text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #111; }
+    .h { font-size: 36px; font-weight: 600; }
+    .s { font-size: 30px; font-weight: 600; }
+    .t { font-size: 30px; font-weight: 600; }
+    .b { font-size: 26px; font-weight: 400; }
+    .c { font-size: 22px; font-weight: 400; fill: #555; }
+    .hd { fill: #e2e2e2; stroke: #111; stroke-width: 3; }
+    .bx { fill: #fff; stroke: #111; stroke-width: 2.5; }
+    .gx { fill: #ededed; stroke: #111; stroke-width: 2.5; }
+    .ln { fill: none; stroke: #111; stroke-width: 2.5; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 标题栏 -->
+  <rect class="hd" x="30" y="22" width="566" height="92" rx="18"/>
+  <text class="h" x="313" y="81" text-anchor="middle">系统意图理解</text>
+  <rect class="hd" x="713" y="22" width="557" height="92" rx="18"/>
+  <text class="h" x="991" y="81" text-anchor="middle">用户介入需求</text>
+  <rect class="hd" x="1390" y="22" width="582" height="92" rx="18"/>
+  <text class="h" x="1681" y="81" text-anchor="middle">日常物体有形交互机会</text>
+  <path class="ln" d="M612 68 H698" stroke-width="4" marker-end="url(#a)"/>
+  <path class="ln" d="M1286 68 H1375" stroke-width="4" marker-end="url(#a)"/>
+
+  <!-- 第一栏 -->
+  <text class="s" x="313" y="205" text-anchor="middle">确定控制目标，结果未必合意</text>
+  <rect class="bx" x="39" y="252" width="270" height="122" rx="14"/>
+  <text class="t" x="174" y="303" text-anchor="middle">情境感知</text>
+  <text class="b" x="174" y="347" text-anchor="middle">识别当前活动</text>
+  <rect class="bx" x="336" y="252" width="254" height="122" rx="14"/>
+  <text class="t" x="463" y="303" text-anchor="middle">语音理解</text>
+  <text class="b" x="463" y="347" text-anchor="middle">一句多项指令</text>
+  <path class="ln" d="M174 376 L305 434" marker-end="url(#a)"/>
+  <path class="ln" d="M463 376 L322 434" marker-end="url(#a)"/>
+  <circle cx="313" cy="440" r="7" fill="#111"/>
+  <text class="b" x="200" y="430" text-anchor="middle" font-weight="600">初次执行</text>
+  <path class="ln" d="M306 446 L135 506" marker-end="url(#a)"/>
+  <path class="ln" d="M313 447 V506" marker-end="url(#a)"/>
+  <path class="ln" d="M320 446 L509 506" marker-end="url(#a)"/>
+  <rect class="bx" x="35" y="512" width="176" height="122" rx="14"/>
+  <text class="t" x="123" y="562" text-anchor="middle">台灯</text>
+  <text class="b" x="123" y="606" text-anchor="middle">“再亮一点”</text>
+  <rect class="bx" x="235" y="512" width="156" height="122" rx="14"/>
+  <text class="t" x="313" y="562" text-anchor="middle">空调</text>
+  <text class="b" x="313" y="606" text-anchor="middle">“先关掉”</text>
+  <rect class="bx" x="415" y="512" width="190" height="122" rx="14"/>
+  <text class="t" x="510" y="562" text-anchor="middle">窗帘</text>
+  <text class="b" x="510" y="606" text-anchor="middle">“留条缝”</text>
+  <text class="s" x="313" y="710" text-anchor="middle">初始表现“未必合你心意”</text>
+  <text class="c" x="313" y="800" text-anchor="middle">华为 AI 超感传感器；小米 Miloco；</text>
+  <text class="c" x="313" y="836" text-anchor="middle">华为小艺管家；小米中控屏 Max</text>
+
+  <!-- 第二栏 -->
+  <text class="s" x="991" y="205" text-anchor="middle">现有方式难以兼顾三类需求</text>
+  <g>
+    <rect class="bx" x="732" y="252" width="524" height="118" rx="14"/>
+    <path d="M746 252 H898 V370 H746 A14 14 0 0 1 732 356 V266 A14 14 0 0 1 746 252 Z" fill="#e2e2e2" stroke="#111" stroke-width="2.5"/>
+    <text class="t" x="815" y="322" text-anchor="middle">连续调节</text>
+    <text class="b" x="1077" y="321" text-anchor="middle">语音需多轮修正</text>
+  </g>
+  <g>
+    <rect class="bx" x="732" y="410" width="524" height="118" rx="14"/>
+    <path d="M746 410 H898 V528 H746 A14 14 0 0 1 732 514 V424 A14 14 0 0 1 746 410 Z" fill="#e2e2e2" stroke="#111" stroke-width="2.5"/>
+    <text class="t" x="815" y="480" text-anchor="middle">就地调节</text>
+    <text class="b" x="1077" y="479" text-anchor="middle">手机需逐级进入</text>
+  </g>
+  <g>
+    <rect class="bx" x="732" y="568" width="524" height="118" rx="14"/>
+    <path d="M746 568 H898 V686 H746 A14 14 0 0 1 732 672 V582 A14 14 0 0 1 746 568 Z" fill="#e2e2e2" stroke="#111" stroke-width="2.5"/>
+    <text class="t" x="815" y="638" text-anchor="middle">切换对象</text>
+    <text class="b" x="1077" y="637" text-anchor="middle">控制器依赖预设绑定</text>
+  </g>
+  <text class="c" x="991" y="800" text-anchor="middle">华为小艺管家；Kim 等，2024；</text>
+  <text class="c" x="991" y="836" text-anchor="middle">Aqara/格力/天猫精灵</text>
+
+  <!-- 第三栏 -->
+  <text class="s" x="1681" y="186" text-anchor="middle">依托日常物体承接</text>
+  <text class="s" x="1681" y="228" text-anchor="middle">低干扰介入与体验</text>
+  <rect class="bx" x="1396" y="262" width="272" height="150" rx="14"/>
+  <text class="t" x="1532" y="312" text-anchor="middle">局部情境线索</text>
+  <text class="b" x="1532" y="352" text-anchor="middle">聚焦桌面物体</text>
+  <text class="b" x="1532" y="390" text-anchor="middle">限定设备范围</text>
+  <rect class="bx" x="1694" y="262" width="272" height="150" rx="14"/>
+  <text class="t" x="1830" y="312" text-anchor="middle">近身实体媒介</text>
+  <text class="b" x="1830" y="352" text-anchor="middle">免发声免看屏</text>
+  <text class="b" x="1830" y="390" text-anchor="middle">就地连续直调</text>
+  <path class="ln" d="M1532 414 V456 H1830 V414"/>
+  <path class="ln" d="M1681 456 V532" marker-end="url(#a)"/>
+  <text class="b" x="1700" y="502" font-weight="600">协同承接</text>
+  <rect class="gx" x="1396" y="540" width="570" height="148" rx="14"/>
+  <text class="t" x="1681" y="596" text-anchor="middle">个人意图补充与体验价值</text>
+  <text class="b" x="1681" y="644" text-anchor="middle">连续调节/就地调节/切换对象</text>
+  <text class="c" x="1681" y="800" text-anchor="middle">Ubi-TOUCH，2023；Corsten 等，2013；</text>
+  <text class="c" x="1681" y="836" text-anchor="middle">Jang 与 Cha，2026</text>
+</svg>
