@@ -290,6 +290,24 @@ HomeCue的识别过程分为低频语义循环与逐帧动作循环。低频语�
     "threshold":  {"rotate": 0.80, "translate": 0.75, "hold": 0.80},
     "min_frames": {"rotate": 6, "translate": 4, "hold": 8}
   },
+  "adjust": {
+    "admission_ambiguous": {"min_item_score": 0.6, "min_overall_score": 0.75},
+    "admission_clear":     {"min_overall_score": 0.65},
+    "scene_flipping":      {"history_weight": 0.7},
+    "scene_new_objects":   {"history_weight": 0.4},
+    "device_cue_clear":    {"scene": 1.0, "function": 0.0, "state": 0.0},
+    "device_cue_weak":     {"scene": 0.3, "function": 0.4, "state": 0.3},
+    "occlusion_prone": {
+      "shapes": ["纹理圆柱", "组合形态"],
+      "rotate": {"contact": 0.20, "pose": 0.70, "direction": 0.10},
+      "alpha": 0.30
+    },
+    "box_slow_response":   {"alpha": 0.40},
+    "log_false_trigger":   {"threshold": "+0.05", "min_frames": "+2"},
+    "log_missed":          {"threshold": "-0.05", "min_frames": "-1"},
+    "threshold_range": [0.70, 0.90],
+    "min_frames_floor": 3
+  },
   "rules": {
     "rotate_aspect_ratio": 1.70,
     "rotate_min_duration_s": 0.3,
