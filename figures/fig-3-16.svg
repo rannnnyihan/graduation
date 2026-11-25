@@ -21,6 +21,9 @@
          font-weight: 400; font-size: 25px; fill: #1c2b3a; }
     .mw { font-family: "STIX Two Text", "Times New Roman", serif; font-style: italic;
           font-weight: 400; font-size: 25px; fill: #fff; }
+    .code { font-family: Menlo, "SF Mono", "PingFang SC", monospace; font-size: 22px;
+            font-weight: 400; fill: #1c2b3a; }
+    .ln { font-family: Menlo, "SF Mono", monospace; font-size: 20px; fill: #b0bac6; }
 </style>
   <rect width="1550" height="662" fill="#fff"/>
 <rect x="24" y="24" width="370" height="52" rx="26" fill="#e7f0fa" stroke="#c5d7ea" stroke-width="1.4"/><text class="stage" x="209.0" y="59" text-anchor="middle">1  上下文输入</text>
@@ -47,45 +50,40 @@
 <line x1="394" y1="565.0" x2="410" y2="565.0" stroke="#2f5f8a" stroke-width="1.6"/>
 <line x1="424" y1="359.5" x2="440" y2="359.5" stroke="#2f5f8a" stroke-width="2" marker-end="url(#arr)"/>
 <rect x="448" y="100" width="680" height="534" rx="14" fill="#f7fbfe" stroke="#8eafd0" stroke-width="1.6"/>
-<rect x="464" y="116" width="648" height="44" rx="8" fill="#fff" stroke="#d3dde8" stroke-width="1.3"/>
-<text class="b" x="788.0" y="146" text-anchor="middle">视觉语言模型：闭集类别、属性定义、结构化输出</text>
-<text class="h" x="476" y="196" text-anchor="start">控制物准入</text>
-<rect x="648" y="172" width="108" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="b" x="660" y="197" text-anchor="start">握持</text>
-<text class="m" x="726" y="197">G<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan></text>
-<rect x="764" y="172" width="108" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="b" x="776" y="197" text-anchor="start">倾斜</text>
-<text class="m" x="842" y="197">L<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan></text>
-<rect x="880" y="172" width="108" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="b" x="892" y="197" text-anchor="start">平移</text>
-<text class="m" x="958" y="197">T<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan></text>
-<rect x="996" y="172" width="108" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="b" x="1008" y="197" text-anchor="start">旋转</text>
-<text class="m" x="1074" y="197">R<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan></text>
-<text class="m" x="476" y="246">A<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> = (</tspan>G<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> </tspan>L<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> </tspan>T<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> </tspan>R<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal">)</tspan><tspan font-size="15" baseline-shift="9" font-style="normal">1/4</tspan><tspan font-style="normal">      </tspan>A<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> ≥ θ  ⇒  </tspan>i<tspan font-style="normal"> ∈ </tspan>P</text>
-<line x1="468" y1="268" x2="1108" y2="268" stroke="#d5e2ee" stroke-width="1.2"/>
-<text class="h" x="476" y="304" text-anchor="start">场景匹配</text>
-<rect x="648" y="280" width="140" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="m" x="662" y="305">0</text>
-<text class="b" x="700" y="305" text-anchor="start">无明确支持</text>
-<rect x="798" y="280" width="140" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="m" x="812" y="305">0.5</text>
-<text class="b" x="850" y="305" text-anchor="start">部分支持</text>
-<rect x="948" y="280" width="140" height="36" rx="8" fill="#fff" stroke="#c5d7ea" stroke-width="1.3"/>
-<text class="m" x="962" y="305">1</text>
-<text class="b" x="1000" y="305" text-anchor="start">明确支持</text>
-<text class="m" x="476" y="360">J<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(c)  =</tspan></text>
-<text class="m" x="748" y="344" text-anchor="middle">Σ<tspan font-size="17" baseline-shift="-6" font-style="italic">k</tspan><tspan font-style="normal"> min(o</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t,k</tspan><tspan font-style="normal">, p</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">c,k</tspan><tspan font-style="normal">)</tspan></text>
-<line x1="614" y1="354" x2="882" y2="354" stroke="#1c2b3a" stroke-width="1.3"/>
-<text class="m" x="748" y="378" text-anchor="middle">Σ<tspan font-size="17" baseline-shift="-6" font-style="italic">k</tspan><tspan font-style="normal"> max(o</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t,k</tspan><tspan font-style="normal">, p</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">c,k</tspan><tspan font-style="normal">)</tspan></text>
-<text class="m" x="918" y="366">c<tspan font-size="15" baseline-shift="9" font-style="normal">*</tspan><tspan font-style="normal"> = arg max</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">c</tspan><tspan font-style="normal">  J</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(c)</tspan></text>
-<line x1="468" y1="400" x2="1108" y2="400" stroke="#d5e2ee" stroke-width="1.2"/>
-<text class="h" x="476" y="438" text-anchor="start">设备路由</text>
-<text class="m" x="476" y="478">S<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(d) = Σ</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">k</tspan><tspan font-style="normal"> λ</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">k</tspan><tspan font-style="normal"> s</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t,k</tspan><tspan font-style="normal">(d)</tspan></text>
-<text class="m" x="808" y="478">π<tspan font-style="normal"> = argsort</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">d</tspan><tspan font-style="normal"> S</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(d)</tspan></text>
-<text class="dim" x="476" y="516" text-anchor="start">按情境相关度由高到低排列，首位作为初始目标</text>
+<rect x="464" y="116" width="648" height="448" rx="10" fill="#fbfcfe" stroke="#d5dee8" stroke-width="1.3"/>
+<rect x="464" y="116" width="648" height="40" rx="10" fill="#eef2f6"/>
+<rect x="464" y="136" width="648" height="20" fill="#eef2f6"/>
+<line x1="464" y1="156" x2="1112" y2="156" stroke="#e1e7ee" stroke-width="1"/>
+<circle cx="486" cy="136" r="5.5" fill="#ff5f57"/>
+<circle cx="504" cy="136" r="5.5" fill="#febc2e"/>
+<circle cx="522" cy="136" r="5.5" fill="#28c840"/>
+<text class="dim" x="788.0" y="142" text-anchor="middle">match.py</text>
+<text class="ln" x="500" y="184" text-anchor="end">1</text>
+<text class="code" x="518" y="184" xml:space="preserve"><tspan fill="#8250df">def </tspan><tspan fill="#1a6fb5">match</tspan><tspan fill="#1c2b3a">(frame, config):</tspan></text>
+<text class="ln" x="500" y="216" text-anchor="end">2</text>
+<text class="code" x="518" y="216" xml:space="preserve"><tspan fill="#1c2b3a">    obj = </tspan><tspan fill="#1a6fb5">vlm.parse</tspan><tspan fill="#1c2b3a">(frame)</tspan></text>
+<text class="ln" x="500" y="248" text-anchor="end">3</text>
+<text class="code" x="518" y="248" xml:space="preserve"><tspan fill="#1c2b3a">    </tspan><tspan fill="#8b97a6"># 握持、倾斜、平移、旋转</tspan></text>
+<text class="ln" x="500" y="280" text-anchor="end">4</text>
+<text class="code" x="518" y="280" xml:space="preserve"><tspan fill="#1c2b3a">    A = (G * L * T * R) ** </tspan><tspan fill="#c8743a">0.25</tspan></text>
+<text class="ln" x="500" y="312" text-anchor="end">5</text>
+<text class="code" x="518" y="312" xml:space="preserve"><tspan fill="#1c2b3a">    P = [i </tspan><tspan fill="#8250df">for</tspan><tspan fill="#1c2b3a"> i </tspan><tspan fill="#8250df">in</tspan><tspan fill="#1c2b3a"> obj </tspan><tspan fill="#8250df">if</tspan><tspan fill="#1c2b3a"> A[i] >= theta]</tspan></text>
+<text class="ln" x="500" y="344" text-anchor="end">6</text>
+<text class="code" x="518" y="344" xml:space="preserve"><tspan fill="#1c2b3a"></tspan></text>
+<text class="ln" x="500" y="376" text-anchor="end">7</text>
+<text class="code" x="518" y="376" xml:space="preserve"><tspan fill="#1c2b3a">    g = </tspan><tspan fill="#1a6fb5">vlm.grade</tspan><tspan fill="#1c2b3a">(frame)</tspan><tspan fill="#8b97a6">  # 0 / 0.5 / 1</tspan></text>
+<text class="ln" x="500" y="408" text-anchor="end">8</text>
+<text class="code" x="518" y="408" xml:space="preserve"><tspan fill="#1c2b3a">    c = </tspan><tspan fill="#1a6fb5">argmax</tspan><tspan fill="#1c2b3a">(jaccard(g, proto))</tspan></text>
+<text class="ln" x="500" y="440" text-anchor="end">9</text>
+<text class="code" x="518" y="440" xml:space="preserve"><tspan fill="#1c2b3a"></tspan></text>
+<text class="ln" x="500" y="472" text-anchor="end">10</text>
+<text class="code" x="518" y="472" xml:space="preserve"><tspan fill="#1c2b3a">    S = </tspan><tspan fill="#1a6fb5">score</tspan><tspan fill="#1c2b3a">(config[c])</tspan></text>
+<text class="ln" x="500" y="504" text-anchor="end">11</text>
+<text class="code" x="518" y="504" xml:space="preserve"><tspan fill="#1c2b3a">    pi = </tspan><tspan fill="#1a6fb5">argsort</tspan><tspan fill="#1c2b3a">(S)</tspan></text>
+<text class="ln" x="500" y="536" text-anchor="end">12</text>
+<text class="code" x="518" y="536" xml:space="preserve"><tspan fill="#1c2b3a">    </tspan><tspan fill="#8250df">return</tspan><tspan fill="#1c2b3a"> P, devices(c), pi</tspan></text>
 <rect x="464" y="566" width="648" height="50" rx="10" fill="#2f5f8a" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="w" x="788.0" y="598" text-anchor="middle">控制关系    P     D     π</text>
+<text class="w" x="788.0" y="598" text-anchor="middle">视觉语言模型判定</text>
 <rect x="1178" y="100" width="348" height="118" rx="12" fill="#f3faf6" stroke="#b7dcc4" stroke-width="1.5"/>
 <text class="h" x="1196" y="136" text-anchor="start">控制物集合  P</text>
 <text class="b" x="1196" y="168" text-anchor="start">满足准入条件的物体</text>
