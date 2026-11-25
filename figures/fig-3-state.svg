@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="56mm" viewBox="0 0 1550 560">
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="560" viewBox="0 0 1550 560">
   <style>
     text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #1a1a1a; font-weight: 500; }
     .name { font-size: 34px; font-weight: 600; }
@@ -66,6 +66,6 @@
   <text class="labB" x="1310" y="392">长握 / 切换开关</text>
 
   <!-- S2 → S0 -->
-  <path d="M1085 345 Q690 650 285 355" fill="none" stroke="#aaa" stroke-width="2.2" stroke-dasharray="9 7" marker-end="url(#g)"/>
-  <text class="lab" x="690" y="534" text-anchor="middle" style="fill:#666">松手超过 5 s</text>
+  <path d="M1085 345 Q690 500 285 355" fill="none" stroke="#aaa" stroke-width="2.2" stroke-dasharray="9 7" marker-end="url(#g)"/>
+  <text class="lab" x="690" y="478" text-anchor="middle" style="fill:#666">松手超过 5 s</text>
 </svg>
