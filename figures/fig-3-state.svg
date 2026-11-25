@@ -25,21 +25,22 @@
   <circle cx="240" cy="250" r="110" fill="#fff" stroke="#3e6a85" stroke-width="2.6"/>
   <text class="name" x="240" y="236" text-anchor="middle">普通</text>
   <text class="sym" x="240" y="275" text-anchor="middle">S<tspan font-size="18" baseline-shift="-6">0</tspan></text>
-  <text class="desc" x="240" y="310" text-anchor="middle">日常取放不响应</text>
+  <text class="desc" x="240" y="306" text-anchor="middle">日常取放不响应</text>
+  <text class="desc" x="240" y="330" text-anchor="middle">完成准入与匹配</text>
 
   <!-- S1 准备 -->
   <circle cx="690" cy="250" r="110" fill="#f3f6f9" stroke="#3e6a85" stroke-width="2.6"/>
   <text class="name" x="690" y="236" text-anchor="middle">准备</text>
   <text class="sym" x="690" y="275" text-anchor="middle">S<tspan font-size="18" baseline-shift="-6">1</tspan></text>
-  <text class="desc" x="690" y="306" text-anchor="middle">匹配控制关系</text>
-  <text class="desc" x="690" y="330" text-anchor="middle">无交互反馈</text>
+  <text class="desc" x="690" y="306" text-anchor="middle">建立动作基准</text>
+  <text class="desc" x="690" y="330" text-anchor="middle">提示已就绪</text>
 
   <!-- S2 控制 -->
   <circle cx="1140" cy="250" r="110" fill="#3e6a85" stroke="#2c5068" stroke-width="2.6"/>
   <circle cx="1140" cy="250" r="99" fill="none" stroke="#c9d8e3" stroke-width="1.4"/>
   <text class="name" x="1140" y="236" text-anchor="middle" style="fill:#fff">控制</text>
   <text class="sym" x="1140" y="275" text-anchor="middle" style="fill:#dce6ee">S<tspan font-size="18" baseline-shift="-6">2</tspan></text>
-  <text class="desc" x="1140" y="306" text-anchor="middle" style="fill:#dce6ee">识别三种动作</text>
+  <text class="desc" x="1140" y="306" text-anchor="middle" style="fill:#dce6ee">初始目标为场景</text>
   <text class="desc" x="1140" y="330" text-anchor="middle" style="fill:#dce6ee">松手即暂停</text>
 
   <!-- S0 → S1 -->
@@ -49,11 +50,11 @@
 
   <!-- S1 → S0 -->
   <path class="arc" d="M605 320 Q465 440 325 320" marker-end="url(#k)"/>
-  <text class="lab" x="465" y="414" text-anchor="middle">解除重合<tspan class="note">（取消本次匹配）</tspan></text>
+  <text class="lab" x="465" y="414" text-anchor="middle">解除重合<tspan class="note">（取消本次准备）</tspan></text>
 
   <!-- S1 → S2 -->
   <path class="arc" d="M775 180 Q915 60 1055 180" marker-end="url(#k)"/>
-  <text class="labB" x="915" y="98" text-anchor="middle">轻倾复位</text>
+  <text class="labB" x="915" y="98" text-anchor="middle">倾斜激活</text>
   <text class="note" x="915" y="150" text-anchor="middle">且控制关系就绪</text>
 
   <!-- S2 自环 -->
