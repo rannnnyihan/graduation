@@ -17,7 +17,7 @@
 
 \subsection{情境信息驱动的场景联动}
 
-情境信息（Contextual Information）是描述与交互相关实体所处情境的信息。Dey将上下文（Context）定义为能够描述相关实体所处情境的信息，其中实体包括与用户和应用交互相关的人、地点及物体等\cite{dey2001context}。Zimmermann等进一步从个体属性、活动、位置、时间及关系五个方面归纳了上下文信息的构成\cite{zimmermann2007context}。在智能家居环境中，用户活动、物体属性、空间关系及设备状态等情境信息能够为系统理解家庭活动和组织设备服务提供依据。
+情境信息（Contextual Information）是描述与交互相关实体所处情境的信息。Dey将上下文（Context）定义为能够描述相关实体所处情境的信息，其中实体包括与用户和应用交互相关的人、地点及物体等\cite{ref180}。Zimmermann等进一步从个体属性、活动、位置、时间及关系五个方面归纳了上下文信息的构成\cite{zimmermann2007context}。在智能家居环境中，用户活动、物体属性、空间关系及设备状态等情境信息能够为系统理解家庭活动和组织设备服务提供依据。
 
 全屋智能通过设备互联将不同家居设备的功能整合至具体生活场景，使系统能够根据家庭情境组织多设备服务。现有场景联动的决策方式主要包括规则推理、机器学习及多模态大模型等。规则推理通过预设条件建立情境与设备操作之间的对应关系，具有较好的可理解性；机器学习能够从数据中学习用户活动规律，为服务决策提供依据，但需要较多数据且决策过程不够透明\cite{ref11}；多模态大模型则能够结合人物行为、物体及环境信息进行情境分析，并生成相应的设备控制指令\cite{ref119}。不同决策方式通过建立家庭情境与设备操作之间的关联，实现面向具体生活场景的多设备联动。情境判断的准确性会进一步影响设备执行结果与用户实际需求的匹配程度\cite{ref184}。
 
@@ -88,7 +88,7 @@
 
 \subsection{跨设备协同中的用户控制}
 
-混合主动交互（Mixed-Initiative Interaction）强调将系统的自动化处理与用户的主动操作结合起来，使用户能够根据实际需求调整或修正系统行为 \cite {ref147}。全屋智能中的用户控制包括场景配置和设备状态调节，前者用于修改系统后续的服务规则，后者用于满足用户当前的需求 \cite {ref37,ref95,ref152}，文主要关注设备状态调节。用户的调节需求会随着活动变化和个人感受不断产生。家庭照明实地研究也记录了用户根据环境光线和实际照明感受主动调整灯光的行为 \cite {niemantsverdriet2017lighting}。相关研究表明，控制入口是否方便使用、用户能否自由调整设备以及交互过程是否符合预期，都会影响用户的调节意愿，如图～\ref {fig:2-lighting-interaction}~ 所示 \cite {offermans2014lighting}。在持续性日常活动中，设备调节通常作为次要任务穿插进行，部分操作还需要用户前往相应的控制位置 \cite {ref53}。外围交互（Peripheral Interaction）研究关注如何将数字交互融入日常活动 \cite {ref100,ref101}。因此，即时调节需要方便用户触达控制入口，并保持操作过程连贯，尽量减少对当前活动的干扰。
+混合主动交互（Mixed-Initiative Interaction）强调将系统的自动化处理与用户的主动操作结合起来，使用户能够根据实际需求调整或修正系统行为 \cite {ref147}。全屋智能中的用户控制包括场景配置和设备状态调节，前者用于修改系统后续的服务规则，后者用于满足用户当前的需求 \cite {ref37,ref95,ref152}，本文主要关注设备状态调节。用户的调节需求会随着活动变化和个人感受不断产生。家庭照明实地研究也记录了用户根据环境光线和实际照明感受主动调整灯光的行为 \cite {niemantsverdriet2017lighting}。相关研究表明，控制入口是否方便使用、用户能否自由调整设备以及交互过程是否符合预期，都会影响用户的调节意愿，如图~\ref{fig:2-lighting-interaction}~所示 \cite {offermans2014lighting}。在持续性日常活动中，设备调节通常作为次要任务穿插进行，部分操作还需要用户前往相应的控制位置 \cite {ref53}。外围交互（Peripheral Interaction）研究关注如何将数字交互融入日常活动 \cite {ref100,ref101}。因此，即时调节需要方便用户触达控制入口，并保持操作过程连贯，尽量减少对当前活动的干扰。
 
 \begin{figure}[H]
   \centering
@@ -182,17 +182,17 @@
     \toprule
     \textbf{物理信息\newline 来源} & \textbf{输入维度} & \textbf{核心变量} & \textbf{常见动作} & \textbf{可支持的\newline 交互任务} & \textbf{主要体验风险} & \textbf{文献依据} \\
     \midrule
-    \textbf{物体自身\newline 属性} & 身份与\newline 属性 & 形状、尺寸、\newline 材质、表面、\newline 重量 & 选择、放置\newline 接触 & 功能提示、\newline 控制入口\newline 识别、\newline 特定控制器 & 物体原有用途与\newline 新增控制冲突；\newline 不同用户\newline 理解不同 & \cite{ref39,ref41,ref52,ref53,ref59} \\
+    \textbf{物体自身\newline 属性} & 身份与\newline 属性 & 形状、尺寸、\newline 材质、表面、\newline 重量 & 选择、放置、\newline 接触 & 功能提示、\newline 控制入口\newline 识别、\newline 特定控制器 & 物体原有用途与\newline 新增控制冲突；\newline 不同用户\newline 理解不同 & \cite{ref39,ref41,ref52,ref53,ref59} \\
     \midrule
-    \textbf{物体状态\newline 变化} & 姿态型 & 朝向、角度、\newline 倾斜 & 旋转、翻转\newline 倾斜 & 连续调节、\newline 模式选择 & 角度与数值\newline 对应不清；\newline 操作边界不明显 & \cite{ref54,ref49,ref53,ref81} \\
+    \textbf{物体状态\newline 变化} & 姿态型 & 朝向、角度、\newline 倾斜 & 旋转、翻转、\newline 倾斜 & 连续调节、\newline 模式选择 & 角度与数值\newline 对应不清；\newline 操作边界不明显 & \cite{ref54,ref49,ref53,ref81} \\
     \cmidrule(l){2-7}
      & 位移型 & 位置、距离、\newline 方向、速度 & 推、拉、\newline 滑动、移动 & 参数增减、\newline 设备选择、\newline 空间导航 & 目标选择和\newline 参数调节混淆；\newline 移动误差和\newline 跟踪丢失 & \cite{ref45,ref82} \\
     \cmidrule(l){2-7}
-     & 形变型 & 弯曲、压缩、\newline 拉伸、扭转\newline 程度 & 挤压、弯折\newline 拉伸 & 连续输入、\newline 强度或\newline 状态表达 & 施力差异、\newline 材料疲劳、\newline 输入精度不足 & \cite{ref51,ref78} \\
+     & 形变型 & 弯曲、压缩、\newline 拉伸、扭转\newline 程度 & 挤压、弯折、\newline 拉伸 & 连续输入、\newline 强度或\newline 状态表达 & 施力差异、\newline 材料疲劳、\newline 输入精度不足 & \cite{ref51,ref78} \\
     \midrule
-    \textbf{物体间\newline 关系} & 空间\newline 关系型 & 邻近、距离、\newline 相对位置、\newline 排列 & 靠近、远离\newline 放置、排列 & 目标设备\newline 选择、\newline 设备分组 & 位置含义\newline 依赖视角；\newline 家庭空间变化\newline 造成歧义 & \cite{ref39,ref76,ref70} \\
+    \textbf{物体间\newline 关系} & 空间\newline 关系型 & 邻近、距离、\newline 相对位置、\newline 排列 & 靠近、远离、\newline 放置、排列 & 目标设备\newline 选择、\newline 设备分组 & 位置含义\newline 依赖视角；\newline 家庭空间变化\newline 造成歧义 & \cite{ref39,ref76,ref70} \\
     \cmidrule(l){2-7}
-     & 组合\newline 结构型 & 连接、分离、\newline 插入、组合 & 拼接、拆分\newline 插入、重组 & 场景联动、\newline 设备分组、\newline 控制组合 & 结构状态与\newline 数字状态\newline 不同步；\newline 组合规则\newline 学习成本高 & \cite{ref40,ref47,ref75,ref77} \\
+     & 组合\newline 结构型 & 连接、分离、\newline 插入、组合 & 拼接、拆分、\newline 插入、重组 & 场景联动、\newline 设备分组、\newline 控制组合 & 结构状态与\newline 数字状态\newline 不同步；\newline 组合规则\newline 学习成本高 & \cite{ref40,ref47,ref75,ref77} \\
     \bottomrule
   \end{tabular}
   \par\vspace{3pt}
@@ -228,7 +228,7 @@
 
 无标记视觉跟踪已能将物体的平移和转动转化为连续输入。TangiAR采用指数加权移动平均抑制位姿抖动，但受几何对称性影响，无法区分圆柱体绕竖直轴的转动，且跟踪前需要手动对齐初始位姿\cite{ref194}。AhUI同样对位姿进行滤波平滑，并将物体的静态位姿与运动变化分别映射为不同的输入\cite{ref82}。因此，基于视觉感知的动作设计需要考虑物体的几何特征、操作过程中的遮挡及连续跟踪的稳定性。
 
-此外，家庭环境中的摄像头部署还需要考虑物理感知范围及其对用户隐私的影响。已有研究从摄像头的物理形态、感知特征及遮挡方式等方面探索隐私保护设计，强调感知范围与感知状态的可理解性\cite{pierce2020sensor,shalawadi2024privacy}。对于以桌面物体及手部动作为主要输入的有形交互，可以通过摄像头的安装位置、镜头朝向及视场角限定实际采集范围，减少对人物面部及非交互区域的图像采集，使视觉感知范围与交互任务的需求相匹配。
+此外，家庭环境中的摄像头部署还需要考虑物理感知范围及其对用户隐私的影响。已有研究从摄像头的物理形态、感知特征及遮挡方式等方面探索隐私保护设计，强调感知范围与感知状态的可理解性\cite{pierce2020sensor,shalawadi2024privacy}。
 
 
 随着视觉感知与多模态模型的发展，系统在检测物体位置和外观的基础上，还可以获取物体的语义信息。传统的物体检测与追踪主要依赖视觉特征判断物体类别及空间状态，而视觉语言模型（Vision-Language Model，VLM）能够结合图像与语言信息，对物体的具体属性和用途进行解释。例如，XR-Objects 系统利用 MediaPipe 完成物体检测，结合 ARCore 获取空间位置，再通过多模态大语言模型（Multimodal Large Language Model，MLLM）获取物体的详细信息，并生成与物体关联的增强现实交互菜单（图~\ref{fig:2-ref-xrobjects}）\cite{ref114}。ConceptGraphs以通用分割模型提取物体，由视觉语言模型为各物体生成描述，再由大语言模型推断物体之间的空间关系，无需额外训练即可构建开放词汇的三维场景图\cite{ref195}。这些研究展示了物体检测、空间定位与语义理解相结合的实现方式，但其主要面向物体信息获取与数字界面交互，并未直接处理日常物体连续操作的识别问题。
