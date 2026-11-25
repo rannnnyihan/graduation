@@ -479,15 +479,15 @@
 \begin{table}[H]
   \centering
   \zihao{-5}
-  \setlength{\tabcolsep}{3pt}
-  \renewcommand{\arraystretch}{1.35}
-  \bicaption{四类上下文在识别机制中的信息来源、核心字段与作用}{Information sources, core fields and roles of the four context types in the recognition mechanism}
+  \setlength{\tabcolsep}{4pt}
+  \renewcommand{\arraystretch}{1.2}
+  \bicaption{四类上下文在识别机制中的信息来源、核心字段与作用}{Information sources, core fields and roles of four context types}
   \label{tab:context-method}
   \begin{tabular}{@{}
-    >{\raggedright\arraybackslash}p{2.15cm}
-    >{\raggedright\arraybackslash}p{3.35cm}
-    >{\raggedright\arraybackslash}p{5.15cm}
-    >{\raggedright\arraybackslash}p{4.15cm}@{}}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{2.4cm}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{3.35cm}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{5cm}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{3.92cm}@{}}
     \toprule
     \textbf{上下文类型} &
     \textbf{信息来源} &
@@ -496,23 +496,23 @@
     \midrule
     物体上下文
     & 桌面图像、候选形态池
-    & 长方盒体、纹理圆柱、\newline 组合形态；握持、倾斜、\newline 平移及旋转可行性；\newline 视觉可观测性
+    & 长方盒体、纹理圆柱、组合形态；\newline 握持、倾斜、平移及旋转可行性；\newline 视觉可观测性
     & 计算适用性$A_i$，\newline 确定控制物集合$P$ \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     场景上下文
     & 桌面图像、场景原型表
-    & 场景名称、典型物品、\newline 物品组合、空间关系、\newline 冲突线索
+    & 场景名称、典型物品、物品组合、\newline 空间关系、冲突线索
     & 计算场景匹配度$J_t(c)$，\newline 确定当前场景 \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     设备上下文
     & 场景—设备关联表、\newline 设备状态
-    & 场景标识、关联设备、\newline 设备功能、可调参数\newline 及运行状态
+    & 场景标识、关联设备、设备功能、\newline 可调参数及运行状态
     & 确定候选设备集合$D$，\newline 计算相关度$S_t(d)$，\newline 形成推荐序列$\pi_t$ \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     交互上下文
     & 连续视频帧、\newline 手部与物体追踪结果
-    & 手物区域重合、\newline 相对位移、姿态变化、\newline 握持时长及观测质量
-    & 计算动作置信度$C_t(a)$，\newline 确认有效动作\newline 及其交互含义 \\
+    & 手物区域重合、相对位移、\newline 姿态变化、握持时长及观测质量
+    & 计算动作置信度$C_t(a)$，\newline 确认有效动作及其交互含义 \\
     \bottomrule
   \end{tabular}
 \end{table}
