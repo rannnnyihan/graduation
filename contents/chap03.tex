@@ -739,23 +739,15 @@
   \end{tabular}
 \end{table}
 
-上述指标的测试结果如表~\ref{tab:3-match-result}~所示。控制物精确率为85.3\%，召回率为90.6\%，场景匹配准确率与推荐覆盖率均为90.0\%，首位设备命中率为70.0\%。具体到30组样本，21组直接命中首选设备，6组的首选设备虽未排在首位，但仍在推荐序列内，可通过旋转操作纠正，其余3组未覆盖首选设备。误差主要有两个来源。一是桌面物品用途多样，控制物准入出现误判；二是部分样本的情境线索较弱，需要结合时间和设备状态才能判断场景与设备的关联。
+上述指标的测试结果如图~\ref{fig:3-valid-match}~所示。控制物精确率为85.3\%，召回率为90.6\%，场景匹配准确率与推荐覆盖率均为90.0\%，首位设备命中率为70.0\%。具体到30组样本，21组直接命中首选设备，6组的首选设备虽未排在首位，但仍在推荐序列内，可通过旋转操作纠正，其余3组未覆盖首选设备。误差主要有两个来源。一是桌面物品用途多样，控制物准入出现误判；二是部分样本的情境线索较弱，需要结合时间和设备状态才能判断场景与设备的关联。
 
-\begin{table}[H]
+\begin{figure}[H]
   \centering
-  \zihao{5}
-  \renewcommand{\arraystretch}{1.15}
+  \includegraphics[width=0.92\textwidth]{figures/fig-3-valid-match.png}
   \bicaption{情境与设备匹配测试结果}
   {Results of context and device matching}
-  \label{tab:3-match-result}
-  \begin{tabular}{@{}lccccc@{}}
-    \toprule
-    \textbf{指标} & 控制物精确率 & 控制物召回率 & 场景匹配准确率 & 首位设备命中率 & 推荐设备覆盖率 \\
-    \midrule
-    结果 & 85.3\% & 90.6\% & 90.0\% & 70.0\% & 90.0\% \\
-    \bottomrule
-  \end{tabular}
-\end{table}
+  \label{fig:3-valid-match}
+\end{figure}
 
 \textbf{（2）跨形态有形控制有效性验证}
 
@@ -788,7 +780,23 @@
 
 评价以单次完整操作为单位，根据操作视频建立参考标注，与系统输出逐次比较。四类控制动作用精确率、召回率与F1值衡量，日常操作产生的控制输出计入误检。执行结果符合率统计终端返回结果与预期一致的事件占比，核对内容包括目标设备、指令类型与预期状态。
 
-90次操作中，88次识别正确，整体准确率为97.8\%。平移与长握的召回率为100\%，倾斜与旋转各有1次识别偏差，召回率均为94.4\%。预期控制事件共36次，来自18次平移与18次长握，其中30次终端执行结果与预期一致，符合率为83.3\%。
+四类动作的精确率、召回率、F1值与执行结果符合率如图~\ref{fig:3-valid-action}~所示，识别分布如图~\ref{fig:3-valid-cm}~所示。90次操作中，88次识别正确，整体准确率为97.8\%。倾斜的精确率、召回率与F1值分别为100\%、94.4\%和97.1\%，1次未产生输出；平移分别为94.7\%、100\%和97.3\%；长握三项均为100\%；旋转分别为100\%、94.4\%和97.1\%，1次被识别为平移。日常操作18次均未触发控制。预期控制事件共36次，来自18次平移与18次长握，其中30次终端执行结果与预期一致，符合率为83.3\%。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/fig-3-valid-action.png}
+  \bicaption{跨形态有形控制的识别与执行结果}
+  {Recognition and execution results of cross-shape tangible control}
+  \label{fig:3-valid-action}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{figures/fig-3-valid-cm.png}
+  \bicaption{动作识别混淆矩阵}
+  {Confusion matrix of action recognition}
+  \label{fig:3-valid-cm}
+\end{figure}
 
 未正确完成的操作可分为三类。动作识别错误包括动作类别判断偏差和日常操作被误触发；目标错误是动作识别正确，但控制对象切换到非期望设备；执行失败是终端返回结果与预期状态不一致。从动作表现看，平移与长握的位移和握持特征比较稳定，识别效果较好。倾斜与旋转更依赖物体朝向，而纹理圆柱与组合形态的局部图案、把手在握持和转动中容易被遮挡，朝向判断更容易波动。执行结果符合率低于识别准确率，说明部分误差出现在识别之后的目标匹配与终端回执环节。
 
