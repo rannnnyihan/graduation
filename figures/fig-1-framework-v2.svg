@@ -42,9 +42,9 @@
   <rect class="bx" x="402.0" y="178" width="262.0" height="64" rx="8"/>
   <text class="tt" x="533.0" y="219.0" text-anchor="middle">研究现状</text>
   <rect class="bx" x="680.0" y="178" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="811.0" y="219.0" text-anchor="middle">问题与意义</text>
+  <text class="tt" x="811.0" y="219.0" text-anchor="middle">研究问题与意义</text>
   <rect class="bx" x="958.0" y="178" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="1089.0" y="219.0" text-anchor="middle">方法与框架</text>
+  <text class="tt" x="1089.0" y="219.0" text-anchor="middle">研究方法与框架</text>
   <path class="ln" d="M255.0 242 V262.0"/>
   <path class="ln" d="M533.0 242 V262.0"/>
   <path class="ln" d="M811.0 242 V262.0"/>
@@ -58,24 +58,24 @@
   <text class="lbt" x="74" y="310.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="338.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="323.0" text-anchor="middle">自动化后仍需介入</text>
+  <text class="tc" x="255.0" y="323.0" text-anchor="middle">主动服务 → 用户介入</text>
   <rect class="gx" x="402.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="323.0" text-anchor="middle">日常物体可作媒介</text>
+  <text class="tc" x="533.0" y="323.0" text-anchor="middle">固定绑定 / 单一设备</text>
   <rect class="gx" x="680.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="323.0" text-anchor="middle">情境与实体互补</text>
+  <text class="tc" x="811.0" y="323.0" text-anchor="middle">情境线索 + 控制媒介</text>
   <rect class="gx" x="958.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="323.0" text-anchor="middle">跨设备规则待研究</text>
-  <rect class="pl" x="340.0" y="390" width="326" height="54" rx="27"/>
-  <text class="tp" x="503.0" y="426" text-anchor="middle">RQ1 跨设备交互方式</text>
-  <rect class="pl" x="706.0" y="390" width="298" height="54" rx="27"/>
-  <text class="tp" x="855.0" y="426" text-anchor="middle">RQ2 交互体验影响</text>
+  <text class="tc" x="1089.0" y="323.0" text-anchor="middle">跨设备映射与反馈</text>
+  <rect class="pl" x="270.0" y="390" width="382" height="54" rx="27"/>
+  <text class="tp" x="461.0" y="426" text-anchor="middle">RQ1 跨设备有形交互构建</text>
+  <rect class="pl" x="692.0" y="390" width="382" height="54" rx="27"/>
+  <text class="tp" x="883.0" y="426" text-anchor="middle">RQ2 任务表现与交互体验</text>
   <path class="ln" d="M255.0 346 V368.0"/>
   <path class="ln" d="M533.0 346 V368.0"/>
   <path class="ln" d="M811.0 346 V368.0"/>
   <path class="ln" d="M1089.0 346 V368.0"/>
   <path class="ln" d="M255.0 368.0 H1089.0"/>
-  <path class="ln" d="M503.0 368.0 V388" marker-end="url(#a)"/>
-  <path class="ln" d="M855.0 368.0 V388" marker-end="url(#a)"/>
+  <path class="ln" d="M461.0 368.0 V388" marker-end="url(#a)"/>
+  <path class="ln" d="M883.0 368.0 V388" marker-end="url(#a)"/>
   <rect class="mb" x="1256" y="96" width="224" height="340" rx="10"/>
   <text class="tm" x="1368.0" y="275" text-anchor="middle">文献研究</text>
   <path class="ln" d="M60 440 V486" marker-end="url(#a)"/>
@@ -87,13 +87,13 @@
   <text class="lbt" x="74" y="602.0" text-anchor="middle">研究</text>
   <text class="lbt" x="74" y="630.0" text-anchor="middle">任务</text>
   <rect class="bx" x="124.0" y="574" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="255.0" y="615.0" text-anchor="middle">有形交互原理</text>
+  <text class="tt" x="255.0" y="615.0" text-anchor="middle">情境服务与用户控制</text>
   <rect class="bx" x="402.0" y="574" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="533.0" y="615.0" text-anchor="middle">物体输入与识别</text>
+  <text class="tt" x="533.0" y="615.0" text-anchor="middle">日常物体有形交互</text>
   <rect class="bx" x="680.0" y="574" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="811.0" y="615.0" text-anchor="middle">主动服务中的介入</text>
+  <text class="tt" x="811.0" y="615.0" text-anchor="middle">物体感知与识别</text>
   <rect class="bx" x="958.0" y="574" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="1089.0" y="615.0" text-anchor="middle">映射与状态反馈</text>
+  <text class="tt" x="1089.0" y="615.0" text-anchor="middle">跨设备映射与反馈</text>
   <path class="ln" d="M255.0 638 V658.0"/>
   <path class="ln" d="M533.0 638 V658.0"/>
   <path class="ln" d="M811.0 638 V658.0"/>
@@ -107,13 +107,13 @@
   <text class="lbt" x="74" y="706.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="734.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="719.0" text-anchor="middle">判断物体是否适用</text>
+  <text class="tc" x="255.0" y="719.0" text-anchor="middle">活动情境 → 设备范围</text>
   <rect class="gx" x="402.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="719.0" text-anchor="middle">区分日常与控制</text>
+  <text class="tc" x="533.0" y="719.0" text-anchor="middle">可供性 → 动作输入</text>
   <rect class="gx" x="680.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="719.0" text-anchor="middle">明确当前控制目标</text>
+  <text class="tc" x="811.0" y="719.0" text-anchor="middle">语义 + 操作识别</text>
   <rect class="gx" x="958.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="719.0" text-anchor="middle">跨物体规则一致</text>
+  <text class="tc" x="1089.0" y="719.0" text-anchor="middle">实体 / 动作 / 功能映射</text>
   <rect class="pl" x="423.0" y="786" width="220" height="54" rx="27"/>
   <text class="tp" x="533.0" y="822" text-anchor="middle">理论基础</text>
   <rect class="pl" x="683.0" y="786" width="238" height="54" rx="27"/>
@@ -143,9 +143,9 @@
   <rect class="bx" x="346.4" y="970" width="206.4" height="64" rx="8"/>
   <text class="tt" x="449.6" y="1011.0" text-anchor="middle">问卷调查</text>
   <rect class="bx" x="568.8" y="970" width="206.4" height="64" rx="8"/>
-  <text class="tt" x="672.0" y="1011.0" text-anchor="middle">形态筛选</text>
+  <text class="tt" x="672.0" y="1011.0" text-anchor="middle">控制物形态筛选</text>
   <rect class="bx" x="791.2" y="970" width="206.4" height="64" rx="8"/>
-  <text class="tt" x="894.4" y="1011.0" text-anchor="middle">方案比较</text>
+  <text class="tt" x="894.4" y="1011.0" text-anchor="middle">交互方案比较</text>
   <rect class="bx" x="1013.6" y="970" width="206.4" height="64" rx="8"/>
   <text class="tt" x="1116.8" y="1011.0" text-anchor="middle">动作与情境判定</text>
   <path class="ln" d="M227.2 1034 V1054.0"/>
@@ -162,13 +162,13 @@
   <text class="lbt" x="74" y="1102.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="1130.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="1115.0" text-anchor="middle">入口可达</text>
+  <text class="tc" x="255.0" y="1115.0" text-anchor="middle">可达 · 便捷 · 自然</text>
   <rect class="gx" x="402.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="1115.0" text-anchor="middle">跨设备便捷</text>
+  <text class="tc" x="533.0" y="1115.0" text-anchor="middle">盒体 / 圆柱 / 组合</text>
   <rect class="gx" x="680.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="1115.0" text-anchor="middle">操作自然</text>
+  <text class="tc" x="811.0" y="1115.0" text-anchor="middle">共享动作 + 动态映射</text>
   <rect class="gx" x="958.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="1115.0" text-anchor="middle">共享动作与动态映射</text>
+  <text class="tc" x="1089.0" y="1115.0" text-anchor="middle">四动作 × 三状态</text>
   <rect class="pl" x="223.0" y="1182" width="220" height="54" rx="27"/>
   <text class="tp" x="333.0" y="1218" text-anchor="middle">设计目标</text>
   <rect class="pl" x="483.0" y="1182" width="378" height="54" rx="27"/>
@@ -199,7 +199,7 @@
   <text class="lbt" x="74" y="1394.0" text-anchor="middle">研究</text>
   <text class="lbt" x="74" y="1422.0" text-anchor="middle">任务</text>
   <rect class="bx" x="124.0" y="1366" width="206.4" height="64" rx="8"/>
-  <text class="tt" x="227.2" y="1407.0" text-anchor="middle">服务蓝图</text>
+  <text class="tt" x="227.2" y="1407.0" text-anchor="middle">交互服务蓝图</text>
   <rect class="bx" x="346.4" y="1366" width="206.4" height="64" rx="8"/>
   <text class="tt" x="449.6" y="1407.0" text-anchor="middle">系统框架</text>
   <rect class="bx" x="568.8" y="1366" width="206.4" height="64" rx="8"/>
@@ -222,13 +222,13 @@
   <text class="lbt" x="74" y="1498.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="1526.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="1511.0" text-anchor="middle">语义初始化与实时控制</text>
+  <text class="tc" x="255.0" y="1511.0" text-anchor="middle">VLM 语义 + 本地追踪</text>
   <rect class="gx" x="402.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="1511.0" text-anchor="middle">统一动作跨设备控制</text>
+  <text class="tc" x="533.0" y="1511.0" text-anchor="middle">四动作 → 多设备控制</text>
   <rect class="gx" x="680.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="1511.0" text-anchor="middle">多端同步反馈</text>
+  <text class="tc" x="811.0" y="1511.0" text-anchor="middle">终端 + 灵动岛同步</text>
   <rect class="gx" x="958.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="1511.0" text-anchor="middle">控制关系可配置</text>
+  <text class="tc" x="1089.0" y="1511.0" text-anchor="middle">场景—设备可配置</text>
   <rect class="pl" x="261.0" y="1578" width="302" height="54" rx="27"/>
   <text class="tp" x="412.0" y="1614" text-anchor="middle">HomeCue 原型系统</text>
   <rect class="pl" x="603.0" y="1578" width="220" height="54" rx="27"/>
@@ -257,13 +257,13 @@
   <text class="lbt" x="74" y="1790.0" text-anchor="middle">研究</text>
   <text class="lbt" x="74" y="1818.0" text-anchor="middle">任务</text>
   <rect class="bx" x="124.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="255.0" y="1803.0" text-anchor="middle">被试内对照</text>
+  <text class="tt" x="255.0" y="1803.0" text-anchor="middle">34人 / 两条件</text>
   <rect class="bx" x="402.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="533.0" y="1803.0" text-anchor="middle">观影至办公任务</text>
+  <text class="tt" x="533.0" y="1803.0" text-anchor="middle">观影 → 办公阅读</text>
   <rect class="bx" x="680.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="811.0" y="1803.0" text-anchor="middle">绩效、负荷与体验</text>
+  <text class="tt" x="811.0" y="1803.0" text-anchor="middle">绩效 / 负荷 / 体验</text>
   <rect class="bx" x="958.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="1089.0" y="1803.0" text-anchor="middle">统计与访谈</text>
+  <text class="tt" x="1089.0" y="1803.0" text-anchor="middle">统计 + 访谈</text>
   <path class="ln" d="M255.0 1826 V1846.0"/>
   <path class="ln" d="M533.0 1826 V1846.0"/>
   <path class="ln" d="M811.0 1826 V1846.0"/>
@@ -277,13 +277,13 @@
   <text class="lbt" x="74" y="1894.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="1922.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="1907.0" text-anchor="middle">阅读用时缩短16%</text>
+  <text class="tc" x="255.0" y="1907.0" text-anchor="middle">阅读用时 ↓16%</text>
   <rect class="gx" x="402.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="1907.0" text-anchor="middle">任务负荷降低</text>
+  <text class="tc" x="533.0" y="1907.0" text-anchor="middle">任务负荷 ↓</text>
   <rect class="gx" x="680.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="1907.0" text-anchor="middle">流畅与使用意愿提升</text>
+  <text class="tc" x="811.0" y="1907.0" text-anchor="middle">流畅体验与意愿 ↑</text>
   <rect class="gx" x="958.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="1907.0" text-anchor="middle">负荷与流畅相关</text>
+  <text class="tc" x="1089.0" y="1907.0" text-anchor="middle">负荷↓ 与流畅↑ 相关</text>
   <rect class="pl" x="372.0" y="1974" width="238" height="54" rx="27"/>
   <text class="tp" x="491.0" y="2010" text-anchor="middle">交互体验验证</text>
   <rect class="pl" x="650.0" y="1974" width="322" height="54" rx="27"/>
