@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="66.8mm" viewBox="0 0 1550 668">
+<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="68mm" viewBox="0 0 1550 680">
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 1.2 L8.5 5 L0 8.8 Z" fill="#2f5f8a"/>
@@ -11,114 +11,114 @@
   <style>
     text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #1c2b3a;
            font-weight: 500; text-rendering: geometricPrecision; }
-    .stage { font-size: 26px; font-weight: 600; fill: #24527a; }
-    .stageG { font-size: 26px; font-weight: 600; fill: #246b45; }
-    .h { font-size: 25px; font-weight: 600; fill: #1c2b3a; }
-    .b { font-size: 22px; fill: #3d4c5c; }
-    .dim { font-size: 21px; fill: #5c6b7a; }
-    .cap { font-size: 24px; font-weight: 600; fill: #555; }
-    .w { font-size: 24px; font-weight: 600; fill: #fff; }
+    .stage { font-size: 30px; font-weight: 600; fill: #24527a; }
+    .stageG { font-size: 30px; font-weight: 600; fill: #246b45; }
+    .h { font-size: 28px; font-weight: 600; fill: #1c2b3a; }
+    .b { font-size: 26px; fill: #3d4c5c; }
+    .dim { font-size: 23px; fill: #5c6b7a; }
+    .cap { font-size: 30px; font-weight: 600; fill: #555; }
+    .w { font-size: 28px; font-weight: 600; fill: #fff; }
     .m { font-family: "STIX Two Text", "Times New Roman", serif; font-style: italic;
-         font-weight: 400; font-size: 25px; fill: #1c2b3a; }
+         font-weight: 400; font-size: 28px; fill: #1c2b3a; }
     .mw { font-family: "STIX Two Text", "Times New Roman", serif; font-style: italic;
-          font-weight: 400; font-size: 25px; fill: #fff; }
+          font-weight: 400; font-size: 28px; fill: #fff; }
     .code { font-family: Menlo, "SF Mono", "PingFang SC", monospace; font-size: 22px;
             font-weight: 400; fill: #1c2b3a; }
     .ln { font-family: Menlo, "SF Mono", monospace; font-size: 20px; fill: #b0bac6; }
 </style>
-  <rect width="1550" height="668" fill="#fff"/>
-<text class="cap" x="156.0" y="46" text-anchor="middle">输入</text>
-<text class="cap" x="758.0" y="46" text-anchor="middle">结构化判定</text>
-<text class="cap" x="1377.0" y="46" text-anchor="middle">输出</text>
-<rect x="16" y="72.0" width="280" height="108" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
-<text class="h" x="156.0" y="120.0" text-anchor="middle">桌面图像</text>
-<text class="dim" x="156.0" y="150.0" text-anchor="middle" style="font-size:19px">物品组合与空间关系</text>
-<rect x="16" y="226.66666666666666" width="280" height="108" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
-<text class="h" x="156.0" y="274.66666666666663" text-anchor="middle">物体实例</text>
-<text class="dim" x="156.0" y="304.7" text-anchor="middle" style="font-size:19px">形态、轮廓与纹理</text>
-<rect x="16" y="381.3333333333333" width="280" height="108" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
-<text class="h" x="156.0" y="429.3333333333333" text-anchor="middle">场景线索</text>
-<text class="dim" x="156.0" y="459.3" text-anchor="middle" style="font-size:19px">组合、关系与冲突</text>
-<rect x="16" y="536.0" width="280" height="108" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
-<text class="h" x="156.0" y="584.0" text-anchor="middle">用户配置</text>
-<text class="dim" x="156.0" y="614.0" text-anchor="middle" style="font-size:19px">关联、状态与时段</text>
-<rect x="328" y="72" width="860" height="572" rx="6" fill="#fbfcfd" stroke="#c5d0dc" stroke-width="1.3"/>
-<rect x="344" y="150" width="828" height="40" rx="8" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.4"/>
-<text class="h" x="758.0" y="177" text-anchor="middle">视觉语言模型</text>
-<ellipse cx="478.7" cy="228.0" rx="92.0" ry="26.0" fill="#dbe5ef" stroke="#2f5f8a" stroke-width="1.8"/>
-<text class="b" x="478.66666666666663" y="236" text-anchor="middle">物体上下文</text>
-<ellipse cx="758.0" cy="228.0" rx="92.0" ry="26.0" fill="#dbe5ef" stroke="#2f5f8a" stroke-width="1.8"/>
-<text class="b" x="758.0" y="236" text-anchor="middle">场景上下文</text>
-<ellipse cx="1037.3" cy="228.0" rx="92.0" ry="26.0" fill="#dbe5ef" stroke="#2f5f8a" stroke-width="1.8"/>
-<text class="b" x="1037.3333333333333" y="236" text-anchor="middle">设备上下文</text>
-<line x1="575" y1="228" x2="662" y2="228" stroke="#2f5f8a" stroke-width="1.6" marker-end="url(#arr)"/>
-<text class="dim" x="618.3333333333333" y="220" text-anchor="middle">情境线索</text>
-<line x1="854" y1="228" x2="941" y2="228" stroke="#2f5f8a" stroke-width="1.6" marker-end="url(#arr)"/>
-<text class="dim" x="897.6666666666666" y="220" text-anchor="middle">关联</text>
-<text class="dim" x="352" y="290" text-anchor="start">信息要素</text>
-<rect x="350.0" y="296" width="257.3333333333333" height="92" rx="8" fill="none" stroke="#8fa7bd" stroke-width="1.3" stroke-dasharray="5 4"/>
-<ellipse cx="411.3" cy="320.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="411" y="326" text-anchor="middle" style="font-size:18px">握持 <tspan class="m" style="font-size:19px">G<tspan font-size="13" baseline-shift="-6" font-style="italic">i</tspan></tspan></text>
-<ellipse cx="542.0" cy="320.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="542" y="326" text-anchor="middle" style="font-size:18px">倾斜 <tspan class="m" style="font-size:19px">L<tspan font-size="13" baseline-shift="-6" font-style="italic">i</tspan></tspan></text>
-<ellipse cx="411.3" cy="360.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="411" y="366" text-anchor="middle" style="font-size:18px">平移 <tspan class="m" style="font-size:19px">T<tspan font-size="13" baseline-shift="-6" font-style="italic">i</tspan></tspan></text>
-<ellipse cx="542.0" cy="360.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="542" y="366" text-anchor="middle" style="font-size:18px">旋转 <tspan class="m" style="font-size:19px">R<tspan font-size="13" baseline-shift="-6" font-style="italic">i</tspan></tspan></text>
-<rect x="629.3333333333334" y="296" width="257.3333333333333" height="92" rx="8" fill="none" stroke="#8fa7bd" stroke-width="1.3" stroke-dasharray="5 4"/>
-<ellipse cx="690.7" cy="320.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="691" y="326" text-anchor="middle" style="font-size:18px">典型物品</text>
-<ellipse cx="821.3" cy="320.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="821" y="326" text-anchor="middle" style="font-size:18px">物品组合</text>
-<ellipse cx="690.7" cy="360.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="691" y="366" text-anchor="middle" style="font-size:18px">空间关系</text>
-<ellipse cx="821.3" cy="360.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="821" y="366" text-anchor="middle" style="font-size:18px">冲突线索</text>
-<rect x="908.6666666666666" y="296" width="257.3333333333333" height="92" rx="8" fill="none" stroke="#8fa7bd" stroke-width="1.3" stroke-dasharray="5 4"/>
-<ellipse cx="970.0" cy="320.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="970" y="326" text-anchor="middle" style="font-size:18px">场景关联</text>
-<ellipse cx="1100.7" cy="320.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="1101" y="326" text-anchor="middle" style="font-size:18px">设备状态</text>
-<ellipse cx="970.0" cy="360.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="970" y="366" text-anchor="middle" style="font-size:18px">时段</text>
-<ellipse cx="1100.7" cy="360.0" rx="59.3" ry="17.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
-<text class="dim" x="1101" y="366" text-anchor="middle" style="font-size:18px">最近调节</text>
-<line x1="479" y1="388" x2="479" y2="406" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="350.0" y="406" width="257.3333333333333" height="108" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
-<path d="M350 412 a6 6 0 0 1 6 -6 H601 a6 6 0 0 1 6 6 V440 H350 Z" fill="#2f5f8a"/>
-<text class="w" x="478.66666666666663" y="430" text-anchor="middle">控制物准入</text>
-<text class="m" x="479" y="482" text-anchor="middle" style="font-size:22px">A<tspan font-size="15" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> = (</tspan>G<tspan font-size="15" baseline-shift="-6" font-style="italic">i</tspan>L<tspan font-size="15" baseline-shift="-6" font-style="italic">i</tspan>T<tspan font-size="15" baseline-shift="-6" font-style="italic">i</tspan>R<tspan font-size="15" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal">)</tspan><tspan font-size="14" baseline-shift="9" font-style="normal">1/4</tspan></text>
-<line x1="758" y1="388" x2="758" y2="406" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="629.3333333333334" y="406" width="257.3333333333333" height="108" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
-<path d="M629 412 a6 6 0 0 1 6 -6 H881 a6 6 0 0 1 6 6 V440 H629 Z" fill="#2f5f8a"/>
-<text class="w" x="758.0" y="430" text-anchor="middle">场景匹配</text>
-<text class="m" x="758" y="482" text-anchor="middle" style="font-size:22px">c<tspan font-size="15" baseline-shift="9" font-style="normal">*</tspan><tspan font-style="normal"> = arg max </tspan>J<tspan font-size="15" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>c<tspan font-style="normal">)</tspan></text>
-<line x1="1037" y1="388" x2="1037" y2="406" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="908.6666666666666" y="406" width="257.3333333333333" height="108" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
-<path d="M909 412 a6 6 0 0 1 6 -6 H1160 a6 6 0 0 1 6 6 V440 H909 Z" fill="#2f5f8a"/>
-<text class="w" x="1037.3333333333333" y="430" text-anchor="middle">设备路由</text>
-<text class="m" x="1037" y="482" text-anchor="middle" style="font-size:22px">π<tspan font-style="normal"> = argsort </tspan>S<tspan font-size="15" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">)</tspan></text>
-<line x1="479" y1="514" x2="479" y2="542" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="352.0" y="542" width="253.33333333333331" height="40" rx="20" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="b" x="479" y="568" text-anchor="middle">控制物集合 <tspan class="m">P</tspan></text>
-<line x1="758" y1="514" x2="758" y2="542" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="631.3333333333334" y="542" width="253.33333333333331" height="40" rx="20" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="b" x="758" y="568" text-anchor="middle">场景设备集合 <tspan class="m">D</tspan></text>
-<line x1="1037" y1="514" x2="1037" y2="542" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="910.6666666666666" y="542" width="253.33333333333331" height="40" rx="20" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="b" x="1037" y="568" text-anchor="middle">推荐序列 <tspan class="m">π</tspan></text>
-<rect x="1220" y="72.0" width="314" height="108" rx="4" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="h" x="1377.0" y="118.0" text-anchor="middle" style="fill:#2f5f8a">控制物集合</text>
-<text class="m" x="1377.0" y="152.0" text-anchor="middle" style="font-size:22px">P<tspan font-style="normal"> = { </tspan>i<tspan font-style="normal"> ∣ </tspan>A<tspan font-size="17" baseline-shift="-6" font-style="italic">i</tspan><tspan font-style="normal"> ≥ </tspan>θ<tspan font-style="normal"> }</tspan></text>
-<rect x="1220" y="226.66666666666666" width="314" height="108" rx="4" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="h" x="1377.0" y="272.7" text-anchor="middle" style="fill:#2f5f8a">当前场景</text>
-<text class="m" x="1377.0" y="306.7" text-anchor="middle" style="font-size:22px">c<tspan font-size="15" baseline-shift="9" font-style="normal">*</tspan><tspan font-style="normal"> = arg max </tspan>J<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>c<tspan font-style="normal">)</tspan></text>
-<rect x="1220" y="381.3333333333333" width="314" height="108" rx="4" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
-<text class="h" x="1377.0" y="427.3" text-anchor="middle" style="fill:#2f5f8a">推荐序列</text>
-<text class="m" x="1377.0" y="461.3" text-anchor="middle" style="font-size:22px">π<tspan font-style="normal"> = argsort </tspan>S<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">)</tspan></text>
-<rect x="1220" y="536.0" width="314" height="108" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
+  <rect width="1550" height="680" fill="#fff"/>
+<text class="cap" x="156.0" y="48" text-anchor="middle">输入</text>
+<text class="cap" x="758.0" y="48" text-anchor="middle">结构化判定</text>
+<text class="cap" x="1377.0" y="48" text-anchor="middle">输出</text>
+<rect x="16" y="76.0" width="280" height="124" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
+<text class="h" x="156.0" y="132.0" text-anchor="middle">桌面图像</text>
+<text class="dim" x="156.0" y="168.0" text-anchor="middle">物品组合与空间关系</text>
+<rect x="16" y="228.0" width="280" height="124" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
+<text class="h" x="156.0" y="284.0" text-anchor="middle">物体实例</text>
+<text class="dim" x="156.0" y="320.0" text-anchor="middle">形态、轮廓与纹理</text>
+<rect x="16" y="380.0" width="280" height="124" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
+<text class="h" x="156.0" y="436.0" text-anchor="middle">场景线索</text>
+<text class="dim" x="156.0" y="472.0" text-anchor="middle">组合、关系与冲突</text>
+<rect x="16" y="532.0" width="280" height="124" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
+<text class="h" x="156.0" y="588.0" text-anchor="middle">用户配置</text>
+<text class="dim" x="156.0" y="624.0" text-anchor="middle">关联、状态与时段</text>
+<rect x="328" y="76" width="860" height="580" rx="6" fill="#fbfcfd" stroke="#c5d0dc" stroke-width="1.3"/>
+<rect x="344" y="98" width="828" height="48" rx="8" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.4"/>
+<text class="h" x="758.0" y="131" text-anchor="middle">视觉语言模型</text>
+<ellipse cx="478.7" cy="194.0" rx="104.0" ry="30.0" fill="#dbe5ef" stroke="#2f5f8a" stroke-width="1.8"/>
+<text class="b" x="478.66666666666663" y="203" text-anchor="middle">物体上下文</text>
+<ellipse cx="758.0" cy="194.0" rx="104.0" ry="30.0" fill="#dbe5ef" stroke="#2f5f8a" stroke-width="1.8"/>
+<text class="b" x="758.0" y="203" text-anchor="middle">场景上下文</text>
+<ellipse cx="1037.3" cy="194.0" rx="104.0" ry="30.0" fill="#dbe5ef" stroke="#2f5f8a" stroke-width="1.8"/>
+<text class="b" x="1037.3333333333333" y="203" text-anchor="middle">设备上下文</text>
+<line x1="587" y1="194" x2="650" y2="194" stroke="#2f5f8a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text class="dim" x="618.3333333333333" y="186" text-anchor="middle">情境线索</text>
+<line x1="866" y1="194" x2="929" y2="194" stroke="#2f5f8a" stroke-width="1.6" marker-end="url(#arr)"/>
+<text class="dim" x="897.6666666666666" y="186" text-anchor="middle">关联</text>
+<text class="dim" x="352" y="266" text-anchor="start">信息要素</text>
+<rect x="350.0" y="274" width="257.3333333333333" height="116" rx="8" fill="none" stroke="#8fa7bd" stroke-width="1.3" stroke-dasharray="5 4"/>
+<ellipse cx="411.3" cy="304.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="411" y="312" text-anchor="middle" style="font-size:23px">握持 <tspan class="m" style="font-size:23px">G<tspan font-size="16" baseline-shift="-8" font-style="italic">i</tspan></tspan></text>
+<ellipse cx="542.0" cy="304.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="542" y="312" text-anchor="middle" style="font-size:23px">倾斜 <tspan class="m" style="font-size:23px">L<tspan font-size="16" baseline-shift="-8" font-style="italic">i</tspan></tspan></text>
+<ellipse cx="411.3" cy="352.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="411" y="360" text-anchor="middle" style="font-size:23px">平移 <tspan class="m" style="font-size:23px">T<tspan font-size="16" baseline-shift="-8" font-style="italic">i</tspan></tspan></text>
+<ellipse cx="542.0" cy="352.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="542" y="360" text-anchor="middle" style="font-size:23px">旋转 <tspan class="m" style="font-size:23px">R<tspan font-size="16" baseline-shift="-8" font-style="italic">i</tspan></tspan></text>
+<rect x="629.3333333333334" y="274" width="257.3333333333333" height="116" rx="8" fill="none" stroke="#8fa7bd" stroke-width="1.3" stroke-dasharray="5 4"/>
+<ellipse cx="690.7" cy="304.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="691" y="312" text-anchor="middle" style="font-size:23px">典型物品</text>
+<ellipse cx="821.3" cy="304.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="821" y="312" text-anchor="middle" style="font-size:23px">物品组合</text>
+<ellipse cx="690.7" cy="352.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="691" y="360" text-anchor="middle" style="font-size:23px">空间关系</text>
+<ellipse cx="821.3" cy="352.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="821" y="360" text-anchor="middle" style="font-size:23px">冲突线索</text>
+<rect x="908.6666666666666" y="274" width="257.3333333333333" height="116" rx="8" fill="none" stroke="#8fa7bd" stroke-width="1.3" stroke-dasharray="5 4"/>
+<ellipse cx="970.0" cy="304.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="970" y="312" text-anchor="middle" style="font-size:23px">场景关联</text>
+<ellipse cx="1100.7" cy="304.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="1101" y="312" text-anchor="middle" style="font-size:23px">设备状态</text>
+<ellipse cx="970.0" cy="352.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="970" y="360" text-anchor="middle" style="font-size:23px">时段</text>
+<ellipse cx="1100.7" cy="352.0" rx="61.3" ry="21.0" fill="#fff" stroke="#a9b8c8" stroke-width="1.2"/>
+<text class="dim" x="1101" y="360" text-anchor="middle" style="font-size:23px">最近调节</text>
+<line x1="479" y1="390" x2="479" y2="408" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="350.0" y="408" width="257.3333333333333" height="132" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
+<path d="M350 414 a6 6 0 0 1 6 -6 H601 a6 6 0 0 1 6 6 V450 H350 Z" fill="#2f5f8a"/>
+<text class="w" x="478.66666666666663" y="437" text-anchor="middle">控制物准入</text>
+<text class="m" x="479" y="500" text-anchor="middle">A<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan><tspan font-style="normal"> = (</tspan>G<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan>L<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan>T<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan>R<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan><tspan font-style="normal">)</tspan><tspan font-size="16" baseline-shift="11" font-style="normal">1/4</tspan></text>
+<line x1="758" y1="390" x2="758" y2="408" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="629.3333333333334" y="408" width="257.3333333333333" height="132" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
+<path d="M629 414 a6 6 0 0 1 6 -6 H881 a6 6 0 0 1 6 6 V450 H629 Z" fill="#2f5f8a"/>
+<text class="w" x="758.0" y="437" text-anchor="middle">场景匹配</text>
+<text class="m" x="758" y="500" text-anchor="middle">c<tspan font-size="16" baseline-shift="11" font-style="normal">*</tspan><tspan font-style="normal"> = arg max </tspan>J<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>c<tspan font-style="normal">)</tspan></text>
+<line x1="1037" y1="390" x2="1037" y2="408" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="908.6666666666666" y="408" width="257.3333333333333" height="132" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
+<path d="M909 414 a6 6 0 0 1 6 -6 H1160 a6 6 0 0 1 6 6 V450 H909 Z" fill="#2f5f8a"/>
+<text class="w" x="1037.3333333333333" y="437" text-anchor="middle">设备路由</text>
+<text class="m" x="1037" y="500" text-anchor="middle">π<tspan font-style="normal"> = argsort </tspan>S<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">)</tspan></text>
+<line x1="479" y1="540" x2="479" y2="574" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="350.0" y="574" width="257.3333333333333" height="48" rx="24" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="b" x="479" y="606" text-anchor="middle">控制物集合 <tspan class="m">P</tspan></text>
+<line x1="758" y1="540" x2="758" y2="574" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="629.3333333333334" y="574" width="257.3333333333333" height="48" rx="24" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="b" x="758" y="606" text-anchor="middle">场景设备集合 <tspan class="m">D</tspan></text>
+<line x1="1037" y1="540" x2="1037" y2="574" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="908.6666666666666" y="574" width="257.3333333333333" height="48" rx="24" fill="#eef2f6" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="b" x="1037" y="606" text-anchor="middle">推荐序列 <tspan class="m">π</tspan></text>
+<rect x="1220" y="76.0" width="314" height="124" rx="4" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="h" x="1377.0" y="126.0" text-anchor="middle" style="fill:#2f5f8a">控制物集合</text>
+<text class="m" x="1377.0" y="170.0" text-anchor="middle">P<tspan font-style="normal"> = { </tspan>i<tspan font-style="normal"> ∣ </tspan>A<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan><tspan font-style="normal"> ≥ </tspan>θ<tspan font-style="normal"> }</tspan></text>
+<rect x="1220" y="228.0" width="314" height="124" rx="4" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="h" x="1377.0" y="278.0" text-anchor="middle" style="fill:#2f5f8a">当前场景</text>
+<text class="m" x="1377.0" y="322.0" text-anchor="middle">c<tspan font-size="16" baseline-shift="11" font-style="normal">*</tspan><tspan font-style="normal"> = arg max </tspan>J<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>c<tspan font-style="normal">)</tspan></text>
+<rect x="1220" y="380.0" width="314" height="124" rx="4" fill="#fff" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="h" x="1377.0" y="430.0" text-anchor="middle" style="fill:#2f5f8a">推荐序列</text>
+<text class="m" x="1377.0" y="474.0" text-anchor="middle">π<tspan font-style="normal"> = argsort </tspan>S<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">)</tspan></text>
+<rect x="1220" y="532.0" width="314" height="124" rx="4" fill="#f7f7f7" stroke="#aaaaaa" stroke-width="1.3"/>
 <text class="h" x="1377.0" y="584.0" text-anchor="middle">依据不足时</text>
-<text class="dim" x="1377.0" y="614.0" text-anchor="middle">保留已有场景</text>
-<line x1="300" y1="358.0" x2="324" y2="358.0" stroke="#2f5f8a" stroke-width="1.8" marker-end="url(#arr)"/>
-<line x1="1192" y1="358.0" x2="1216" y2="358.0" stroke="#2f5f8a" stroke-width="1.8" marker-end="url(#arr)"/>
+<text class="dim" x="1377.0" y="622.0" text-anchor="middle">保留已有场景</text>
+<line x1="300" y1="366.0" x2="324" y2="366.0" stroke="#2f5f8a" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="1192" y1="366.0" x2="1216" y2="366.0" stroke="#2f5f8a" stroke-width="1.8" marker-end="url(#arr)"/>
 </svg>
