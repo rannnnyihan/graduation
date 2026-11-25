@@ -51,7 +51,7 @@
 <rect x="405.0" y="264" width="720" height="96" rx="8" fill="#fff" stroke="#5b4f96" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text class="lab" x="419.0" y="291.0" style="fill:#5b4f96">信息要素</text>
 <rect x="419.0" y="304" width="165.5" height="40" rx="5" fill="#ebe8f5" stroke="#5b4f96" stroke-width="1"/>
-<text class="tag" x="501.8" y="332.0" text-anchor="middle">手物重合</text>
+<text class="tag" x="501.8" y="332.0" text-anchor="middle">手物区域重合</text>
 <rect x="594.5" y="304" width="165.5" height="40" rx="5" fill="#ebe8f5" stroke="#5b4f96" stroke-width="1"/>
 <text class="tag" x="677.2" y="332.0" text-anchor="middle">相对位移</text>
 <rect x="770.0" y="304" width="165.5" height="40" rx="5" fill="#ebe8f5" stroke="#5b4f96" stroke-width="1"/>
@@ -119,7 +119,7 @@
 <text class="m" x="1412.0" y="224" text-anchor="middle" style="font-size:26px">N<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal"> ≥ </tspan>n</text>
 <rect x="1284" y="270" width="250" height="508" rx="4" fill="#fff" stroke="#5b4f96" stroke-width="1.4"/>
 <text class="lab" x="1300" y="298" style="fill:#5b4f96">功能映射</text>
-<text class="h" x="1300.0" y="364.5" text-anchor="start" style="font-size:25px">轻倾复位</text>
+<text class="h" x="1300.0" y="364.5" text-anchor="start" style="font-size:25px">倾斜</text>
 <text class="lab" x="1520" y="362.5" text-anchor="end">准备态</text>
 <text class="dim" x="1300" y="394.5">激活控制</text>
 <line x1="1296" y1="427.0" x2="1522" y2="427.0" stroke="#e2dff0" stroke-width="1"/>
