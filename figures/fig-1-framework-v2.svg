@@ -5,8 +5,8 @@
     .hd { font-size: 28px; font-weight: 600; fill: #fff; }
     .ct { font-size: 28px; font-weight: 600; fill: #fff; }
     .sub { font-size: 27px; font-weight: 600; }
-    .tt { font-size: 24px; }
-    .tc { font-size: 24px; font-weight: 600; }
+    .tt { font-size: 24px; font-weight: 600; }
+    .tc { font-size: 23px; }
     .tp { font-size: 25px; font-weight: 600; }
     .tm { font-size: 25px; }
     .tr { font-size: 22px; fill: #444; }
@@ -58,13 +58,13 @@
   <text class="lbt" x="74" y="310.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="338.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="323.0" text-anchor="middle">主动服务 → 用户介入</text>
+  <text class="tc" x="255.0" y="323.0" text-anchor="middle">主动服务中的用户介入</text>
   <rect class="gx" x="402.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="323.0" text-anchor="middle">固定绑定 / 单一设备</text>
+  <text class="tc" x="533.0" y="323.0" text-anchor="middle">控制器依赖预设绑定</text>
   <rect class="gx" x="680.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="323.0" text-anchor="middle">情境线索 + 控制媒介</text>
+  <text class="tc" x="811.0" y="323.0" text-anchor="middle">情境线索与控制媒介</text>
   <rect class="gx" x="958.0" y="282" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="323.0" text-anchor="middle">跨设备映射与反馈</text>
+  <text class="tc" x="1089.0" y="323.0" text-anchor="middle">跨设备映射有待研究</text>
   <rect class="pl" x="270.0" y="390" width="382" height="54" rx="27"/>
   <text class="tp" x="461.0" y="426" text-anchor="middle">RQ1 跨设备有形交互构建</text>
   <rect class="pl" x="692.0" y="390" width="382" height="54" rx="27"/>
@@ -107,13 +107,13 @@
   <text class="lbt" x="74" y="706.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="734.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="719.0" text-anchor="middle">活动情境 → 设备范围</text>
+  <text class="tc" x="255.0" y="719.0" text-anchor="middle">情境约束设备范围</text>
   <rect class="gx" x="402.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="719.0" text-anchor="middle">可供性 → 动作输入</text>
+  <text class="tc" x="533.0" y="719.0" text-anchor="middle">可供性引导动作输入</text>
   <rect class="gx" x="680.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="719.0" text-anchor="middle">语义 + 操作识别</text>
+  <text class="tc" x="811.0" y="719.0" text-anchor="middle">语义与操作信息识别</text>
   <rect class="gx" x="958.0" y="678" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="719.0" text-anchor="middle">实体 / 动作 / 功能映射</text>
+  <text class="tc" x="1089.0" y="719.0" text-anchor="middle">实体、动作与功能映射</text>
   <rect class="pl" x="423.0" y="786" width="220" height="54" rx="27"/>
   <text class="tp" x="533.0" y="822" text-anchor="middle">理论基础</text>
   <rect class="pl" x="683.0" y="786" width="238" height="54" rx="27"/>
@@ -162,13 +162,13 @@
   <text class="lbt" x="74" y="1102.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="1130.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="1115.0" text-anchor="middle">可达 · 便捷 · 自然</text>
+  <text class="tc" x="255.0" y="1115.0" text-anchor="middle">可达、便捷与自然</text>
   <rect class="gx" x="402.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="1115.0" text-anchor="middle">盒体 / 圆柱 / 组合</text>
+  <text class="tc" x="533.0" y="1115.0" text-anchor="middle">三类控制物形态</text>
   <rect class="gx" x="680.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="1115.0" text-anchor="middle">共享动作 + 动态映射</text>
+  <text class="tc" x="811.0" y="1115.0" text-anchor="middle">跨形态共享与动态映射</text>
   <rect class="gx" x="958.0" y="1074" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="1115.0" text-anchor="middle">四动作 × 三状态</text>
+  <text class="tc" x="1089.0" y="1115.0" text-anchor="middle">四类动作与三种状态</text>
   <rect class="pl" x="223.0" y="1182" width="220" height="54" rx="27"/>
   <text class="tp" x="333.0" y="1218" text-anchor="middle">设计目标</text>
   <rect class="pl" x="483.0" y="1182" width="378" height="54" rx="27"/>
@@ -222,13 +222,13 @@
   <text class="lbt" x="74" y="1498.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="1526.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="1511.0" text-anchor="middle">VLM 语义 + 本地追踪</text>
+  <text class="tc" x="255.0" y="1511.0" text-anchor="middle">语义初始化与实时追踪</text>
   <rect class="gx" x="402.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="1511.0" text-anchor="middle">四动作 → 多设备控制</text>
+  <text class="tc" x="533.0" y="1511.0" text-anchor="middle">统一动作的跨设备控制</text>
   <rect class="gx" x="680.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="1511.0" text-anchor="middle">终端 + 灵动岛同步</text>
+  <text class="tc" x="811.0" y="1511.0" text-anchor="middle">终端与移动端同步反馈</text>
   <rect class="gx" x="958.0" y="1470" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="1511.0" text-anchor="middle">场景—设备可配置</text>
+  <text class="tc" x="1089.0" y="1511.0" text-anchor="middle">场景设备关联可配置</text>
   <rect class="pl" x="261.0" y="1578" width="302" height="54" rx="27"/>
   <text class="tp" x="412.0" y="1614" text-anchor="middle">HomeCue 原型系统</text>
   <rect class="pl" x="603.0" y="1578" width="220" height="54" rx="27"/>
@@ -257,13 +257,13 @@
   <text class="lbt" x="74" y="1790.0" text-anchor="middle">研究</text>
   <text class="lbt" x="74" y="1818.0" text-anchor="middle">任务</text>
   <rect class="bx" x="124.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="255.0" y="1803.0" text-anchor="middle">34人 / 两条件</text>
+  <text class="tt" x="255.0" y="1803.0" text-anchor="middle">被试内对照实验</text>
   <rect class="bx" x="402.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="533.0" y="1803.0" text-anchor="middle">观影 → 办公阅读</text>
+  <text class="tt" x="533.0" y="1803.0" text-anchor="middle">观影至办公阅读任务</text>
   <rect class="bx" x="680.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="811.0" y="1803.0" text-anchor="middle">绩效 / 负荷 / 体验</text>
+  <text class="tt" x="811.0" y="1803.0" text-anchor="middle">绩效、负荷与体验测量</text>
   <rect class="bx" x="958.0" y="1762" width="262.0" height="64" rx="8"/>
-  <text class="tt" x="1089.0" y="1803.0" text-anchor="middle">统计 + 访谈</text>
+  <text class="tt" x="1089.0" y="1803.0" text-anchor="middle">统计与访谈分析</text>
   <path class="ln" d="M255.0 1826 V1846.0"/>
   <path class="ln" d="M533.0 1826 V1846.0"/>
   <path class="ln" d="M811.0 1826 V1846.0"/>
@@ -277,13 +277,13 @@
   <text class="lbt" x="74" y="1894.0" text-anchor="middle">关键</text>
   <text class="lbt" x="74" y="1922.0" text-anchor="middle">结论</text>
   <rect class="gx" x="124.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="255.0" y="1907.0" text-anchor="middle">阅读用时 ↓16%</text>
+  <text class="tc" x="255.0" y="1907.0" text-anchor="middle">阅读用时缩短约16%</text>
   <rect class="gx" x="402.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="533.0" y="1907.0" text-anchor="middle">任务负荷 ↓</text>
+  <text class="tc" x="533.0" y="1907.0" text-anchor="middle">主观任务负荷降低</text>
   <rect class="gx" x="680.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="811.0" y="1907.0" text-anchor="middle">流畅体验与意愿 ↑</text>
+  <text class="tc" x="811.0" y="1907.0" text-anchor="middle">流畅体验与意愿提升</text>
   <rect class="gx" x="958.0" y="1866" width="262.0" height="64" rx="8"/>
-  <text class="tc" x="1089.0" y="1907.0" text-anchor="middle">负荷↓ 与流畅↑ 相关</text>
+  <text class="tc" x="1089.0" y="1907.0" text-anchor="middle">负荷与流畅显著相关</text>
   <rect class="pl" x="372.0" y="1974" width="238" height="54" rx="27"/>
   <text class="tp" x="491.0" y="2010" text-anchor="middle">交互体验验证</text>
   <rect class="pl" x="650.0" y="1974" width="322" height="54" rx="27"/>
