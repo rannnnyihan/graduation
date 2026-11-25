@@ -261,7 +261,13 @@ HomeCue的识别过程分为低频语义循环与逐帧动作循环。低频语�
 {
   "camera":    {"width": 1920, "height": 1080},
   "candidate": {"min_area_ratio": 0.005, "max_candidates": 10},
-  "vlm":       {"model": "DeepSeek-VL2", "temperature": 0.1, "max_tokens": 4096},
+  "vlm": {
+    "model": "qwen3-vl-plus",
+    "temperature": 0.1,
+    "max_tokens": 4096,
+    "enable_thinking": false,
+    "response_format": "json_object"
+  },
   "admission": {
     "candidate_shapes": ["长方盒体", "纹理圆柱", "组合形态"],
     "min_item_score": 0.5,
@@ -327,12 +333,14 @@ HomeCue的识别过程分为低频语义循环与逐帧动作循环。低频语�
     \toprule
     \textbf{项目} & \textbf{设置} \\
     \midrule
-    模型 & DeepSeek-VL2 \\
+    模型 & qwen3-vl-plus \\
+    思考模式 & 关闭 \\
     temperature & 0.1 \\
     最大输出长度 & 4096 tokens \\
-    输入图像 & 图像1为完整桌面画面；图像2为带候选编号的标注图；另附各候选物体的局部图像 \\
+    返回格式 & JSON对象 \\
+    输入图像 & 1920$\times$1080原始分辨率；图像1为完整桌面画面，图像2为带候选编号的标注图，另附各候选物体的局部图像 \\
     文本输入 & 系统提示词，以及包含用户配置与输出格式的用户提示词 \\
-    输出 & 单个JSON对象 \\
+    输出 & 单个JSON对象，供本地准入与场景匹配使用 \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -360,9 +368,10 @@ HomeCue的识别过程分为低频语义循环与逐帧动作循环。低频语�
 (a) 给出物体名称，并判断其形态是否属于以下候选形态之一：{candidate_shapes}；均不符合时输出 "no_match"。
 (b) 按0～4分评价以下四项，并各给出一句可见依据：
     握持可行性：能否单手稳定接触并保持握持；
+    倾斜可行性：底部保持局部接触桌面时，能否完成姿态偏转并恢复；
     平移可行性：能否在桌面上稳定、连续地移动；
-    旋转可行性：能否在桌面支撑状态下绕近似竖直轴稳定转动；
-    视觉可观测性：旋转或平移时，轮廓、纹理或部件关系是否产生可见变化。
+    旋转可行性：能否在桌面支撑状态下绕近似竖直轴稳定转动。
+    评分时同时考虑该动作能否完成，以及相应轮廓、纹理或部件关系在画面中是否可见。
 (c) 标记是否存在排除条件：固定安装、需要双手操作、易碎或易洒。
 (d) 标记该物体是否可作为场景线索。
 
@@ -408,12 +417,12 @@ HomeCue的识别过程分为低频语义循环与逐帧动作循环。低频语�
       "candidate_id": "c1",
       "object_name": "纸巾盒",
       "shape": "长方盒体",
-      "scores": {"grasp": 4, "translate": 4, "rotate": 3, "observe": 4},
+      "scores": {"grasp": 4, "tilt": 4, "translate": 4, "rotate": 3},
       "evidence": {
         "grasp": "盒体尺寸适合单手握持",
+        "tilt": "底部可保持接触并完成小幅偏转",
         "translate": "底面平整，可在桌面滑动",
-        "rotate": "可绕竖直轴转动，边角略有阻碍",
-        "observe": "长宽比例差异明显，转动时轮廓变化清楚"
+        "rotate": "可绕竖直轴转动，边角略有阻碍，长宽差异使转动后轮廓变化清楚"
       },
       "exclusion": {"fixed": false, "two_hands": false, "fragile_or_spillable": false},
       "scene_cue": true
@@ -441,9 +450,9 @@ P <- 空集
 for 每个候选 i:
     if shape_i == "no_match": continue
     if 任一排除条件为真: continue
-    G_i, T_i, R_i, O_i <- 各项评分 / 4
-    if min(G_i, T_i, R_i, O_i) < 0.5: continue
-    A_i <- (G_i * T_i * R_i * O_i)^(1/4)
+    G_i, L_i, T_i, R_i <- 握持、倾斜、平移、旋转评分 / 4
+    if min(G_i, L_i, T_i, R_i) < 0.5: continue
+    A_i <- (G_i * L_i * T_i * R_i)^(1/4)
     if A_i >= 0.7: 将 i 加入 P
 未进入 P 但 scene_cue 为真的物体，保留为场景线索
 输出：控制物集合 P
@@ -461,7 +470,7 @@ for 每个候选 i:
     \textbf{物体} & \textbf{四项评分} & \textbf{归一化得分} & $A_i$ & \textbf{结果} \\
     \midrule
     纸巾盒 & 4, 4, 3, 4 & 1, 1, 0.75, 1 & 0.93 & 准入 \\
-    毛绒玩具 & 3, 2, 1, 1 & 0.75, 0.5, 0.25, 0.25 & 0.39 & 旋转与可观测性低于单项阈值，不准入 \\
+    毛绒玩具 & 3, 1, 2, 1 & 0.75, 0.25, 0.5, 0.25 & 0.39 & 倾斜与旋转低于单项阈值，不准入 \\
     \bottomrule
   \end{tabular}
 \end{table}
