@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1720" viewBox="0 0 1500 1720">
+  <style>
+    text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #111; }
+    .q { font-size: 34px; font-weight: 600; fill: #fff; }
+    .ql { font-size: 24px; font-weight: 600; fill: #fff; }
+    .dt { font-size: 28px; font-weight: 600; }
+    .dd { font-size: 23px; fill: #333; }
+    .col { font-size: 24px; font-weight: 600; fill: #555; }
+    .ch { font-size: 26px; font-weight: 600; fill: #fff; }
+    .st { font-size: 30px; font-weight: 600; fill: #fff; }
+    .ct { font-size: 25px; fill: #333; }
+    .op { font-size: 26px; font-weight: 600; }
+    .ly { font-size: 26px; font-weight: 600; }
+    .lyd { font-size: 22px; fill: #333; }
+    .md { font-size: 24px; fill: #222; }
+    .rq { font-size: 22px; font-weight: 600; fill: #fff; }
+    .bx { fill: #fff; stroke: #111; stroke-width: 2; }
+    .lg { fill: #f2f2f2; stroke: #111; stroke-width: 1.6; }
+    .mg { fill: #e4e4e4; stroke: none; }
+    .dk { fill: #2a2a2a; }
+    .ln { fill: none; stroke: #111; stroke-width: 2.2; }
+    .dash { fill: none; stroke: #888; stroke-width: 1.5; stroke-dasharray: 6 5; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 4 L0 8 Z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 核心问题 -->
+  <rect class="dk" x="40" y="24" width="1420" height="96" rx="12"/>
+  <text class="ql" x="80" y="80">核心问题</text>
+  <line x1="200" y1="46" x2="200" y2="98" stroke="#fff" stroke-width="1.5"/>
+  <text class="q" x="820" y="84" text-anchor="middle">如何利用身边的日常物体，支持持续活动中的跨设备即时调节</text>
+
+  <!-- 核心定义 -->
+  <rect class="lg" x="40" y="146" width="456" height="132" rx="10"/>
+  <text class="dt" x="268" y="196" text-anchor="middle">用户介入</text>
+  <text class="dd" x="268" y="240" text-anchor="middle">主动服务执行后，用户按即时感受再调节</text>
+  <rect class="lg" x="522" y="146" width="456" height="132" rx="10"/>
+  <text class="dt" x="750" y="196" text-anchor="middle">日常物体有形交互</text>
+  <text class="dd" x="750" y="240" text-anchor="middle">以触手可及的日常物体作为控制媒介</text>
+  <rect class="lg" x="1004" y="146" width="456" height="132" rx="10"/>
+  <text class="dt" x="1232" y="196" text-anchor="middle">跨设备控制</text>
+  <text class="dd" x="1232" y="240" text-anchor="middle">同一控制物在场景关联设备间切换目标</text>
+
+  <!-- 列标题 -->
+  <text class="col" x="125" y="342" text-anchor="middle">研究阶段</text>
+  <text class="col" x="705" y="342" text-anchor="middle">研究内容与产出</text>
+  <text class="col" x="1330" y="342" text-anchor="middle">研究方法</text>
+  <line x1="40" y1="360" x2="1460" y2="360" stroke="#111" stroke-width="1.5"/>
+
+  <!-- 第一章 -->
+  <rect class="dk" x="40" y="384" width="170" height="150" rx="10"/>
+  <text class="ch" x="125" y="446" text-anchor="middle">第一章</text>
+  <text class="st" x="125" y="490" text-anchor="middle">问题提出</text>
+  <rect class="bx" x="230" y="384" width="950" height="150" rx="10"/>
+  <text class="ct" x="705" y="428" text-anchor="middle">研究背景 · 研究现状 · 研究问题与意义</text>
+  <rect class="mg" x="262" y="456" width="430" height="54" rx="8"/>
+  <text class="op" x="477" y="492" text-anchor="middle">RQ1 如何构建交互方式</text>
+  <rect class="mg" x="718" y="456" width="430" height="54" rx="8"/>
+  <text class="op" x="933" y="492" text-anchor="middle">RQ2 对表现与体验的影响</text>
+  <rect class="lg" x="1200" y="384" width="260" height="150" rx="10"/>
+  <text class="md" x="1330" y="468" text-anchor="middle">文献研究</text>
+
+  <path class="ln" d="M125 534 V570" marker-end="url(#a)"/>
+
+  <!-- 第二章 -->
+  <rect class="dk" x="40" y="574" width="170" height="150" rx="10"/>
+  <text class="ch" x="125" y="636" text-anchor="middle">第二章</text>
+  <text class="st" x="125" y="680" text-anchor="middle">理论基础</text>
+  <rect class="bx" x="230" y="574" width="950" height="150" rx="10"/>
+  <text class="ct" x="705" y="618" text-anchor="middle">情境服务与用户控制 · 日常物体有形交互 · 跨设备映射与反馈</text>
+  <rect class="mg" x="490" y="646" width="430" height="54" rx="8"/>
+  <text class="op" x="705" y="682" text-anchor="middle">映射分析框架</text>
+  <rect class="lg" x="1200" y="574" width="260" height="150" rx="10"/>
+  <text class="md" x="1330" y="642" text-anchor="middle">文献研究</text>
+  <text class="md" x="1330" y="678" text-anchor="middle">案例研究</text>
+
+  <path class="ln" d="M125 724 V760" marker-end="url(#a)"/>
+
+  <!-- 第三章 -->
+  <rect class="dk" x="40" y="764" width="170" height="340" rx="10"/>
+  <text class="ch" x="125" y="916" text-anchor="middle">第三章</text>
+  <text class="st" x="125" y="960" text-anchor="middle">方法构建</text>
+  <rect class="bx" x="230" y="764" width="950" height="340" rx="10"/>
+  <rect class="dk" x="1100" y="764" width="80" height="36" rx="6"/>
+  <text class="rq" x="1140" y="790" text-anchor="middle">RQ1</text>
+  <text class="ct" x="705" y="810" text-anchor="middle">用户研究 → 形态筛选 → 方案比较 → 有效性验证</text>
+
+  <rect class="lg" x="262" y="836" width="282" height="112" rx="8"/>
+  <text class="ly" x="403" y="878" text-anchor="middle">场景层</text>
+  <text class="lyd" x="403" y="918" text-anchor="middle">活动情境 → 关联设备</text>
+  <rect class="lg" x="564" y="836" width="282" height="112" rx="8"/>
+  <text class="ly" x="705" y="878" text-anchor="middle">物体层</text>
+  <text class="lyd" x="705" y="918" text-anchor="middle">形态与操作条件 → 控制物</text>
+  <rect class="lg" x="866" y="836" width="282" height="112" rx="8"/>
+  <text class="ly" x="1007" y="878" text-anchor="middle">交互层</text>
+  <text class="lyd" x="1007" y="918" text-anchor="middle">统一动作 + 三种状态</text>
+
+  <rect x="262" y="966" width="886" height="50" rx="8" fill="#fff" stroke="#888" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text class="lyd" x="705" y="999" text-anchor="middle">倾斜激活 · 平移调节 · 长握开关 · 旋转切换目标</text>
+
+  <rect class="mg" x="262" y="1032" width="886" height="54" rx="8"/>
+  <text class="op" x="705" y="1068" text-anchor="middle">跨设备有形交互设计方法与设计原则</text>
+
+  <rect class="lg" x="1200" y="764" width="260" height="340" rx="10"/>
+  <text class="md" x="1330" y="880" text-anchor="middle">访谈</text>
+  <text class="md" x="1330" y="918" text-anchor="middle">共创工作坊</text>
+  <text class="md" x="1330" y="956" text-anchor="middle">问卷调查</text>
+  <text class="md" x="1330" y="994" text-anchor="middle">方案比较</text>
+
+  <path class="ln" d="M125 1104 V1140" marker-end="url(#a)"/>
+
+  <!-- 第四章 -->
+  <rect class="dk" x="40" y="1144" width="170" height="150" rx="10"/>
+  <text class="ch" x="125" y="1206" text-anchor="middle">第四章</text>
+  <text class="st" x="125" y="1250" text-anchor="middle">原型设计</text>
+  <rect class="bx" x="230" y="1144" width="950" height="150" rx="10"/>
+  <rect class="dk" x="1100" y="1144" width="80" height="36" rx="6"/>
+  <text class="rq" x="1140" y="1170" text-anchor="middle">RQ1</text>
+  <text class="ct" x="705" y="1188" text-anchor="middle">交互系统 · 实体终端 · 移动端界面</text>
+  <rect class="mg" x="490" y="1216" width="430" height="54" rx="8"/>
+  <text class="op" x="705" y="1252" text-anchor="middle">HomeCue 原型系统</text>
+  <rect class="lg" x="1200" y="1144" width="260" height="150" rx="10"/>
+  <text class="md" x="1330" y="1228" text-anchor="middle">原型设计</text>
+
+  <path class="ln" d="M125 1294 V1330" marker-end="url(#a)"/>
+
+  <!-- 第五章 -->
+  <rect class="dk" x="40" y="1334" width="170" height="150" rx="10"/>
+  <text class="ch" x="125" y="1396" text-anchor="middle">第五章</text>
+  <text class="st" x="125" y="1440" text-anchor="middle">实验验证</text>
+  <rect class="bx" x="230" y="1334" width="950" height="150" rx="10"/>
+  <rect class="dk" x="1100" y="1334" width="80" height="36" rx="6"/>
+  <text class="rq" x="1140" y="1360" text-anchor="middle">RQ2</text>
+  <text class="ct" x="705" y="1378" text-anchor="middle">34人被试内实验：TUI 对照 App-GUI</text>
+  <rect class="mg" x="262" y="1406" width="886" height="54" rx="8"/>
+  <text class="op" x="705" y="1442" text-anchor="middle">用时缩短 · 负荷降低 · 流畅体验提升</text>
+  <rect class="lg" x="1200" y="1334" width="260" height="150" rx="10"/>
+  <text class="md" x="1330" y="1402" text-anchor="middle">用户实验</text>
+  <text class="md" x="1330" y="1440" text-anchor="middle">访谈分析</text>
+
+  <path class="ln" d="M125 1484 V1520" marker-end="url(#a)"/>
+
+  <!-- 第六章 -->
+  <rect class="dk" x="40" y="1524" width="170" height="130" rx="10"/>
+  <text class="ch" x="125" y="1578" text-anchor="middle">第六章</text>
+  <text class="st" x="125" y="1622" text-anchor="middle">总结展望</text>
+  <rect class="bx" x="230" y="1524" width="950" height="130" rx="10"/>
+  <text class="ct" x="705" y="1598" text-anchor="middle">主要结论 · 创新点 · 局限与展望</text>
+  <rect class="lg" x="1200" y="1524" width="260" height="130" rx="10"/>
+  <text class="md" x="1330" y="1598" text-anchor="middle">归纳总结</text>
+</svg>
