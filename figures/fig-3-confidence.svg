@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="155mm" height="69.2mm" viewBox="0 0 1550 692">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 1.2 L8.5 5 L0 8.8 Z" fill="#2f5f8a"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 1.2 L8.5 5 L0 8.8 Z" fill="#3f8a5a"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "PingFang SC", "Heiti SC", sans-serif; fill: #1c2b3a;
+           font-weight: 500; text-rendering: geometricPrecision; }
+    .stage { font-size: 26px; font-weight: 600; fill: #24527a; }
+    .stageG { font-size: 26px; font-weight: 600; fill: #246b45; }
+    .h { font-size: 25px; font-weight: 600; fill: #1c2b3a; }
+    .b { font-size: 22px; fill: #3d4c5c; }
+    .dim { font-size: 21px; fill: #5c6b7a; }
+    .w { font-size: 24px; font-weight: 600; fill: #fff; }
+    .m { font-family: "STIX Two Text", "Times New Roman", serif; font-style: italic;
+         font-weight: 400; font-size: 25px; fill: #1c2b3a; }
+    .mw { font-family: "STIX Two Text", "Times New Roman", serif; font-style: italic;
+          font-weight: 400; font-size: 25px; fill: #fff; }
+</style>
+  <rect width="1550" height="692" fill="#fff"/>
+<rect x="24" y="24" width="360" height="52" rx="26" fill="#e7f0fa" stroke="#c5d7ea" stroke-width="1.4"/><text class="stage" x="204.0" y="59" text-anchor="middle">1  连续观测</text>
+<rect x="436" y="24" width="690" height="52" rx="26" fill="#e7f0fa" stroke="#c5d7ea" stroke-width="1.4"/><text class="stage" x="781.0" y="59" text-anchor="middle">2  证据融合与置信度更新</text>
+<rect x="1176" y="24" width="350" height="52" rx="26" fill="#e5f5ec" stroke="#b7dcc4" stroke-width="1.4"/><text class="stageG" x="1351.0" y="59" text-anchor="middle">3  确认与功能映射</text>
+<rect x="24" y="100" width="360" height="108" rx="12" fill="#fff" stroke="#d3dde8" stroke-width="1.5"/>
+<text class="h" x="42" y="136" text-anchor="start">手部接触</text>
+<text class="b" x="42" y="168" text-anchor="start">重合程度与持续时间</text>
+<rect x="24" y="222" width="360" height="108" rx="12" fill="#fff" stroke="#d3dde8" stroke-width="1.5"/>
+<text class="h" x="42" y="258" text-anchor="start">物体姿态</text>
+<text class="b" x="42" y="290" text-anchor="start">轮廓比例、纹理与边缘方向</text>
+<rect x="24" y="344" width="360" height="108" rx="12" fill="#fff" stroke="#d3dde8" stroke-width="1.5"/>
+<text class="h" x="42" y="380" text-anchor="start">中心位移</text>
+<text class="b" x="42" y="412" text-anchor="start">位移量与方向一致性</text>
+<rect x="24" y="466" width="360" height="108" rx="12" fill="#fff" stroke="#d3dde8" stroke-width="1.5"/>
+<text class="h" x="42" y="502" text-anchor="start">观测质量</text>
+<text class="m" x="42" y="540">U<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal"> = min(r</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">, m</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">, s</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">)</tspan></text>
+<path d="M398 154.0 H410 V520.0 H398" fill="none" stroke="#2f5f8a" stroke-width="1.8"/>
+<line x1="384" y1="154.0" x2="398" y2="154.0" stroke="#2f5f8a" stroke-width="1.6"/>
+<line x1="384" y1="276.0" x2="398" y2="276.0" stroke="#2f5f8a" stroke-width="1.6"/>
+<line x1="384" y1="398.0" x2="398" y2="398.0" stroke="#2f5f8a" stroke-width="1.6"/>
+<line x1="384" y1="520.0" x2="398" y2="520.0" stroke="#2f5f8a" stroke-width="1.6"/>
+<line x1="410" y1="337.0" x2="428" y2="337.0" stroke="#2f5f8a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="436" y="100" width="690" height="568" rx="14" fill="#f7fbfe" stroke="#8eafd0" stroke-width="1.6"/>
+<rect x="454.0" y="118" width="318.0" height="96" rx="10" fill="#fff" stroke="#d3dde8" stroke-width="1.4"/>
+<rect x="454.0" y="130" width="5" height="72" rx="2" fill="#2f5f8a"/>
+<text class="h" x="474.0" y="152" text-anchor="start">轻倾复位</text>
+<text class="b" x="474.0" y="180" text-anchor="start">姿态偏离后恢复</text>
+<rect x="790.0" y="118" width="318.0" height="96" rx="10" fill="#fff" stroke="#d3dde8" stroke-width="1.4"/>
+<rect x="790.0" y="130" width="5" height="72" rx="2" fill="#c8743a"/>
+<text class="h" x="810.0" y="152" text-anchor="start">平移</text>
+<text class="b" x="810.0" y="180" text-anchor="start">位移方向保持一致</text>
+<rect x="454.0" y="226" width="318.0" height="96" rx="10" fill="#fff" stroke="#d3dde8" stroke-width="1.4"/>
+<rect x="454.0" y="238" width="5" height="72" rx="2" fill="#3f8a5a"/>
+<text class="h" x="474.0" y="260" text-anchor="start">长握</text>
+<text class="b" x="474.0" y="288" text-anchor="start">位置与姿态保持静止</text>
+<rect x="790.0" y="226" width="318.0" height="96" rx="10" fill="#fff" stroke="#d3dde8" stroke-width="1.4"/>
+<rect x="790.0" y="238" width="5" height="72" rx="2" fill="#2f5f8a"/>
+<text class="h" x="810.0" y="260" text-anchor="start">旋转</text>
+<text class="b" x="810.0" y="288" text-anchor="start">桌面内朝向变化</text>
+<text class="m" x="464" y="430">E<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(a) = Σ</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">k</tspan><tspan font-style="normal"> w</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">a,k</tspan><tspan font-style="normal"> e</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t,k</tspan><tspan font-style="normal">(a)</tspan></text>
+<text class="m" x="464" y="476">C<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(a) = (1 − αU</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">) C</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t−1</tspan><tspan font-style="normal">(a) + αU</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal"> E</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(a)</tspan></text>
+<text class="dim" x="464" y="516" text-anchor="start">观测质量高时更多采用当前证据，质量下降时保留历史得分</text>
+<rect x="452" y="602" width="658" height="50" rx="10" fill="#2f5f8a" stroke="#2f5f8a" stroke-width="1.5"/>
+<text class="mw" x="781.0" y="634" text-anchor="middle">â<tspan font-size="16" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">  =  arg max  C</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(a)</tspan></text>
+<rect x="1176" y="100" width="350" height="156" rx="12" fill="#fff8ee" stroke="#e6c89a" stroke-width="1.5"/>
+<text class="h" x="1194" y="130" text-anchor="start">同时满足后确认</text>
+<text class="m" x="1194" y="162">C<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan>(â)<tspan font-style="normal"> ≥ η</tspan></text>
+<text class="m" x="1194" y="194">U<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal"> ≥ u</tspan><tspan font-size="17" baseline-shift="-6" font-style="italic">min</tspan></text>
+<text class="m" x="1194" y="226">N<tspan font-size="17" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal"> ≥ n</tspan></text>
+<rect x="1176" y="272" width="350" height="68" rx="10" fill="#f3faf6" stroke="#b7dcc4" stroke-width="1.4"/>
+<rect x="1176" y="284" width="5" height="44" rx="2" fill="#2f5f8a"/>
+<text class="h" x="1196" y="300" text-anchor="start">轻倾复位</text>
+<text class="b" x="1196" y="324" text-anchor="start">准备态，激活控制</text>
+<rect x="1176" y="350" width="350" height="68" rx="10" fill="#f3faf6" stroke="#b7dcc4" stroke-width="1.4"/>
+<rect x="1176" y="362" width="5" height="44" rx="2" fill="#c8743a"/>
+<text class="h" x="1196" y="378" text-anchor="start">平移</text>
+<text class="b" x="1196" y="402" text-anchor="start">控制态，连续调节参数</text>
+<rect x="1176" y="428" width="350" height="68" rx="10" fill="#f3faf6" stroke="#b7dcc4" stroke-width="1.4"/>
+<rect x="1176" y="440" width="5" height="44" rx="2" fill="#3f8a5a"/>
+<text class="h" x="1196" y="456" text-anchor="start">长握</text>
+<text class="b" x="1196" y="480" text-anchor="start">控制态，静止 1.5 秒切换开关</text>
+<rect x="1176" y="506" width="350" height="68" rx="10" fill="#f3faf6" stroke="#b7dcc4" stroke-width="1.4"/>
+<rect x="1176" y="518" width="5" height="44" rx="2" fill="#2f5f8a"/>
+<text class="h" x="1196" y="534" text-anchor="start">旋转</text>
+<text class="b" x="1196" y="558" text-anchor="start">控制态，约 90° 纠正目标</text>
+<rect x="1176" y="584" width="350" height="72" rx="12" fill="#fff" stroke="#c5cdd6" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text class="h" x="1194" y="614" text-anchor="start">未满足确认条件</text>
+<text class="b" x="1194" y="638" text-anchor="start">暂停输出，恢复后重建基准</text>
+<line x1="1130" y1="337.0" x2="1170" y2="337.0" stroke="#2f5f8a" stroke-width="2" marker-end="url(#arr)"/>
+</svg>
