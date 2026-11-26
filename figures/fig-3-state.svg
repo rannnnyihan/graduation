@@ -40,8 +40,8 @@
   <circle cx="1140" cy="250" r="99" fill="none" stroke="#c9d8e3" stroke-width="1.4"/>
   <text class="name" x="1140" y="236" text-anchor="middle" style="fill:#fff">控制</text>
   <text class="sym" x="1140" y="275" text-anchor="middle" style="fill:#dce6ee">S<tspan font-size="18" baseline-shift="-6">2</tspan></text>
-  <text class="desc" x="1140" y="306" text-anchor="middle" style="fill:#dce6ee">初始目标为场景</text>
-  <text class="desc" x="1140" y="330" text-anchor="middle" style="fill:#dce6ee">松手即暂停</text>
+  <text class="desc" x="1140" y="306" text-anchor="middle" style="fill:#dce6ee">初始为场景整体</text>
+  <text class="desc" x="1140" y="330" text-anchor="middle" style="fill:#dce6ee">场景仅开关</text>
 
   <!-- S0 → S1 -->
   <path class="arc" d="M325 180 Q465 60 605 180" marker-end="url(#k)"/>
@@ -62,7 +62,9 @@
   <path class="loop" d="M1248 225 C1330 210 1330 290 1248 275" marker-end="url(#b)"/>
   <path class="loop" d="M1243 295 C1330 350 1265 395 1215 330" marker-end="url(#b)"/>
   <text class="labB" x="1310" y="128">旋转 / 目标切换</text>
+  <text class="note" x="1310" y="152">末项返回场景</text>
   <text class="labB" x="1335" y="258">平移 / 参数调节</text>
+  <text class="note" x="1335" y="282">场景不响应</text>
   <text class="labB" x="1310" y="392">长握 / 开关控制</text>
 
   <!-- S2 → S0 -->
