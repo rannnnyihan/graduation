@@ -41,7 +41,7 @@
 
   <rect class="bx" x="850" y="140" width="620" height="270" rx="6"/>
   <text class="h" x="1160" y="188" text-anchor="middle">参考标准构建</text>
-  <text class="em" x="1160" y="246" text-anchor="middle">参与者独立标注</text>
+  <text class="em" x="1160" y="246" text-anchor="middle">集体讨论形成共识</text>
   <text class="b" x="1160" y="286" text-anchor="middle">控制物 / 场景 / 首选设备</text>
   <text class="em" x="1160" y="338" text-anchor="middle">操作视频标注</text>
   <text class="b" x="1160" y="378" text-anchor="middle">动作类别 / 起止时间</text>
