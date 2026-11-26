@@ -133,7 +133,7 @@
 <line x1="1296" y1="661.0" x2="1522" y2="661.0" stroke="#e2dff0" stroke-width="1"/>
 <text class="h" x="1300.0" y="715.5" text-anchor="start" style="font-size:25px">旋转</text>
 <text class="lab" x="1520" y="713.5" text-anchor="end">控制态</text>
-<text class="dim" x="1300" y="745.5">纠正当前目标</text>
+<text class="dim" x="1300" y="745.5">目标切换</text>
 <rect x="1284" y="796" width="250" height="76" rx="4" fill="#fafafa" stroke="#aaaaaa" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text class="b" x="1409.0" y="828.0" text-anchor="middle">未满足条件时</text>
 <text class="dim" x="1409.0" y="858.0" text-anchor="middle">暂停输出，重建基准</text>

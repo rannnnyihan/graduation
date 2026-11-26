@@ -61,9 +61,9 @@
   <path class="loop" d="M1215 170 C1265 105 1330 150 1243 205" marker-end="url(#b)"/>
   <path class="loop" d="M1248 225 C1330 210 1330 290 1248 275" marker-end="url(#b)"/>
   <path class="loop" d="M1243 295 C1330 350 1265 395 1215 330" marker-end="url(#b)"/>
-  <text class="labB" x="1310" y="128">旋转 / 纠正目标</text>
-  <text class="labB" x="1335" y="258">平移 / 调节参数</text>
-  <text class="labB" x="1310" y="392">长握 / 切换开关</text>
+  <text class="labB" x="1310" y="128">旋转 / 目标切换</text>
+  <text class="labB" x="1335" y="258">平移 / 参数调节</text>
+  <text class="labB" x="1310" y="392">长握 / 开关控制</text>
 
   <!-- S2 → S0 -->
   <path d="M1085 345 Q690 500 285 355" fill="none" stroke="#aaa" stroke-width="2.2" stroke-dasharray="9 7" marker-end="url(#g)"/>
