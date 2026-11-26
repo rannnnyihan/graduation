@@ -32,16 +32,17 @@
   <circle cx="690" cy="250" r="110" fill="#f3f6f9" stroke="#3e6a85" stroke-width="2.6"/>
   <text class="name" x="690" y="236" text-anchor="middle">准备</text>
   <text class="sym" x="690" y="275" text-anchor="middle">S<tspan font-size="18" baseline-shift="-6">1</tspan></text>
-  <text class="desc" x="690" y="306" text-anchor="middle">建立动作基准</text>
-  <text class="desc" x="690" y="330" text-anchor="middle">提示已就绪</text>
+  <text class="desc" x="690" y="306" text-anchor="middle">追踪并匹配关系</text>
+  <text class="desc" x="690" y="330" text-anchor="middle">建立视觉参照</text>
 
   <!-- S2 控制 -->
   <circle cx="1140" cy="250" r="110" fill="#3e6a85" stroke="#2c5068" stroke-width="2.6"/>
   <circle cx="1140" cy="250" r="99" fill="none" stroke="#c9d8e3" stroke-width="1.4"/>
   <text class="name" x="1140" y="236" text-anchor="middle" style="fill:#fff">控制</text>
   <text class="sym" x="1140" y="275" text-anchor="middle" style="fill:#dce6ee">S<tspan font-size="18" baseline-shift="-6">2</tspan></text>
-  <text class="desc" x="1140" y="306" text-anchor="middle" style="fill:#dce6ee">初始为场景整体</text>
-  <text class="desc" x="1140" y="330" text-anchor="middle" style="fill:#dce6ee">场景仅开关</text>
+  <text class="desc" x="1140" y="300" text-anchor="middle" style="fill:#dce6ee">显示当前控制目标</text>
+  <text class="desc" x="1140" y="322" text-anchor="middle" style="fill:#dce6ee">初始为场景整体</text>
+  <text class="desc" x="1140" y="344" text-anchor="middle" style="fill:#dce6ee">场景仅开关</text>
 
   <!-- S0 → S1 -->
   <path class="arc" d="M325 180 Q465 60 605 180" marker-end="url(#k)"/>
