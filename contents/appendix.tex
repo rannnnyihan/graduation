@@ -704,28 +704,6 @@ for 每一帧 t:
 
 Node-RED根据目标设备与事件类型调用Home Assistant中的对应服务，完成设备状态更新，并将执行结果回传至实体终端与移动端，使两端显示相同的控制对象与参数值。
 
-\section{异常处理}
-
-系统运行中的常见异常及处理方式如表~\ref{tab:app-exception}~所示。
-
-\begin{table}[!htb]
-  \centering
-  \zihao{5}\renewcommand{\arraystretch}{1.25}
-  \bicaption{异常情况及处理方式}{Exceptions and handling strategies}
-  \label{tab:app-exception}
-  \begin{tabular}{@{}p{5.0cm}p{9.0cm}@{}}
-    \toprule
-    \textbf{情况} & \textbf{处理方式} \\
-    \midrule
-    手部遮挡导致观测质量下降 & 暂停动作输出，追踪恢复后重新建立操作基准 \\
-    控制物持续丢失 & 退出当前控制，重新触发语义判定 \\
-    桌面出现新物体 & 重新触发语义判定，场景是否更新仍按70分与领先15分的条件判断 \\
-    模型输出校验未通过 & 重新请求，仍未通过则沿用上一次判定结果 \\
-    候选场景得分接近 & 保留当前场景，不进行切换 \\
-    同一次握持中平移后停住 & 不触发长握，需松手后重新握持 \\
-    \bottomrule
-  \end{tabular}
-\end{table}
 
 \chapter{系统可用性量表（SUS）}
 \label{app:sus}
