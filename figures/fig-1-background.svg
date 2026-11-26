@@ -14,12 +14,24 @@
     .bx { fill: #fff; stroke: #111; stroke-width: 2.5; }
     .gx { fill: #ededed; stroke: #111; stroke-width: 2.5; }
     .ln { fill: none; stroke: #111; stroke-width: 2.5; }
+    .ic { fill: none; stroke: #111; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .icg { fill: none; stroke: #555; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
     .dl { fill: none; stroke: #111; stroke-width: 2.5; stroke-dasharray: 8 7; }
   </style>
   <defs>
     <marker id="a" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="6" orient="auto">
       <path d="M0 0 L10 4 L0 8 Z" fill="#111"/>
     </marker>
+    <symbol id="i-eye" viewBox="0 0 32 32"><path d="M3 16 Q16 4 29 16 Q16 28 3 16 Z"/><circle cx="16" cy="16" r="4.5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 32 32"><rect x="11" y="3" width="10" height="16" rx="5"/><path d="M6 15 Q6 25 16 25 Q26 25 26 15 M16 25 V30 M11 30 H21"/></symbol>
+    <symbol id="i-lamp" viewBox="0 0 32 32"><path d="M7 29 H23 M13 29 L15 18 L22 12 M19 5 L29 11 L24 16 Z"/></symbol>
+    <symbol id="i-ac" viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="12" rx="3"/><path d="M7 14 H25 M9 22 Q8 25 10 28 M16 22 Q15 25 17 28 M23 22 Q22 25 24 28"/></symbol>
+    <symbol id="i-curtain" viewBox="0 0 32 32"><path d="M3 4 H29 M6 4 V28 Q10 25 13 28 Q11 16 13 4 M26 4 V28 Q22 25 19 28 Q21 16 19 4"/></symbol>
+    <symbol id="i-slider" viewBox="0 0 32 32"><path d="M3 16 H29"/><circle cx="20" cy="16" r="5" fill="#fff"/><path d="M3 8 H12 M3 24 H9"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 32 32"><rect x="8" y="2" width="16" height="28" rx="3"/><path d="M12 8 H20 M12 13 H20 M12 18 H17 M14 26 H18"/></symbol>
+    <symbol id="i-knob" viewBox="0 0 32 32"><circle cx="16" cy="16" r="10"/><path d="M16 9 V14"/><path d="M4 10 A13 13 0 0 1 10 4 M28 22 A13 13 0 0 1 22 28"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 32 32"><path d="M16 29 Q6 18 6 12 A10 10 0 0 1 26 12 Q26 18 16 29 Z"/><circle cx="16" cy="12" r="3.5"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 32 32"><path d="M9 17 V8 Q9 6 11 6 Q13 6 13 8 V15 M13 14 V5 Q13 3 15 3 Q17 3 17 5 V14 M17 14 V6 Q17 4 19 4 Q21 4 21 6 V15 M21 15 V9 Q21 7 23 7 Q25 7 25 9 V19 Q25 29 16 29 Q10 29 7 23 L4 17 Q3 14 6 14 Q8 14 9 17"/></symbol>
   </defs>
 
   <!-- 标题栏 -->
@@ -35,10 +47,12 @@
   <!-- 第一栏：系统意图理解 -->
   <text class="s" x="313" y="200" text-anchor="middle">理解用户意图，协同设备服务</text>
   <rect class="bx" x="36" y="240" width="268" height="122" rx="14"/>
-  <text class="t" x="170" y="291" text-anchor="middle">情境感知</text>
+  <use class="ic" href="#i-eye" x="88" y="262" width="34" height="34"/>
+  <text class="t" x="132" y="291">情境感知</text>
   <text class="b2" x="170" y="334" text-anchor="middle">识别活动与潜在需求</text>
   <rect class="bx" x="322" y="240" width="268" height="122" rx="14"/>
-  <text class="t" x="456" y="291" text-anchor="middle">语音理解</text>
+  <use class="ic" href="#i-mic" x="374" y="262" width="34" height="34"/>
+  <text class="t" x="418" y="291">语音理解</text>
   <text class="b2" x="456" y="334" text-anchor="middle">解析自然语言指令</text>
   <path class="ln" d="M170 364 V400" marker-end="url(#a)"/>
   <path class="ln" d="M456 364 V400" marker-end="url(#a)"/>
@@ -48,11 +62,14 @@
   <path class="ln" d="M313 468 V508" marker-end="url(#a)"/>
   <path class="ln" d="M421 468 L503 508" marker-end="url(#a)"/>
   <rect class="bx" x="40" y="512" width="166" height="76" rx="14"/>
-  <text class="t" x="123" y="561" text-anchor="middle">台灯</text>
+  <use class="ic" href="#i-lamp" x="71" y="532" width="34" height="34"/>
+  <text class="t" x="115" y="561">台灯</text>
   <rect class="bx" x="230" y="512" width="166" height="76" rx="14"/>
-  <text class="t" x="313" y="561" text-anchor="middle">空调</text>
+  <use class="ic" href="#i-ac" x="261" y="532" width="34" height="34"/>
+  <text class="t" x="305" y="561">空调</text>
   <rect class="bx" x="420" y="512" width="166" height="76" rx="14"/>
-  <text class="t" x="503" y="561" text-anchor="middle">窗帘</text>
+  <use class="ic" href="#i-curtain" x="451" y="532" width="34" height="34"/>
+  <text class="t" x="495" y="561">窗帘</text>
   <path class="dl" d="M313 592 V636" marker-end="url(#a)"/>
   <rect class="gx" x="40" y="640" width="546" height="130" rx="14"/>
   <text class="t" x="313" y="716" text-anchor="middle">实际体验中的进一步控制需求</text>
@@ -65,19 +82,22 @@
     <rect class="bx" x="722" y="240" width="538" height="106" rx="14"/>
     <path d="M736 240 H882 V346 H736 A14 14 0 0 1 722 332 V254 A14 14 0 0 1 736 240 Z" fill="#e2e2e2" stroke="#111" stroke-width="2.5"/>
     <text class="t" x="802" y="304" text-anchor="middle">连续调节</text>
-    <text class="b2" x="1071" y="302" text-anchor="middle">语音依赖精准的语言表达</text>
+    <use class="icg" href="#i-mic" x="919" y="277" width="30" height="30"/>
+  <text class="b2" x="959" y="302">语音依赖精准的语言表达</text>
   </g>
   <g>
     <rect class="bx" x="722" y="368" width="538" height="106" rx="14"/>
     <path d="M736 368 H882 V474 H736 A14 14 0 0 1 722 460 V382 A14 14 0 0 1 736 368 Z" fill="#e2e2e2" stroke="#111" stroke-width="2.5"/>
     <text class="t" x="802" y="432" text-anchor="middle">就地调节</text>
-    <text class="b2" x="1071" y="430" text-anchor="middle">移动端涉及多层级界面操作</text>
+    <use class="icg" href="#i-phone" x="907" y="405" width="30" height="30"/>
+  <text class="b2" x="947" y="430">移动端涉及多层级界面操作</text>
   </g>
   <g>
     <rect class="bx" x="722" y="496" width="538" height="106" rx="14"/>
     <path d="M736 496 H882 V602 H736 A14 14 0 0 1 722 588 V510 A14 14 0 0 1 736 496 Z" fill="#e2e2e2" stroke="#111" stroke-width="2.5"/>
     <text class="t" x="802" y="560" text-anchor="middle">对象切换</text>
-    <text class="b2" x="1071" y="558" text-anchor="middle">实体控制器依赖预设映射关系</text>
+    <use class="icg" href="#i-knob" x="895" y="533" width="30" height="30"/>
+  <text class="b2" x="935" y="558">实体控制器依赖预设映射关系</text>
   </g>
   <path class="ln" d="M991 604 V636" marker-end="url(#a)"/>
   <rect class="gx" x="722" y="640" width="538" height="130" rx="14"/>
@@ -86,15 +106,17 @@
   <text class="c" x="991" y="878" text-anchor="middle">Philips Hue Tap Dial；华为智能 MINI Pro</text>
 
   <!-- 第三栏：日常物体有形交互机会 -->
-  <text class="s" x="1681" y="200" text-anchor="middle">日常物体的双重属性</text>
+  <text class="s" x="1681" y="200" text-anchor="middle">依托日常物体支持即时控制意图的表达</text>
   <rect class="bx" x="1392" y="240" width="282" height="236" rx="14"/>
-  <text class="t" x="1532" y="290" text-anchor="middle">情境线索</text>
+  <use class="ic" href="#i-pin" x="1451" y="261" width="34" height="34"/>
+  <text class="t" x="1495" y="290">情境线索</text>
   <text class="g" x="1532" y="330" text-anchor="middle">物体类别、位置与空间关系</text>
   <path d="M1414 350 H1652" stroke="#bbb" stroke-width="1.5"/>
   <text class="b2" x="1532" y="390" text-anchor="middle">辅助理解活动情境</text>
   <text class="b2" x="1532" y="432" text-anchor="middle">建立设备控制关系</text>
   <rect class="bx" x="1688" y="240" width="282" height="236" rx="14"/>
-  <text class="t" x="1830" y="290" text-anchor="middle">操作媒介</text>
+  <use class="ic" href="#i-hand" x="1747" y="261" width="34" height="34"/>
+  <text class="t" x="1791" y="290">操作媒介</text>
   <text class="g" x="1830" y="330" text-anchor="middle">物理形态与操作特征</text>
   <path d="M1710 350 H1948" stroke="#bbb" stroke-width="1.5"/>
   <text class="b2" x="1830" y="390" text-anchor="middle">提供近身操作入口</text>
@@ -105,7 +127,7 @@
   <path class="ln" d="M1681 560 V636" marker-end="url(#a)"/>
   <rect class="gx" x="1396" y="640" width="570" height="130" rx="14"/>
   <text class="t" x="1681" y="684" text-anchor="middle">情境理解与用户自主控制相结合</text>
-  <text class="b2" x="1681" y="722" text-anchor="middle">连续调节 · 就地操作 · 跨设备切换</text>
+  <text class="b2" x="1681" y="722" text-anchor="middle">连续调节/就地操作/跨设备切换</text>
   <text class="b2" x="1681" y="756" text-anchor="middle">支持活动连贯性与交互体验</text>
   <text class="c" x="1681" y="840" text-anchor="middle">Ubi-TOUCH，2023；Corsten 等，2013；</text>
   <text class="c" x="1681" y="878" text-anchor="middle">Jang 与 Cha，2026</text>
