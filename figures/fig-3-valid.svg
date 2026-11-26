@@ -44,7 +44,7 @@
   <text class="em" x="1160" y="246" text-anchor="middle">参与者独立标注</text>
   <text class="b" x="1160" y="286" text-anchor="middle">控制物 / 场景 / 首选设备</text>
   <text class="em" x="1160" y="338" text-anchor="middle">操作视频标注</text>
-  <text class="b" x="1160" y="378" text-anchor="middle">动作类别 / 预期控制结果</text>
+  <text class="b" x="1160" y="378" text-anchor="middle">动作类别 / 起止时间</text>
 
   <path class="ln" d="M440 410 V448"/>
   <path class="ln" d="M1160 410 V448"/>
@@ -71,7 +71,7 @@
   <text class="b" x="450" y="932" text-anchor="middle">控制物精确率 / 召回率</text>
   <text class="b" x="450" y="976" text-anchor="middle">场景准确率 / 首位命中率 / 推荐覆盖率</text>
   <rect class="in" x="810" y="880" width="560" height="140" rx="6"/>
-  <text class="b" x="1090" y="932" text-anchor="middle">动作精确率 / 召回率 / F1 值</text>
-  <text class="b" x="1090" y="976" text-anchor="middle">执行结果符合率</text>
+  <text class="b" x="1090" y="932" text-anchor="middle">整体准确率</text>
+  <text class="b" x="1090" y="976" text-anchor="middle">精确率 / 召回率 / F1 值</text>
 
 </svg>
