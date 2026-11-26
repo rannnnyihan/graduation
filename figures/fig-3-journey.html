@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --hd:#a2b5bf; --lab:#f5f8f9; --line:#d7e0e5; --ink:#24323b; --mid:#5f7484; --path:#a3b6c0; --chip:#e6edf1; --pain:#f3f6f8; --fill:#ecf0f2; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1640px; background: #fff; font-family: "PingFang SC", "Heiti SC", sans-serif; color: var(--ink); }
+  table { border-collapse: collapse; table-layout: fixed; width: 1640px; }
+  td, th { border: 1.4px solid var(--line); text-align: center; vertical-align: middle; font-size: 19px; line-height: 27px; padding: 0 8px; }
+  col.l { width: 136px; } col.c { width: 214px; }
+  th { background: var(--hd); color: #fff; font-size: 22px; font-weight: 600; height: 64px; border-color: #fff; }
+  th.l { color: #fff; }
+  td.l { background: var(--lab); font-weight: 600; font-size: 20px; }
+  .h-goal td { height: 78px; }
+  .h-touch td { height: 72px; }
+  .think { display: inline-block; border: 1.4px solid #d3dde3; border-radius: 10px; padding: 9px 12px; font-size: 18px; line-height: 26px; background: #fff; }
+  .h-think td { height: 112px; }
+  .pain { background: var(--pain); border-radius: 10px; padding: 12px 10px; font-size: 18px; line-height: 26px; min-height: 86px; display: flex; align-items: center; justify-content: center; }
+  .pain.plus { background: #fff; border: 1.6px dashed var(--path); }
+  .pain.plus b { display: block; font-size: 14px; color: var(--mid); font-weight: 600; margin-bottom: 2px; }
+  .h-pain td { height: 116px; padding: 0 10px; }
+  .chip { background: var(--chip); border-radius: 10px; padding: 10px 12px; color: #3d505c; min-height: 102px; display: flex; flex-direction: column; justify-content: center; }
+  .chip b { display: block; font-size: 20px; line-height: 28px; }
+  .chip span { display: block; font-size: 16px; line-height: 24px; color: var(--mid); margin-top: 2px; }
+  .final { background: #8fa3ae; color: #fff; border-radius: 10px; height: 50px; display: flex; align-items: center; justify-content: center; font-size: 21px; font-weight: 600; letter-spacing: 1px; }
+  td.span { padding: 0; position: relative; }
+  svg text { font-family: "PingFang SC", "Heiti SC", sans-serif; }
+</style>
+</head>
+<body>
+<table>
+  <colgroup><col class="l"><col class="c"><col class="c"><col class="c"><col class="c"><col class="c"><col class="c"><col class="c"></colgroup>
+  <tr>
+    <th>阶段</th><th>语音控制</th><th>开展活动</th><th>产生调节需求</th><th>寻找入口</th><th>定位设备</th><th>调节确认</th><th>返回任务</th>
+  </tr>
+  <tr class="h-goal">
+    <td class="l">用户目标</td><td>快速设置办公环境</td><td>保持阅读专注</td><td>调整当前环境状态</td><td>快速进入设备控制</td><td>确定当前控制对象</td><td>获得合适的设备状态</td><td>延续原有活动</td>
+  </tr>
+  <tr>
+    <td class="l">用户行为</td>
+    <td colspan="7" class="span">
+      <svg width="1498" height="300" viewBox="0 0 1498 300">
+        <defs>
+          <marker id="m" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#5f7484"/></marker>
+          <g id="ic" fill="none" stroke="#5f7484" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></g>
+        </defs>
+        <!-- path: x centers 107 + 214*i ; high y=92, low y=168 -->
+        <path d="M107 92 H202 Q214 92 214 104 V156 Q214 168 226 168 H416 Q428 168 428 156 V104 Q428 92 440 92 H630 Q642 92 642 104 V156 Q642 168 654 168 H844 Q856 168 856 156 V104 Q856 92 868 92 H1058 Q1070 92 1070 104 V112 Q1070 124 1082 124 H1125 M1229 124 H1272 Q1284 124 1284 136 V156 Q1284 168 1296 168 H1391" fill="none" stroke="#a3b6c0" stroke-width="3"/>
+        <circle cx="1177" cy="124" r="52" fill="none" stroke="#a3b6c0" stroke-width="3"/>
+        <path d="M1205 80 A52 52 0 0 1 1226 108" fill="none" stroke="#5f7484" stroke-width="3" marker-end="url(#m)"/>
+        <text x="1177" y="131" text-anchor="middle" font-size="18" fill="#5f7484" font-weight="600">反复</text>
+
+        <!-- nodes -->
+        <g fill="#dbe4e9">
+          <circle cx="107" cy="92" r="26"/><circle cx="321" cy="168" r="26"/><circle cx="535" cy="92" r="26"/>
+          <circle cx="749" cy="168" r="26"/><circle cx="963" cy="92" r="26"/>
+          <circle cx="1177" cy="72" r="21"/><circle cx="1140" cy="161" r="21"/><circle cx="1214" cy="161" r="21"/>
+          <circle cx="1391" cy="168" r="26"/>
+        </g>
+        <g fill="none" stroke="#3f5462" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <!-- mic -->
+          <rect x="101" y="79" width="12" height="18" rx="6"/><path d="M95 92 Q95 104 107 104 Q119 104 119 92 M107 104 V108"/>
+          <!-- book reading -->
+          <path d="M309 160 Q315 156 321 160 V178 Q315 174 309 178 Z M321 160 Q327 156 333 160 V178 Q327 174 321 178"/>
+          <!-- eye -->
+          <path d="M521 92 Q535 80 549 92 Q535 104 521 92 Z"/><circle cx="535" cy="92" r="4"/>
+          <!-- phone -->
+          <rect x="741" y="155" width="16" height="26" rx="3"/><path d="M747 176 H751"/>
+          <!-- list -->
+          <path d="M952 84 H974 M952 92 H974 M952 100 H974"/>
+          <!-- slider -->
+          <path d="M1165 72 H1189"/><circle cx="1177" cy="72" r="4" fill="#dbe4e9"/>
+          <!-- lamp -->
+          <path d="M1133 169 H1147 M1140 169 V161 M1132 161 L1136 151 H1144 L1148 161 Z"/>
+          <!-- tune -->
+          <path d="M1204 155 H1224 M1204 167 H1224"/><circle cx="1210" cy="155" r="3" fill="#dbe4e9"/><circle cx="1218" cy="167" r="3" fill="#dbe4e9"/>
+          <!-- book -->
+          <path d="M1379 160 Q1385 156 1391 160 V178 Q1385 174 1379 178 Z M1391 160 Q1397 156 1403 160 V178 Q1397 174 1391 178"/>
+        </g>
+
+        <!-- labels -->
+        <g font-size="19" font-weight="600" fill="#24323b" text-anchor="middle">
+          <text x="107" y="146">说出控制指令</text>
+          <text x="321" y="222">阅读办公</text>
+          <text x="535" y="146">发现需要调节</text>
+          <text x="749" y="222">找手机解锁</text>
+          <text x="963" y="146">翻找设备</text>
+          <text x="1177" y="40">拖动滑条</text>
+          <text x="1118" y="210">抬头看灯</text>
+          <text x="1236" y="210">再次微调</text>
+          <text x="1391" y="222">放下手机</text>
+        </g>
+        <g font-size="16" fill="#6b7d89" text-anchor="middle">
+          <text x="107" y="172">表达多设备控制需求</text>
+          <text x="107" y="194">系统理解并执行</text>
+          <text x="321" y="248">开始阅读办公</text>
+          <text x="535" y="172">根据实际感受</text>
+          <text x="535" y="194">产生微调需求</text>
+          <text x="749" y="248">拿取手机、解锁</text>
+          <text x="749" y="270">并打开App</text>
+          <text x="963" y="172">查找房间、场景</text>
+          <text x="963" y="194">及目标设备</text>
+          <text x="1177" y="246">调整参数、观察效果</text>
+          <text x="1177" y="268">再次微调</text>
+          <text x="1391" y="248">放下手机</text>
+          <text x="1391" y="270">重新投入阅读</text>
+        </g>
+      </svg>
+    </td>
+  </tr>
+  <tr class="h-touch">
+    <td class="l">触点</td><td>语音助手<br>智能家居设备</td><td>书本／电脑</td><td>灯光／空调／窗帘</td><td>手机</td><td>App 设备列表</td><td>App 滑条<br>智能设备</td><td>书本／电脑</td>
+  </tr>
+  <tr class="h-think">
+    <td class="l">用户想法</td>
+    <td><span class="think">帮我打开灯，<br>把窗帘拉上一点。</span></td>
+    <td><span class="think">可以开始办公了。</span></td>
+    <td><span class="think">灯光再亮一点<br>应该更舒服。</span></td>
+    <td><span class="think">还得打开手机<br>调一下。</span></td>
+    <td><span class="think">刚才控制的<br>是哪盏灯？</span></td>
+    <td><span class="think">再亮一点试试。</span></td>
+    <td><span class="think">刚才读到哪里了？</span></td>
+  </tr>
+  <tr>
+    <td class="l">情绪曲线</td>
+    <td colspan="7" class="span">
+      <svg width="1498" height="250" viewBox="0 0 1498 250">
+        <path d="M107 58 L321 66 L535 104 L749 156 L963 176 L1177 132 L1391 112 L1391 214 L107 214 Z" fill="#ecf0f2"/>
+        <path d="M107 58 L321 66 L535 104 L749 156 L963 176 L1177 132 L1391 112" fill="none" stroke="#5f7484" stroke-width="2.6"/>
+        <g fill="#fff" stroke="#3f5462" stroke-width="2">
+          <circle cx="107" cy="58" r="17"/><circle cx="321" cy="66" r="17"/><circle cx="535" cy="104" r="17"/>
+          <circle cx="749" cy="156" r="17"/><circle cx="963" cy="176" r="17"/><circle cx="1177" cy="132" r="17"/><circle cx="1391" cy="112" r="17"/>
+        </g>
+        <g fill="#3f5462">
+          <circle cx="101" cy="54" r="2"/><circle cx="113" cy="54" r="2"/>
+          <circle cx="315" cy="62" r="2"/><circle cx="327" cy="62" r="2"/>
+          <circle cx="529" cy="100" r="2"/><circle cx="541" cy="100" r="2"/>
+          <circle cx="743" cy="152" r="2"/><circle cx="755" cy="152" r="2"/>
+          <circle cx="957" cy="172" r="2"/><circle cx="969" cy="172" r="2"/>
+          <circle cx="1171" cy="128" r="2"/><circle cx="1183" cy="128" r="2"/>
+          <circle cx="1385" cy="108" r="2"/><circle cx="1397" cy="108" r="2"/>
+        </g>
+        <g fill="none" stroke="#3f5462" stroke-width="2" stroke-linecap="round">
+          <path d="M100 61 Q107 68 114 61"/>
+          <path d="M315 70 Q321 74 327 70"/>
+          <path d="M529 109 H541"/>
+          <path d="M743 162 Q749 158 755 162"/>
+          <path d="M957 183 Q963 178 969 183"/>
+          <path d="M1171 137 H1183"/>
+          <path d="M1385 117 H1397"/>
+        </g>
+        <g font-size="18" font-weight="600" fill="#5f7484" text-anchor="middle">
+          <text x="107" y="30">便捷</text>
+          <text x="321" y="104">专注</text>
+          <text x="535" y="76">在意</text>
+          <text x="749" y="128">烦躁</text>
+          <text x="963" y="148">焦躁</text>
+          <text x="1177" y="104">不确定</text>
+          <text x="1391" y="84">分心</text>
+        </g>
+        <text x="1484" y="240" text-anchor="end" font-size="14" fill="#8a9aa5">注：定性体验变化示意，非实际情绪评分数据</text>
+      </svg>
+    </td>
+  </tr>
+  <tr class="h-pain">
+    <td class="l">交互特征<br>与痛点</td>
+    <td><div class="pain plus"><div><b>已有优势</b>多设备指令<br>可统一表达</div></div></td>
+    <td style="color:#9aa9b3;font-size:22px">—</td>
+    <td><div class="pain">具体调节目标与幅度<br>随实际体验产生</div></td>
+    <td><div class="pain">额外拿取终端<br>并进入控制界面</div></td>
+    <td><div class="pain">多层级界面中的<br>控制目标查找</div></td>
+    <td><div class="pain">界面操作与环境感受<br>之间反复切换</div></td>
+    <td><div class="pain">重新定位阅读内容<br>与恢复注意力</div></td>
+  </tr>
+  <tr>
+    <td class="l" rowspan="2">设计机会</td>
+    <td colspan="2" style="padding:12px 10px 6px"><div class="chip"><b>承接意图理解</b><span>承接系统已有的意图理解<br>与设备协同能力</span></div></td>
+    <td colspan="2" style="padding:12px 10px 6px"><div class="chip"><b>提高控制入口可达性</b><span>支持近身即时操作</span></div></td>
+    <td style="padding:12px 10px 6px"><div class="chip"><b>简化控制目标选择</b><span>结合情境组织关联设备</span></div></td>
+    <td colspan="2" style="padding:12px 10px 6px"><div class="chip"><b>保持调节过程连贯性</b><span>支持连续微调与轻量反馈</span></div></td>
+  </tr>
+  <tr>
+    <td colspan="7" style="padding:6px 10px 12px;border-top:none"><div class="final">探索自然融入日常活动的跨设备交互方式</div></td>
+  </tr>
+</table>
+</body>
+</html>
