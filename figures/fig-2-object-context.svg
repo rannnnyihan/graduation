@@ -4,7 +4,7 @@
 <rect x="456.5" y="5.0" width="187.0" height="30.0" rx="15" fill="#ffffff" stroke="#111111" stroke-width="2"/>
 <text x="550.0" y="20.0" text-anchor="middle" dominant-baseline="central" style="font-family:'Hiragino Sans GB','PingFang SC','Source Han Sans SC',sans-serif;font-size:17px;font-weight:700;fill:#111111">情境信息的描述维度</text>
 <rect x="30.0" y="48.0" width="193.6" height="44.0" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>
-<text x="126.8" y="70.0" text-anchor="middle" dominant-baseline="central" style="font-family:'Hiragino Sans GB','PingFang SC','Source Han Sans SC',sans-serif;font-size:18px;font-weight:700;fill:#111111">实体属性</text>
+<text x="126.8" y="70.0" text-anchor="middle" dominant-baseline="central" style="font-family:'Hiragino Sans GB','PingFang SC','Source Han Sans SC',sans-serif;font-size:18px;font-weight:700;fill:#111111">个体属性</text>
 <rect x="241.6" y="48.0" width="193.6" height="44.0" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>
 <text x="338.4" y="70.0" text-anchor="middle" dominant-baseline="central" style="font-family:'Hiragino Sans GB','PingFang SC','Source Han Sans SC',sans-serif;font-size:18px;font-weight:700;fill:#111111">活动</text>
 <rect x="453.2" y="48.0" width="193.6" height="44.0" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>
