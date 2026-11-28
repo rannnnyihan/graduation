@@ -23,64 +23,7 @@
 
 场景联动需要明确何时触发服务、控制哪些设备以及将设备调整至何种状态，这些内容通常需要结合家庭环境、活动需求和个人偏好进行配置。已有研究支持用户直接在实际空间中调节设备，并将调整后的设备状态保存为场景，从而建立或修改自动化规则\cite{ref152}。在基于视觉语言模型的智能家居研究中，参与者创建了107项自动化功能，并通过不断调整规则，使设备服务更加符合自身需求\cite{ref161}。由于不同家庭及家庭成员的使用需求存在差异\cite{ref57}，场景与设备之间的关联关系需要支持灵活配置。
 
-在家庭环境中，日常物体是系统获取情境信息的重要来源。用户正在使用的物体能够反映其当前活动，帮助系统区分不同的任务\cite{ref182}。例如，在Toyota Smarthome数据集选取的8类日常活动中，基于人与物体关系的识别方法取得了0.88的Top-1准确率\cite{ref192}。此外，物体的类别、位置及组合关系也能够反映空间的使用情境。通过视觉感知与语义理解，系统可以获取物体属性及其空间关系，为家庭场景判断提供依据\cite{ref119,ref195}。如图~\ref{fig:2-object-context}~所示，在情境信息理论描述的基础上，已有研究从物体语义与空间关系、物体使用行为及人—物交互关系等方面表征物体信息并识别活动\cite{ref174,ref192,ref195}；结合物体操作可供性、智能家居设备映射与有形输入感知识别等相关研究，可进一步归纳跨设备有形交互所需的上下文信息。
-
-\begin{figure}[H]
-  \centering
-  \includegraphics[width=\textwidth]{fig-2-object-context.png}
-  \bicaption{从情境信息到跨设备有形交互上下文信息的归纳（根据文献\cite{ref180,zimmermann2007context,ref174,ref199}整理）}{From contextual information to context for cross-device tangible interaction (compiled from \cite{ref180,zimmermann2007context,ref174,ref199})}
-  \label{fig:2-object-context}
-\end{figure}
-
-依据信息在交互链路中的作用，本文从物体、场景、设备及交互四个方面归纳跨设备有形交互所需的上下文信息，如表~\ref{tab:context-information}~所示。
-
-\begin{table}[!htp]
-  \centering
-  \zihao{-5}
-  \setlength{\tabcolsep}{4pt}
-  \renewcommand{\arraystretch}{1.45}
-  \bicaption{跨设备有形交互中的上下文信息及其作用}{Contextual information and its roles in cross-device tangible interaction}
-  \label{tab:context-information}
-  \begin{tabular}{@{}
-    >{\raggedright\arraybackslash}p{1.8cm}
-    >{\raggedright\arraybackslash}p{3.5cm}
-    >{\raggedright\arraybackslash}p{2.7cm}
-    >{\raggedright\arraybackslash}p{3.4cm}
-    >{\centering\arraybackslash}p{1.6cm}@{}}
-    \toprule
-    \textbf{上下文类别} &
-    \textbf{信息要素} &
-    \textbf{信息来源} &
-    \textbf{交互作用} &
-    \textbf{文献依据} \\
-    \midrule
-    物体上下文
-    & 物体类别、形态、物理属性及可供性
-    & 物体识别、属性分析
-    & 判断交互媒介的操作适用性
-    & \cite{ref49,ref52} \\
-    \addlinespace[3pt]
-    场景上下文
-    & 活动线索、物品组合、空间关系及时间
-    & 环境感知、情境分析
-    & 判断当前活动及其所处情境
-    & \cite{ref119,ref195} \\
-    \addlinespace[3pt]
-    设备上下文
-    & 设备功能、场景关联及运行状态
-    & 场景配置、设备状态获取
-    & 确定相关设备及可用控制功能
-    & \cite{ref152,ref37} \\
-    \addlinespace[3pt]
-    交互上下文
-    & 手物关系、物体位置、姿态及动作时序
-    & 手部识别、物体追踪
-    & 为用户操作行为的识别提供依据
-    & \cite{ref49,ref82} \\
-    \bottomrule
-  \end{tabular}
-  \par\vspace{3pt}
-\end{table}
+在家庭环境中，日常物体是系统获取情境信息的重要来源。用户正在使用的物体能够反映其当前活动，帮助系统区分不同的任务\cite{ref182}。例如，在Toyota Smarthome数据集选取的8类日常活动中，基于人与物体关系的识别方法取得了0.88的Top-1准确率\cite{ref192}。此外，物体的类别、位置及组合关系也能够反映空间的使用情境。通过视觉感知与语义理解，系统可以获取物体属性及其空间关系，为家庭场景判断提供依据\cite{ref119,ref195}。已有研究从物体语义与空间关系、物体使用行为及人—物交互关系等方面表征物体信息并识别活动\cite{ref174,ref192,ref195}。
 
 日常物体的类别、位置、使用状态及组合关系能够辅助系统理解当前活动，并结合场景配置确定关联设备范围。因此，可将活动情境作为组织控制物与设备之间关联关系的依据，使日常物体的控制功能随活动情境变化。
 
@@ -298,6 +241,65 @@
 \section{本章小结}
 
 本章从全屋智能中的情境服务与用户控制、日常物体的有形交互基础以及跨设备有形交互的映射与组织三个方面开展研究，为后续交互设计方法的构建提供理论与技术依据。
+
+综合本章各节，在情境信息描述维度的基础上，结合物体信息表征与活动识别研究，以及日常物体的操作可供性\cite{ref49,ref52,ref53}、场景关联与设备控制\cite{ref152,ref37}、实体动作感知与识别\cite{ref49,ref82}等有形交互与智能家居控制研究，可依据跨设备有形交互的信息需求，从物体、场景、设备及交互四个方面组织上下文信息，如图~\ref{fig:2-object-context}~所示。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{fig-2-object-context.png}
+  \bicaption{跨设备有形交互上下文信息的研究依据与归纳框架（根据相关文献综合绘制\cite{ref180,zimmermann2007context,ref174,ref199}）}{Research basis and organizing framework of context for cross-device tangible interaction (synthesized from related literature \cite{ref180,zimmermann2007context,ref174,ref199})}
+  \label{fig:2-object-context}
+\end{figure}
+
+各类上下文信息的要素、来源与交互作用如表~\ref{tab:context-information}~所示。
+
+\begin{table}[!htp]
+  \centering
+  \zihao{-5}
+  \setlength{\tabcolsep}{4pt}
+  \renewcommand{\arraystretch}{1.45}
+  \bicaption{跨设备有形交互中的上下文信息及其作用}{Contextual information and its roles in cross-device tangible interaction}
+  \label{tab:context-information}
+  \begin{tabular}{@{}
+    >{\raggedright\arraybackslash}p{1.8cm}
+    >{\raggedright\arraybackslash}p{3.5cm}
+    >{\raggedright\arraybackslash}p{2.7cm}
+    >{\raggedright\arraybackslash}p{3.4cm}
+    >{\centering\arraybackslash}p{1.6cm}@{}}
+    \toprule
+    \textbf{上下文类别} &
+    \textbf{信息要素} &
+    \textbf{信息来源} &
+    \textbf{交互作用} &
+    \textbf{文献依据} \\
+    \midrule
+    物体上下文
+    & 物体类别、形态、物理属性及可供性
+    & 物体识别、属性分析
+    & 判断交互媒介的操作适用性
+    & \cite{ref49,ref52} \\
+    \addlinespace[3pt]
+    场景上下文
+    & 活动线索、物品组合、空间关系及时间
+    & 环境感知、情境分析
+    & 判断当前活动及其所处情境
+    & \cite{ref119,ref195} \\
+    \addlinespace[3pt]
+    设备上下文
+    & 设备功能、场景关联及运行状态
+    & 场景配置、设备状态获取
+    & 确定相关设备及可用控制功能
+    & \cite{ref152,ref37} \\
+    \addlinespace[3pt]
+    交互上下文
+    & 手物关系、物体位置、姿态及动作时序
+    & 手部识别、物体追踪
+    & 为用户操作行为的识别提供依据
+    & \cite{ref49,ref82} \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{3pt}
+\end{table}
 
 在控制关系方面，日常物体的类别、位置、使用状态及空间关系能够辅助系统理解活动情境，并结合场景与设备之间的关联建立动态控制关系。结合外围交互与直接操纵理论，可通过近身实体操作支持用户在持续性居家活动中的即时设备调节。
 
