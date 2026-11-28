@@ -23,12 +23,12 @@
 
 场景联动需要明确何时触发服务、控制哪些设备以及将设备调整至何种状态，这些内容通常需要结合家庭环境、活动需求和个人偏好进行配置。已有研究支持用户直接在实际空间中调节设备，并将调整后的设备状态保存为场景，从而建立或修改自动化规则\cite{ref152}。在基于视觉语言模型的智能家居研究中，参与者创建了107项自动化功能，并通过不断调整规则，使设备服务更加符合自身需求\cite{ref161}。由于不同家庭及家庭成员的使用需求存在差异\cite{ref57}，场景与设备之间的关联关系需要支持灵活配置。
 
-在家庭环境中，日常物体是系统获取情境信息的重要来源。用户正在使用的物体能够反映其当前活动，帮助系统区分不同的任务\cite{ref182}。例如，在Toyota Smarthome数据集选取的8类日常活动中，基于人与物体关系的识别方法取得了0.88的Top-1准确率\cite{ref192}。此外，物体的类别、位置及组合关系也能够反映空间的使用情境。通过视觉感知与语义理解，系统可以获取物体属性及其空间关系，为家庭场景判断提供依据\cite{ref119,ref195}。如图~\ref{fig:2-object-context}~所示，家庭活动情境由人、地点、时间及物体等信息共同构成，其中物体的类别、位置、使用状态及相互关系能够为系统理解用户活动、建立场景与设备之间的关联提供参考。
+在家庭环境中，日常物体是系统获取情境信息的重要来源。用户正在使用的物体能够反映其当前活动，帮助系统区分不同的任务\cite{ref182}。例如，在Toyota Smarthome数据集选取的8类日常活动中，基于人与物体关系的识别方法取得了0.88的Top-1准确率\cite{ref192}。此外，物体的类别、位置及组合关系也能够反映空间的使用情境。通过视觉感知与语义理解，系统可以获取物体属性及其空间关系，为家庭场景判断提供依据\cite{ref119,ref195}。如图~\ref{fig:2-object-context}~所示，在情境信息理论描述的基础上，已有研究从物体语义与空间关系、物体使用行为及人—物交互关系等方面表征物体信息并识别活动\cite{ref174,ref192,ref195}；结合物体操作可供性、智能家居设备映射与有形输入感知识别等相关研究，可进一步归纳跨设备有形交互所需的上下文信息。
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-2-object-context.png}
-  \bicaption{多类情境信息共同构成活动情境（根据文献\cite{ref180,ref199}改绘，物体使用顺序参见文献\cite{ref174}）}{Activity context composed of multiple types of contextual information (redrawn from \cite{ref180,ref199}; object-use sequence from \cite{ref174})}
+  \bicaption{从情境信息到跨设备有形交互上下文信息的归纳（根据文献\cite{ref180,zimmermann2007context,ref174,ref199}整理）}{From contextual information to context for cross-device tangible interaction (compiled from \cite{ref180,zimmermann2007context,ref174,ref199})}
   \label{fig:2-object-context}
 \end{figure}
 
