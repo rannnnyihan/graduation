@@ -646,86 +646,86 @@
     \textbf{样本} &
     \textbf{控制物判定} &
     \textbf{场景匹配} &
-    \textbf{设备排序} &
+    \textbf{切换顺序 $S_t(d)$} &
     \textbf{参与者参考标注} &
     \textbf{结果} \\
     \midrule
     S01\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s01.jpg} &
     \textbf{准入}：纸巾盒 $A{=}0.91$、图案杯 $A{=}0.87$\par
-    \textbf{排除}：笔记本电脑（使用中电子设备）、书本（打开摊平，非刚性） &
+    \textbf{排除}：笔记本电脑（个人设备）、书本（非刚性） &
     办公\par $J{=}0.86$ &
-    切换顺序 $S_t(d)$：\par
     台灯 $\rightarrow$ 空调 $\rightarrow$ 窗帘 &
     控制物：纸巾盒、图案杯\par
     场景：办公\par
-    首选：台灯 &
+    首选调节设备：台灯 &
     控制物 2/2\par
     场景 $\checkmark$\par
-    首位 $\checkmark$ \\
+    首位 $\checkmark$\par
+    设备覆盖 $\checkmark$ \\
     \addlinespace[2pt]
     S02\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s02.jpg} &
     \textbf{准入}：图案杯 $A{=}0.82$\par
-    \textbf{排除}：遥控器（已有控制器）、平板（播放中电子设备） &
+    \textbf{排除}：遥控器（已有控制器）、平板（个人设备） &
     观影\par $J{=}0.81$ &
-    切换顺序 $S_t(d)$：\par
     电视 $\rightarrow$ 音响 $\rightarrow$ 台灯 &
     控制物：图案杯\par
     场景：观影\par
-    首选：音响 &
+    首选调节设备：音响 &
     控制物 1/1\par
     场景 $\checkmark$\par
-    首位 $\times$ \\
+    首位 $\times$\par
+    设备覆盖 $\checkmark$ \\
     \addlinespace[2pt]
     S03\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s03.jpg} &
     \textbf{准入}：书本 $A{=}0.78$、小摆件 $A{=}0.72$\par
-    \textbf{排除}：香薰机（已接入设备）、玻璃水杯（透明弱纹理圆柱） &
+    \textbf{排除}：香薰机（已接入设备）、玻璃水杯（弱纹理） &
     冥想\par $J{=}0.74$ &
-    切换顺序 $S_t(d)$：\par
     台灯 $\rightarrow$ 香薰机 $\rightarrow$ 音响 &
     控制物：书本\par
     场景：冥想\par
-    首选：台灯 &
+    首选调节设备：台灯 &
     控制物 1/1\par
     场景 $\checkmark$\par
-    首位 $\checkmark$ \\
+    首位 $\checkmark$\par
+    设备覆盖 $\checkmark$ \\
     \addlinespace[2pt]
     S04\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s04.jpg} &
     \textbf{准入}：保温杯 $A{=}0.84$\par
-    \textbf{排除}：收纳盒（被遮挡，$A{=}0.64$） &
+    \textbf{排除}：收纳盒（被遮挡） &
     办公\par $J{=}0.88$ &
-    切换顺序 $S_t(d)$：\par
     窗帘 $\rightarrow$ 空调 $\rightarrow$ 台灯 &
     控制物：保温杯、收纳盒\par
     场景：办公\par
-    首选：窗帘 &
+    首选调节设备：窗帘 &
     控制物 1/2\par
     场景 $\checkmark$\par
-    首位 $\checkmark$ \\
+    首位 $\checkmark$\par
+    设备覆盖 $\checkmark$ \\
     \addlinespace[2pt]
     S05\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s05.jpg} &
     \textbf{准入}：纸巾盒 $A{=}0.89$、饮料罐 $A{=}0.83$\par
     \textbf{排除}：游戏手柄（已有控制器）、零食盒（开口盛物） &
     观影\par $J{=}0.79$ &
-    切换顺序 $S_t(d)$：\par
     电视 $\rightarrow$ 音响 &
     控制物：纸巾盒、饮料罐\par
     场景：观影\par
-    首选：吸顶灯 &
+    首选调节设备：吸顶灯 &
     控制物 2/2\par
     场景 $\checkmark$\par
-    首位 $\times$ \\
+    首位 $\times$\par
+    设备覆盖 $\times$ \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 系统以场景图像完成场景匹配，以场景—设备关联表确定设备集合$D$，并按式~\eqref{eq:3-route}~计算推荐序列。时间线索与设备状态进入$R_t(d)$。
 
-参与者参考标注由前期工作坊的12名参与者通过集体讨论确定。参与者依据场景图像及设备信息，标出适用控制物、当前场景和首选调节设备。每组样本有一个场景和一个首选调节设备，适用控制物可有多个。系统输出与这些标注逐项比较，检验控制物覆盖、场景是否一致，以及按式~\eqref{eq:3-route}~得到的切换顺序是否以该设备为首位。旋转、平移和长握对设备参数的调节由后文的动作测试检验。
+参与者参考标注由前期工作坊的12名参与者通过集体讨论确定。参与者依据场景图像及设备信息，标出适用控制物、当前场景和首选调节设备。每组样本有一个场景和一个首选调节设备，适用控制物可有多个。系统输出与这些标注逐项比较，检验控制物覆盖、场景是否一致、切换顺序是否以首选调节设备为首位，以及该设备是否出现在切换顺序中。旋转、平移和长握对设备参数的调节由后文的动作测试检验。
 
 参考标注与系统判断分别进行，参与者不接触系统输出结果，系统不接收参考标注及具体控制需求。测试完成后，按照样本编号逐项比较系统输出与参考结果。控制物、场景及设备匹配的评价指标如表~\ref{tab:3-match-metric}~所示。
 
