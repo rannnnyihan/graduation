@@ -101,12 +101,12 @@ E_t(H)&=0.30e_{t,c}+0.50e_{t,s}+0.20e_{t,g}
 \end{equation}
 旋转主要依据手物接触、姿态变化及旋转方向进行判断；平移主要依据手物接触、相对位移及移动方向进行判断；长握则结合手物接触、物体静止程度及重新握持状态进行判断。各项特征均归一化至0～1，并根据其在动作识别中的作用设置相应权重。纹理圆柱与组合形态的旋转分档见表~\ref{tab:3-param}~。
 
-更新系数默认$\alpha=0.35$，观测质量下限为0.60；旋转、平移和长握的置信度阈值分别为0.80、0.75和0.80，连续确认帧数为6、4和8。不同形态及误检、漏检条件下的参数调整规则见表~\ref{tab:3-param}~。观测质量不足时暂停输出，恢复后重新建立基准。图~\ref{fig:4-4}~为控制状态下三类动作的识别过程。
+更新系数默认$\alpha=0.35$，观测质量下限为0.60；旋转、平移和长握的置信度阈值分别为0.80、0.75和0.80，连续确认帧数为6、4和8。不同形态及误检、漏检条件下的参数调整规则见表~\ref{tab:3-param}~。观测质量不足时暂停输出，恢复后重新建立基准。图~\ref{fig:4-4}~以办公场景中的纸巾盒为例，结合视觉追踪画面、程序代码及运行日志，展示倾斜激活、目标切换、参数调节与开关控制的动作识别及事件生成过程。
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-4-04.png}
-  \bicaption{旋转、平移与长握的视觉识别过程}{Visual recognition process of rotation, translation and long hold}
+  \bicaption{跨形态动作识别与交互控制过程}{Cross-form action recognition and interaction control process}
   \label{fig:4-4}
 \end{figure}
 
@@ -125,7 +125,7 @@ E_t(H)&=0.30e_{t,c}+0.50e_{t,s}+0.20e_{t,g}
 
 \textbf{（3）办公场景交互实例}
 
-图~\ref{fig:4-5}~以办公场景中的纸巾盒为例，结合视觉追踪画面、程序代码及运行日志，展示倾斜激活、目标切换、参数调节与开关控制的动作识别及事件生成过程。
+为展示HomeCue原型的实际运行过程，本研究以办公场景中的加湿器调节为例，记录从控制物操作到设备响应的完整交互过程，如图~\ref{fig:4-5}~所示。
 
 用户首先握持桌面上的纸巾盒，系统检测到稳定接触后进入准备状态。随后，用户通过一次有效倾斜激活控制，系统默认选中办公场景。再旋转纸巾盒，控制目标沿本次推荐序列依次切换。当加湿器被选中时，用户通过左右平移纸巾盒调整其运行档位，并通过松手后重新长握切换设备开关。
 
@@ -133,7 +133,7 @@ E_t(H)&=0.30e_{t,c}+0.50e_{t,s}+0.20e_{t,g}
 \begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{fig-4-05.png}
-  \bicaption{跨形态动作识别与交互控制过程}{Cross-form action recognition and interaction control process}
+  \bicaption{办公场景下的连续操作与设备响应}{Continuous operation and device response in the office scene}
   \label{fig:4-5}
 \end{figure}
 
