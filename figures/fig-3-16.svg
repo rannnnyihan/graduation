@@ -81,13 +81,13 @@
 <rect x="949.3333333333334" y="272" width="296.6666666666667" height="148" rx="8" fill="#fff" stroke="#a0652b" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text class="lab" x="963.3" y="299.0" style="fill:#a0652b">信息要素</text>
 <rect x="963.3333333333334" y="312" width="129.33333333333334" height="40" rx="5" fill="#f6ebdd" stroke="#a0652b" stroke-width="1"/>
-<text class="tag" x="1028.0" y="340.0" text-anchor="middle">场景关联</text>
+<text class="tag" x="1028.0" y="340.0" text-anchor="middle">配置优先级</text>
 <rect x="1102.6666666666667" y="312" width="129.33333333333334" height="40" rx="5" fill="#f6ebdd" stroke="#a0652b" stroke-width="1"/>
-<text class="tag" x="1167.3" y="340.0" text-anchor="middle">设备功能</text>
+<text class="tag" x="1167.3" y="340.0" text-anchor="middle">时间线索</text>
 <rect x="963.3333333333334" y="364" width="129.33333333333334" height="40" rx="5" fill="#f6ebdd" stroke="#a0652b" stroke-width="1"/>
-<text class="tag" x="1028.0" y="392.0" text-anchor="middle">可调参数</text>
+<text class="tag" x="1028.0" y="392.0" text-anchor="middle">设备状态</text>
 <rect x="1102.6666666666667" y="364" width="129.33333333333334" height="40" rx="5" fill="#f6ebdd" stroke="#a0652b" stroke-width="1"/>
-<text class="tag" x="1167.3" y="392.0" text-anchor="middle">运行状态</text>
+<text class="tag" x="1167.3" y="392.0" text-anchor="middle">可调参数</text>
 <line x1="452.3" y1="420.0" x2="452.3" y2="448.0" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#a-obj)"/>
 <rect x="304.0" y="450" width="296.6666666666667" height="150" rx="6" fill="#fff" stroke="#2f5f8a" stroke-width="1.6"/>
 <path d="M304.0 456.0 a6 6 0 0 1 6 -6 H594.7 a6 6 0 0 1 6 6 V494.0 H304.0 Z" fill="#2f5f8a"/>
@@ -99,13 +99,16 @@
 <line x1="1097.7" y1="420.0" x2="1097.7" y2="448.0" stroke="#a0652b" stroke-width="1.5" marker-end="url(#a-dev)"/>
 <rect x="949.3333333333334" y="450" width="296.6666666666667" height="150" rx="6" fill="#fff" stroke="#a0652b" stroke-width="1.6"/>
 <path d="M949.3 456.0 a6 6 0 0 1 6 -6 H1240.0 a6 6 0 0 1 6 6 V494.0 H949.3 Z" fill="#a0652b"/>
-<text class="w2" x="1097.7" y="481.0" text-anchor="middle">设备路由</text>
-<text class="m" x="452.3" y="557.0" text-anchor="middle" style="font-size:28px">A<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan><tspan font-style="normal"> = (</tspan>G<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan>L<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan>T<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan>R<tspan font-size="18" baseline-shift="-8" font-style="italic">i</tspan><tspan font-style="normal">)</tspan><tspan font-size="16" baseline-shift="11" font-style="normal">1/4</tspan></text>
+<text class="w2" x="1097.7" y="481.0" text-anchor="middle">设备排序</text>
+<text class="lab" x="1097.7" y="516.0" text-anchor="middle" style="fill:#a0652b">关联表确定 D</text>
+<text class="m" x="452.3" y="548.0" text-anchor="middle" style="font-size:26px">A<tspan font-size="16" baseline-shift="-7" font-style="italic">i</tspan><tspan font-style="normal"> = (</tspan>G<tspan font-size="16" baseline-shift="-7" font-style="italic">i</tspan>L<tspan font-size="16" baseline-shift="-7" font-style="italic">i</tspan>T<tspan font-size="16" baseline-shift="-7" font-style="italic">i</tspan>R<tspan font-size="16" baseline-shift="-7" font-style="italic">i</tspan><tspan font-style="normal">)</tspan><tspan font-size="14" baseline-shift="10" font-style="normal">1/4</tspan></text>
+<text class="dim" x="452.3" y="582.0" text-anchor="middle" style="font-size:18px">min ≥ 0.5 且 A<tspan font-size="12" baseline-shift="-4" font-style="italic">i</tspan> ≥ 0.7</text>
 <text class="m" x="709.0" y="556.0" text-anchor="end" style="font-size:26px">J<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>c<tspan font-style="normal">) =</tspan></text>
 <text class="m" x="821.0" y="535.0" text-anchor="middle" style="font-size:21px"><tspan font-style="normal">Σ</tspan><tspan font-size="14" baseline-shift="-8" font-style="italic">k</tspan><tspan font-style="normal"> min(</tspan>o<tspan font-size="14" baseline-shift="-8" font-style="italic">t,k</tspan><tspan font-style="normal">, </tspan>p<tspan font-size="14" baseline-shift="-8" font-style="italic">c,k</tspan><tspan font-style="normal">)</tspan></text>
 <line x1="717" y1="545" x2="925" y2="545" stroke="#1c2b3a" stroke-width="1.3"/>
 <text class="m" x="821.0" y="573.0" text-anchor="middle" style="font-size:21px"><tspan font-style="normal">Σ</tspan><tspan font-size="14" baseline-shift="-8" font-style="italic">k</tspan><tspan font-style="normal"> max(</tspan>o<tspan font-size="14" baseline-shift="-8" font-style="italic">t,k</tspan><tspan font-style="normal">, </tspan>p<tspan font-size="14" baseline-shift="-8" font-style="italic">c,k</tspan><tspan font-style="normal">)</tspan></text>
-<text class="m" x="1097.7" y="557.0" text-anchor="middle" style="font-size:28px">S<tspan font-size="18" baseline-shift="-8" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">) = Σ</tspan><tspan font-size="18" baseline-shift="-8" font-style="italic">k</tspan> λ<tspan font-size="18" baseline-shift="-8" font-style="italic">k</tspan> s<tspan font-size="18" baseline-shift="-8" font-style="italic">t,k</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">)</tspan></text>
+<text class="m" x="1097.7" y="545.0" text-anchor="middle" style="font-size:22px">S<tspan font-size="14" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">)=(1−</tspan>β<tspan font-style="normal">)</tspan>B<tspan font-style="normal">(</tspan>d<tspan font-style="normal">)</tspan></text>
+<text class="m" x="1097.7" y="575.0" text-anchor="middle" style="font-size:22px"><tspan font-style="normal">+</tspan>β<tspan font-style="normal"> </tspan>R<tspan font-size="14" baseline-shift="-6" font-style="italic">t</tspan><tspan font-style="normal">(</tspan>d<tspan font-style="normal">), </tspan>d<tspan font-style="normal">∈</tspan>D</text>
 <line x1="452.3" y1="600.0" x2="452.3" y2="632.0" stroke="#2f5f8a" stroke-width="1.5" marker-end="url(#a-obj)"/>
 <rect x="324.0" y="634" width="256.6666666666667" height="50" rx="25" fill="#e3ecf5" stroke="#2f5f8a" stroke-width="1.6"/><text class="b" x="452.3" y="668.0" text-anchor="middle">控制物集合 <tspan class="m">P</tspan></text>
 <line x1="775.0" y1="600.0" x2="775.0" y2="632.0" stroke="#3b7a55" stroke-width="1.5" marker-end="url(#a-scene)"/>
