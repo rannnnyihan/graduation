@@ -625,53 +625,72 @@
 
 \textbf{（1）情境与设备匹配有效性验证}
 
-依据前期12名参与者的工作坊讨论结果，将提及较多的办公、观影与冥想归纳为三类活动，用于检验控制物、场景与设备匹配。整理三类活动中的桌面物品、空间关系、活动时间、设备使用状态及控制需求，构建30组情境样本，每类活动10组。场景匹配使用情境图像中的物品、物品组合与空间关系。活动时间记入设备上下文，作为时间线索参与式~\eqref{eq:3-route}~的推荐序列计算。手物接触、物体位移、姿态变化和时序特征由后文的动作视频验证。样本记录如表~\ref{tab:3-context-sample}~所示，三类活动的归纳样例见附录~\ref{app:workshop}。
+依据前期12名参与者的工作坊讨论结果，将提及较多的办公、观影与冥想归纳为三类活动，用于检验控制物、场景与设备匹配。整理三类活动中的桌面物品、空间关系、活动时间、设备使用状态及控制需求，构建30组情境样本，每类活动10组。场景匹配使用情境图像中的物品、物品组合与空间关系。活动时间记入设备上下文，作为时间线索参与式~\eqref{eq:3-route}~的推荐序列计算。手物接触、物体位移、姿态变化和时序特征由后文的动作视频验证。其中五组示例如表~\ref{tab:3-context-sample}~所示，三类活动的归纳样例见附录~\ref{app:workshop}。
 
-\begin{table}[H]
-  \centering
-  \zihao{-5}
-  \setlength{\tabcolsep}{4pt}
-  \renewcommand{\arraystretch}{1.15}
-  \bicaption{情境匹配样本所记录的信息及示例}
-  {Recorded information and an example of a context-matching sample}
-  \label{tab:3-context-sample}
-  \begin{tabular}{@{}p{2.6cm}p{3.2cm}p{8.6cm}@{}}
-    \toprule
-    \textbf{信息类别} & \textbf{信息字段} & \textbf{示例内容} \\
+{\zihao{-5}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+\begin{longtable}{@{}
+    >{\raggedright\arraybackslash}p{1.15cm}
+    >{\centering\arraybackslash}p{5.15cm}
+    >{\raggedright\arraybackslash}p{8.55cm}@{}}
+  \bicaption{情境匹配的五组样本示例}
+  {Five examples of the context-matching samples}
+  \label{tab:3-context-sample} \\
+  \toprule
+  \textbf{样本} & \textbf{桌面图像} & \textbf{匹配结果} \\
+  \midrule
+  \endfirsthead
+  \multicolumn{3}{r}{\textbf{续表~\thetable}} \\
+  \toprule
+  \textbf{样本} & \textbf{桌面图像} & \textbf{匹配结果} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endlastfoot
+    S01\newline 办公 &
+    \includegraphics[width=\linewidth]{tab37-s01.jpg} &
+    \textbf{物体}\quad 准入：纸巾盒 0.91，图案杯 0.87\par
+    参考：纸巾盒、图案杯\par\vspace{2pt}
+    \textbf{场景}\quad 电脑与书本同置；办公，$J{=}0.86$\par\vspace{2pt}
+    \textbf{设备}\quad 台灯、窗帘、空调\par
+    序列：台灯$\rightarrow$空调$\rightarrow$窗帘；首选：台灯\par\vspace{2pt}
+    \textbf{核对}\quad 控制物 2/2，场景一致，关联设备覆盖 \\
     \midrule
-    基础信息 & 样本编号 & S01 \\
-
-    \addlinespace[2pt]
-    物体上下文 & 物体类别 &
-    笔记本电脑、书本、纸巾盒、图案杯 \\
-
-    & 形态特征 &
-    电脑处于使用状态，书本打开，图案杯为空杯 \\
-
-    \addlinespace[2pt]
-    场景上下文 & 空间关系 &
-    电脑位于桌面中央，纸巾盒与图案杯位于右侧 \\
-
-    \addlinespace[2pt]
-    设备上下文 & 时间线索 & 21:30 \\
-
-    & 已接入设备 &
-    台灯、窗帘、空调、电视、音响 \\
-
-    & 设备状态 &
-    台灯亮度30\%、窗帘关闭、空调26℃、电视与音响关闭 \\
-
-    & 可调参数 &
-    局部照明、采光调节、温度调节、影音播放 \\
-
-    \addlinespace[2pt]
-    情境参考信息 & 活动场景 & 办公 \\
-    & 活动内容 & 使用电脑阅读和处理文档 \\
-    & 控制需求 & 提高桌面照明亮度 \\
-
-    \bottomrule
-  \end{tabular}
-\end{table}
+    S02\newline 观影 &
+    \includegraphics[width=\linewidth]{tab37-s02.jpg} &
+    \textbf{物体}\quad 准入：图案杯 0.82\par
+    参考：图案杯\par\vspace{2pt}
+    \textbf{场景}\quad 平板播放、遥控器与零食；观影，$J{=}0.81$\par\vspace{2pt}
+    \textbf{设备}\quad 电视、音响、台灯\par
+    序列：电视$\rightarrow$音响$\rightarrow$台灯；首选：音响\par\vspace{2pt}
+    \textbf{核对}\quad 控制物 1/1，场景一致，关联设备覆盖 \\
+    \midrule
+    S03\newline 冥想 &
+    \includegraphics[width=\linewidth]{tab37-s03.jpg} &
+    \textbf{物体}\quad 准入：书本 0.78，小摆件 0.72\par
+    参考：书本\par\vspace{2pt}
+    \textbf{场景}\quad 香薰机与合上的书；冥想，$J{=}0.74$\par\vspace{2pt}
+    \textbf{设备}\quad 台灯、香薰机、音响\par
+    序列：台灯$\rightarrow$香薰机$\rightarrow$音响；首选：台灯\par\vspace{2pt}
+    \textbf{核对}\quad 控制物 1/1，场景一致，关联设备覆盖 \\
+    \midrule
+    S04\newline 办公 &
+    \includegraphics[width=\linewidth]{tab37-s04.jpg} &
+    \textbf{物体}\quad 准入：保温杯 0.84\par
+    参考：保温杯、收纳盒\par\vspace{2pt}
+    \textbf{场景}\quad 电脑、笔记本与笔同置；办公，$J{=}0.88$\par\vspace{2pt}
+    \textbf{设备}\quad 窗帘、台灯、空调\par
+    序列：窗帘$\rightarrow$空调$\rightarrow$台灯；首选：窗帘\par\vspace{2pt}
+    \textbf{核对}\quad 控制物 1/2，场景一致，关联设备覆盖 \\
+    \midrule
+    S05\newline 观影 &
+    \includegraphics[width=\linewidth]{tab37-s05.jpg} &
+    \textbf{物体}\quad 准入：纸巾盒 0.89，饮料罐 0.83\par
+    参考：纸巾盒、饮料罐\par\vspace{2pt}
+    \textbf{场景}\quad 游戏手柄、饮料与零食；观影，$J{=}0.79$\par\vspace{2pt}
+    \textbf{设备}\quad 电视、音响、吸顶灯\par
+    序列：电视$\rightarrow$音响；首选：吸顶灯\par\vspace{2pt}
+    \textbf{核对}\quad 控制物 2/2，场景一致，关联设备未覆盖 \\
+\end{longtable}}
 
 系统以场景图像完成场景匹配，以场景—设备关联表确定设备集合$D$，并按式~\eqref{eq:3-route}~计算推荐序列。时间线索与设备状态进入$R_t(d)$。
 
