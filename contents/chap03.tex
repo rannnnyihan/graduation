@@ -473,17 +473,17 @@
 \begin{table}[H]
   \centering
   \zihao{-5}
-  \setlength{\tabcolsep}{4pt}
-  \renewcommand{\arraystretch}{1.2}
+  \setlength{\tabcolsep}{3pt}
+  \renewcommand{\arraystretch}{1.35}
   \bicaption{四类上下文的信息要素、数据来源、处理方式与验证材料}
   {Elements, sources, processing and validation materials of four context types}
   \label{tab:context-method}
 
   \begin{tabular}{@{}
-    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{2.4cm}
-    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{3.35cm}
-    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{5cm}
-    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{3.92cm}@{}}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{2.15cm}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{3.55cm}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{4.05cm}
+    >{\raggedright\arraybackslash\setlength{\parindent}{0pt}}p{4.85cm}@{}}
     \toprule
     \textbf{上下文类型} &
     \textbf{数据来源} &
@@ -492,20 +492,26 @@
     \midrule
 
     物体上下文
-    & 桌面图像、候选物体分析、\newline
+    & 桌面图像、\newline
+      候选物体分析、\newline
       默认形态池
     & 物体类别、形态特征、\newline
-      操作可供性、视觉可观测性
-    & 计算适用性$A_i$，确定集合$P$ \\
+      操作可供性、\newline
+      视觉可观测性
+    & 计算适用性$A_i$，\newline
+      确定集合$P$ \\
 
     \addlinespace[2pt]
 
     场景上下文
-    & 桌面图像、场景原型表
+    & 桌面图像、\newline
+      场景原型表
     & 典型物品、物品组合、\newline
       空间关系、冲突线索
-    & 由物品、组合与空间关系计算$J_t(c)$，\newline
-      冲突线索按原型规则排除场景 \\
+    & 由物品、组合与空间关系\newline
+      计算$J_t(c)$，\newline
+      冲突线索按原型规则\newline
+      排除场景 \\
 
     \addlinespace[2pt]
 
@@ -515,18 +521,21 @@
     & 配置优先级、时间线索、\newline
       设备状态、可调参数
     & 关联表确定集合$D$，\newline
-      配置优先级与即时相关度确定推荐序列。\newline
+      配置优先级与即时相关度\newline
+      确定推荐序列。\newline
       可调参数用于选中后的控制 \\
 
     \addlinespace[2pt]
 
     交互上下文
-    & 另行采集的动作视频、\newline
+    & 另行采集的\newline
+      动作视频、\newline
       手部与物体追踪
     & 手物接触、物体位移、\newline
       姿态变化、时序特征
-    & 计算置信度$C_t(a)$并确认动作。
-      由动作视频验证。
+    & 计算置信度$C_t(a)$，\newline
+      并确认动作。\newline
+      由动作视频验证。 \\
 
     \bottomrule
   \end{tabular}
