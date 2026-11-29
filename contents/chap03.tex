@@ -625,77 +625,97 @@
 
 \textbf{（1）情境与设备匹配有效性验证}
 
-依据前期12名参与者的工作坊讨论结果，将提及较多的办公、观影与冥想归纳为三类活动，用于检验控制物、场景与设备匹配。整理三类活动中的桌面物品、空间关系、活动时间、设备使用状态及控制需求，构建30组情境样本，每类活动10组。场景匹配使用情境图像中的物品、物品组合与空间关系。活动时间记入设备上下文，作为时间线索参与式~\eqref{eq:3-route}~的推荐序列计算。手物接触、物体位移、姿态变化和时序特征由后文的动作视频验证。其中五组示例如表~\ref{tab:3-context-sample}~所示，三类活动的归纳样例见附录~\ref{app:workshop}。
+依据前期12名参与者的工作坊讨论结果，将提及较多的办公、娱乐（观影）与冥想归纳为三类活动，用于检验控制物、场景与设备匹配。整理三类活动中的桌面物品、空间关系、活动时间、设备使用状态及控制需求，构建30组情境样本，每类活动10组。场景匹配使用情境图像中的物品、物品组合与空间关系。活动时间记入设备上下文，作为时间线索参与式~\eqref{eq:3-route}~的推荐序列计算。手物接触、物体位移、姿态变化和时序特征由后文的动作视频验证。其中五组示例如表~\ref{tab:3-context-sample}~所示，三类活动的归纳样例见附录~\ref{app:workshop}。
 
 \begin{table}[htbp]
   \centering
   \zihao{-5}
-  \setlength{\tabcolsep}{3pt}
-  \renewcommand{\arraystretch}{1.12}
+  \setlength{\tabcolsep}{2pt}
+  \renewcommand{\arraystretch}{1.08}
   \bicaption{情境样本的控制物、场景与设备匹配示例}
   {Examples of object admission, scene matching and device ranking}
   \label{tab:3-context-sample}
   \begin{tabular}{@{}
-    >{\centering\arraybackslash}p{2.35cm}
-    >{\raggedright\arraybackslash}p{2.45cm}
-    >{\raggedright\arraybackslash}p{2.35cm}
-    >{\raggedright\arraybackslash}p{4.55cm}
-    >{\raggedright\arraybackslash}p{2.35cm}@{}}
+    >{\centering\arraybackslash}p{2.05cm}
+    >{\raggedright\arraybackslash}p{3.25cm}
+    >{\raggedright\arraybackslash}p{1.7cm}
+    >{\raggedright\arraybackslash}p{3.05cm}
+    >{\raggedright\arraybackslash}p{2.55cm}
+    >{\raggedright\arraybackslash}p{1.85cm}@{}}
     \toprule
     \textbf{样本} &
-    \textbf{① 控制物准入} &
-    \textbf{② 场景匹配} &
-    \textbf{③ 设备范围与排序} &
-    \textbf{参考核对} \\
+    \textbf{控制物判定} &
+    \textbf{场景匹配} &
+    \textbf{设备排序} &
+    \textbf{参与者参考标注} &
+    \textbf{结果} \\
     \midrule
     S01\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s01.jpg} &
-    纸巾盒、图案杯 &
+    \textbf{准入}：纸巾盒 $A{=}0.91$、图案杯 $A{=}0.87$\par
+    \textbf{排除}：笔记本电脑（使用中电子设备）、书本（打开摊平，非刚性） &
     办公\par $J{=}0.86$ &
-    $D$：台灯、窗帘、空调\par
-    配置：台灯、窗帘、空调\par
-    推荐：台灯、空调、窗帘 &
+    切换顺序 $S_t(d)$：\par
+    台灯 $\rightarrow$ 空调 $\rightarrow$ 窗帘 &
+    控制物：纸巾盒、图案杯\par
+    场景：办公\par
+    首选：台灯 &
     控制物 2/2\par
     场景 $\checkmark$\par
     首位 $\checkmark$ \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     S02\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s02.jpg} &
-    图案杯 &
+    \textbf{准入}：图案杯 $A{=}0.82$\par
+    \textbf{排除}：遥控器（已有控制器）、平板（播放中电子设备） &
     娱乐（观影）\par $J{=}0.81$ &
-    $D$：电视、音响、台灯\par
-    推荐首位：电视 &
+    切换顺序 $S_t(d)$：\par
+    电视 $\rightarrow$ 音响 $\rightarrow$ 台灯 &
+    控制物：图案杯\par
+    场景：娱乐（观影）\par
+    首选：音响 &
     控制物 1/1\par
     场景 $\checkmark$\par
     首位 $\times$ \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     S03\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s03.jpg} &
-    书本、小摆件 &
+    \textbf{准入}：书本 $A{=}0.78$、小摆件 $A{=}0.72$\par
+    \textbf{排除}：香薰机（已接入设备）、玻璃水杯（透明弱纹理圆柱） &
     冥想\par $J{=}0.74$ &
-    $D$：台灯、香薰机、音响\par
-    推荐首位：台灯 &
+    切换顺序 $S_t(d)$：\par
+    台灯 $\rightarrow$ 香薰机 $\rightarrow$ 音响 &
+    控制物：书本\par
+    场景：冥想\par
+    首选：台灯 &
     控制物 1/1\par
     场景 $\checkmark$\par
     首位 $\checkmark$ \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     S04\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s04.jpg} &
-    保温杯 &
+    \textbf{准入}：保温杯 $A{=}0.84$\par
+    \textbf{排除}：收纳盒（被遮挡，$A{=}0.64$） &
     办公\par $J{=}0.88$ &
-    $D$：窗帘、台灯、空调\par
-    配置：窗帘、台灯、空调\par
-    推荐：窗帘、空调、台灯 &
+    切换顺序 $S_t(d)$：\par
+    窗帘 $\rightarrow$ 空调 $\rightarrow$ 台灯 &
+    控制物：保温杯、收纳盒\par
+    场景：办公\par
+    首选：窗帘 &
     控制物 1/2\par
     场景 $\checkmark$\par
     首位 $\checkmark$ \\
-    \addlinespace[3pt]
+    \addlinespace[2pt]
     S05\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s05.jpg} &
-    纸巾盒、饮料罐 &
+    \textbf{准入}：纸巾盒 $A{=}0.89$、饮料罐 $A{=}0.83$\par
+    \textbf{排除}：游戏手柄（已有控制器）、零食盒（开口盛物） &
     娱乐（观影）\par $J{=}0.79$ &
-    $D$：电视、音响、吸顶灯\par
-    推荐：电视、音响 &
+    切换顺序 $S_t(d)$：\par
+    电视 $\rightarrow$ 音响 &
+    控制物：纸巾盒、饮料罐\par
+    场景：娱乐（观影）\par
+    首选：吸顶灯 &
     控制物 2/2\par
     场景 $\checkmark$\par
     首位 $\times$ \\
@@ -705,7 +725,7 @@
 
 系统以场景图像完成场景匹配，以场景—设备关联表确定设备集合$D$，并按式~\eqref{eq:3-route}~计算推荐序列。时间线索与设备状态进入$R_t(d)$。
 
-参考标注由前期工作坊的12名参与者通过集体讨论确定。参与者依据场景图像及设备信息，共同判断各情境样本中的活动场景、适用控制物、关联设备及首选控制设备。每组样本确定一个活动场景和一个首选控制设备，适用控制物与关联设备可包含多个对象。
+参与者参考标注由前期工作坊的12名参与者通过集体讨论确定。参与者依据场景图像及设备信息，标出适用控制物、当前场景和首选调节设备。每组样本有一个场景和一个首选调节设备，适用控制物可有多个。系统输出与这些标注逐项比较，检验控制物覆盖、场景是否一致，以及按式~\eqref{eq:3-route}~得到的切换顺序是否以该设备为首位。旋转、平移和长握对设备参数的调节由后文的动作测试检验。
 
 参考标注与系统判断分别进行，参与者不接触系统输出结果，系统不接收参考标注及具体控制需求。测试完成后，按照样本编号逐项比较系统输出与参考结果。控制物、场景及设备匹配的评价指标如表~\ref{tab:3-match-metric}~所示。
 
