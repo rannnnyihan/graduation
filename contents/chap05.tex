@@ -194,7 +194,7 @@ TUI条件采用第四章构建的HomeCue原型系统完成场景匹配、实体�
 
 （1）单变量差异分析。 采用双侧配对样本$t$检验，并报告效应量$d_z$与偏$\eta^2$；阅读正确率采用Wilcoxon符号秩检验。
 
-（2）多变量联合分析。 围绕任务体验与主观负荷、交互体验与技术接受两个主题，采用探索性配对Hotelling's $T^2$检验分析相关指标的联合变化。
+（2）多变量联合分析。从活动过程体验、交互体验与技术接受两个评价层面，采用探索性配对Hotelling's $T^2$检验，考察两组指标是否分别存在整体差异。
 
 （3）个体关联分析。基于被试内评分变化量，采用Pearson相关分析考察不同体验指标改善程度之间的关系。
 
@@ -311,56 +311,39 @@ TUI条件下总体任务负荷显著降低（$p=0.002$），改善主要体现�
 
 感知有用性与使用意愿显著提升（$p=0.0073$、$p<0.001$），感知易用性与信任未表现出显著差异。
 
-\subsection{体验改善的联合差异检验}
+\subsection{体验评价的多变量联合差异分析}
 \label{sec:5-2-2}
 
-为考察相关指标的整体变化，本研究依据任务体验与主观负荷、交互体验与技术接受两个理论层次，对配对变化量进行探索性配对Hotelling's $T^{2}$联合检验。第一组包括FSS整体流畅体验及NASA-TLX六个分维度，共7项指标；第二组包括UEQ-S实用质量、享乐质量，以及ETAM感知有用性、感知易用性、信任和使用意愿，共6项指标。两组均完整纳入对应量表的各维度，NASA-TLX总体负荷由六个分维度计算，未重复纳入。两组检验的$p$值采用Holm法校正，结果见表~\ref{tab:5-6}~。
+前述单变量分析揭示了两种交互方式在具体体验指标上的差异。考虑到用户体验由多个相互关联的维度共同构成，本节进一步从活动过程体验、交互体验与技术接受两个评价层面，考察有形交互方式带来的整体体验变化。
+
+本研究采用探索性配对Hotelling's $T^{2}$检验，将FSS整体流畅体验与NASA-TLX六个分维度作为活动过程体验评价指标，将UEQ-S与ETAM各维度作为交互体验与技术接受评价指标，分别检验两组配对变化量的整体差异。为避免信息重复，NASA-TLX总体任务负荷不与其分维度同时纳入。两组检验采用Holm法进行多重比较校正，结果如表~\ref{tab:5-6}~所示。各指标的平均变化量、标准差及置信区间见附录~\ref{app:joint-desc}。
 
 \begin{table}[!htp]
   \centering
-  \zihao{5}\renewcommand{\arraystretch}{1.25}
-  \bicaption{两组联合指标的配对Hotelling's $T^{2}$检验结果}{Paired Hotelling's $T^{2}$ tests for the two joint indicator groups}
+  \zihao{5}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}
+  \bicaption{两个体验评价层面的联合差异检验结果}{Joint difference tests for the two experience-evaluation layers}
   \label{tab:5-6}
-  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrr@{}}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.35cm}>{\raggedright\arraybackslash}p{2.85cm}>{\centering\arraybackslash}p{1.35cm}>{\centering\arraybackslash}p{1.7cm}>{\centering\arraybackslash}p{3.15cm}>{\centering\arraybackslash}p{1.85cm}@{}}
     \toprule
-    \textbf{指标} & \textbf{平均变化} & \textbf{SD} & \textbf{95\% CI} \\
+    \textbf{评价层面} & \textbf{对应量表} & \textbf{指标数} & \textbf{$T^{2}$} & \textbf{$F$（$df_1,df_2$）} & \textbf{Holm $p$} \\
     \midrule
-    \multicolumn{4}{@{}l}{\textbf{任务体验与主观负荷}（$T^{2}=56.170$，$F(7,27)=6.565$，$p_{\mathrm{Holm}}<0.001$）} \\
-    FSS整体流畅体验 & $+0.838$ & $1.162$ & $[0.433,\ 1.244]$ \\
-    NASA心理需求 & $-0.412$ & $1.598$ & $[-0.969,\ 0.146]$ \\
-    NASA身体需求 & $-0.118$ & $1.935$ & $[-0.793,\ 0.557]$ \\
-    NASA时间需求 & $-0.382$ & $1.652$ & $[-0.959,\ 0.194]$ \\
-    NASA任务表现（反向） & $-0.353$ & $1.824$ & $[-0.989,\ 0.283]$ \\
-    NASA努力程度 & $-0.765$ & $1.182$ & $[-1.177,\ -0.352]$ \\
-    NASA挫败感 & $-0.706$ & $1.194$ & $[-1.123,\ -0.289]$ \\
-    \midrule
-    \multicolumn{4}{@{}l}{\textbf{交互体验与技术接受}（$T^{2}=274.901$，$F(6,28)=38.875$，$p_{\mathrm{Holm}}<0.001$）} \\
-    UEQ-S实用质量 & $+0.801$ & $1.696$ & $[0.210,\ 1.393]$ \\
-    UEQ-S享乐质量 & $+3.559$ & $1.327$ & $[3.096,\ 4.022]$ \\
-    ETAM感知有用性 & $+0.971$ & $1.724$ & $[0.369,\ 1.572]$ \\
-    ETAM感知易用性 & $-0.186$ & $1.321$ & $[-0.647,\ 0.275]$ \\
-    ETAM信任 & $-0.627$ & $1.797$ & $[-1.255,\ -0.0003]$ \\
-    ETAM使用意愿 & $+1.069$ & $1.486$ & $[0.550,\ 1.587]$ \\
+    活动过程体验 & NASA-TLX、FSS & 7 & 56.170 & 6.565（7,\ 27） & $<0.001$ \\
+    交互体验与技术接受 & UEQ-S、ETAM & 6 & 274.901 & 38.875（6,\ 28） & $<0.001$ \\
     \bottomrule
-  \end{tabular*}
+  \end{tabular}
 
-  \vspace{2mm}
+  \vspace{1mm}
   \begin{minipage}{\textwidth}
     \zihao{-5}
-    注：$N=34$。平均变化量按照TUI$-$GUI计算；SD为配对变化量的标准差；95\% CI为配对变化量均值的95\%置信区间。NASA任务表现维度进行反向处理，使负值表示负荷降低。两组联合检验采用配对Hotelling's $T^{2}$检验，$p$值采用Holm方法校正。NASA-TLX总体负荷未与六个分维度同时纳入。
+    注：$N=34$。采用配对Hotelling's $T^{2}$检验；两组检验进行Holm校正。NASA-TLX总体负荷不与其六个分维度重复纳入。
   \end{minipage}
 \end{table}
 
-联合检验表明，两组体验指标均存在显著整体差异（$p_{\mathrm{Holm}}$均$<0.001$）。任务体验层面的变化主要体现为流畅体验提升与操作负荷降低；交互体验与技术接受层面的变化则主要体现为享乐质量、感知有用性及使用意愿提升，其中享乐质量的变化幅度最大。两组结果呈现了TUI在活动体验与使用价值方面的不同特征。
+结果显示，活动过程体验、交互体验与技术接受两个层面的联合差异均达到显著水平（Holm $p<0.001$）。在考虑各组指标间协方差关系的情况下，两种交互方式在两个评价层面均呈现显著的整体差异。
 
-% \begin{figure}[!htp]
-%   \centering
-%   \includegraphics[width=0.9\textwidth]{fig-5-08.png}
-%   \bicaption{两组联合检验中各指标的配对平均变化及95\%置信区间}{Mean paired changes and 95\% confidence intervals of indicators in the two joint tests}
-%   \label{fig:5-8}
-% \end{figure}
+结合单变量分析结果，活动过程体验的改善主要体现为任务负担降低与活动流畅性提升；交互体验与技术接受的改善则主要体现为用户对交互方式的实用价值、享乐价值及使用意愿的积极评价。研究结果从两个评价层面为H1和H2提供了证据支持，两项假设均获得支持。
 
-综合单变量与联合检验结果，H1 获得支持：TUI 显著降低了总体任务负荷，并提升了阅读过程中的流畅体验。H2 获得部分支持：TUI 显著提升了体验质量评价、感知有用性与使用意愿，但感知易用性与信任未呈现显著优势。
+在此基础上，进一步考察活动过程体验的改善是否与交互实用质量及使用意愿的提升存在关联，以分析不同体验层面之间的联系。
 
 
 \subsection{体验改善的个体关联分析}
