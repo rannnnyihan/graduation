@@ -627,70 +627,81 @@
 
 依据前期12名参与者的工作坊讨论结果，将提及较多的办公、观影与冥想归纳为三类活动，用于检验控制物、场景与设备匹配。整理三类活动中的桌面物品、空间关系、活动时间、设备使用状态及控制需求，构建30组情境样本，每类活动10组。场景匹配使用情境图像中的物品、物品组合与空间关系。活动时间记入设备上下文，作为时间线索参与式~\eqref{eq:3-route}~的推荐序列计算。手物接触、物体位移、姿态变化和时序特征由后文的动作视频验证。其中五组示例如表~\ref{tab:3-context-sample}~所示，三类活动的归纳样例见附录~\ref{app:workshop}。
 
-{\zihao{-5}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
-\begin{longtable}{@{}
-    >{\raggedright\arraybackslash}p{1.15cm}
-    >{\centering\arraybackslash}p{5.15cm}
-    >{\raggedright\arraybackslash}p{8.55cm}@{}}
-  \bicaption{情境匹配的五组样本示例}
-  {Five examples of the context-matching samples}
-  \label{tab:3-context-sample} \\
-  \toprule
-  \textbf{样本} & \textbf{桌面图像} & \textbf{匹配结果} \\
-  \midrule
-  \endfirsthead
-  \multicolumn{3}{r}{\textbf{续表~\thetable}} \\
-  \toprule
-  \textbf{样本} & \textbf{桌面图像} & \textbf{匹配结果} \\
-  \midrule
-  \endhead
-  \bottomrule
-  \endlastfoot
-    S01\newline 办公 &
+\begin{table}[htbp]
+  \centering
+  \zihao{-5}
+  \setlength{\tabcolsep}{3pt}
+  \renewcommand{\arraystretch}{1.12}
+  \bicaption{情境样本的控制物、场景与设备匹配示例}
+  {Examples of object admission, scene matching and device ranking}
+  \label{tab:3-context-sample}
+  \begin{tabular}{@{}
+    >{\centering\arraybackslash}p{2.35cm}
+    >{\raggedright\arraybackslash}p{2.45cm}
+    >{\raggedright\arraybackslash}p{2.35cm}
+    >{\raggedright\arraybackslash}p{4.55cm}
+    >{\raggedright\arraybackslash}p{2.35cm}@{}}
+    \toprule
+    \textbf{样本} &
+    \textbf{① 控制物准入} &
+    \textbf{② 场景匹配} &
+    \textbf{③ 设备范围与排序} &
+    \textbf{参考核对} \\
+    \midrule
+    S01\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s01.jpg} &
-    \textbf{物体}\quad 准入：纸巾盒 0.91，图案杯 0.87\par
-    参考：纸巾盒、图案杯\par\vspace{2pt}
-    \textbf{场景}\quad 电脑与书本同置；办公，$J{=}0.86$\par\vspace{2pt}
-    \textbf{设备}\quad 台灯、窗帘、空调\par
-    序列：台灯$\rightarrow$空调$\rightarrow$窗帘；首选：台灯\par\vspace{2pt}
-    \textbf{核对}\quad 控制物 2/2，场景一致，关联设备覆盖 \\
-    \midrule
-    S02\newline 观影 &
+    纸巾盒、图案杯 &
+    办公\par $J{=}0.86$ &
+    $D$：台灯、窗帘、空调\par
+    配置：台灯、窗帘、空调\par
+    推荐：台灯、空调、窗帘 &
+    控制物 2/2\par
+    场景 $\checkmark$\par
+    首位 $\checkmark$ \\
+    \addlinespace[3pt]
+    S02\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s02.jpg} &
-    \textbf{物体}\quad 准入：图案杯 0.82\par
-    参考：图案杯\par\vspace{2pt}
-    \textbf{场景}\quad 平板播放、遥控器与零食；观影，$J{=}0.81$\par\vspace{2pt}
-    \textbf{设备}\quad 电视、音响、台灯\par
-    序列：电视$\rightarrow$音响$\rightarrow$台灯；首选：音响\par\vspace{2pt}
-    \textbf{核对}\quad 控制物 1/1，场景一致，关联设备覆盖 \\
-    \midrule
-    S03\newline 冥想 &
+    图案杯 &
+    娱乐（观影）\par $J{=}0.81$ &
+    $D$：电视、音响、台灯\par
+    推荐首位：电视 &
+    控制物 1/1\par
+    场景 $\checkmark$\par
+    首位 $\times$ \\
+    \addlinespace[3pt]
+    S03\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s03.jpg} &
-    \textbf{物体}\quad 准入：书本 0.78，小摆件 0.72\par
-    参考：书本\par\vspace{2pt}
-    \textbf{场景}\quad 香薰机与合上的书；冥想，$J{=}0.74$\par\vspace{2pt}
-    \textbf{设备}\quad 台灯、香薰机、音响\par
-    序列：台灯$\rightarrow$香薰机$\rightarrow$音响；首选：台灯\par\vspace{2pt}
-    \textbf{核对}\quad 控制物 1/1，场景一致，关联设备覆盖 \\
-    \midrule
-    S04\newline 办公 &
+    书本、小摆件 &
+    冥想\par $J{=}0.74$ &
+    $D$：台灯、香薰机、音响\par
+    推荐首位：台灯 &
+    控制物 1/1\par
+    场景 $\checkmark$\par
+    首位 $\checkmark$ \\
+    \addlinespace[3pt]
+    S04\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s04.jpg} &
-    \textbf{物体}\quad 准入：保温杯 0.84\par
-    参考：保温杯、收纳盒\par\vspace{2pt}
-    \textbf{场景}\quad 电脑、笔记本与笔同置；办公，$J{=}0.88$\par\vspace{2pt}
-    \textbf{设备}\quad 窗帘、台灯、空调\par
-    序列：窗帘$\rightarrow$空调$\rightarrow$台灯；首选：窗帘\par\vspace{2pt}
-    \textbf{核对}\quad 控制物 1/2，场景一致，关联设备覆盖 \\
-    \midrule
-    S05\newline 观影 &
+    保温杯 &
+    办公\par $J{=}0.88$ &
+    $D$：窗帘、台灯、空调\par
+    配置：窗帘、台灯、空调\par
+    推荐：窗帘、空调、台灯 &
+    控制物 1/2\par
+    场景 $\checkmark$\par
+    首位 $\checkmark$ \\
+    \addlinespace[3pt]
+    S05\par\vspace{1pt}
     \includegraphics[width=\linewidth]{tab37-s05.jpg} &
-    \textbf{物体}\quad 准入：纸巾盒 0.89，饮料罐 0.83\par
-    参考：纸巾盒、饮料罐\par\vspace{2pt}
-    \textbf{场景}\quad 游戏手柄、饮料与零食；观影，$J{=}0.79$\par\vspace{2pt}
-    \textbf{设备}\quad 电视、音响、吸顶灯\par
-    序列：电视$\rightarrow$音响；首选：吸顶灯\par\vspace{2pt}
-    \textbf{核对}\quad 控制物 2/2，场景一致，关联设备未覆盖 \\
-\end{longtable}}
+    纸巾盒、饮料罐 &
+    娱乐（观影）\par $J{=}0.79$ &
+    $D$：电视、音响、吸顶灯\par
+    推荐：电视、音响 &
+    控制物 2/2\par
+    场景 $\checkmark$\par
+    首位 $\times$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 系统以场景图像完成场景匹配，以场景—设备关联表确定设备集合$D$，并按式~\eqref{eq:3-route}~计算推荐序列。时间线索与设备状态进入$R_t(d)$。
 
