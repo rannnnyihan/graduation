@@ -568,22 +568,22 @@ D <- 场景-设备关联表[c*]
 
 \subsection{场景与设备关联}
 
-场景确定后，系统按移动端预设的关联表生成设备集合$D$。控制激活后默认选中当前场景整体，该目标只响应长握，用于切换场景内设备的预设状态，不响应平移。旋转按“当前场景整体—本次推荐序列中的设备”切换，到达末项后返回场景整体；选中设备后，平移调节该设备参数，长握切换该设备开关。办公场景的配置如表~\ref{tab:app-devices}~所示，表中排列顺序即配置优先级$B(d)$。
+场景确定后，系统按移动端预设的关联表生成设备集合$D$。控制激活后默认选中当前场景整体，该目标只响应长握，用于切换场景内设备的预设状态，不响应平移。旋转按“当前场景整体—本次推荐序列中的设备”切换，到达末项后返回场景整体；选中设备后，平移调节该设备参数，长握切换该设备开关。办公场景的设备关联与参数映射如表~\ref{tab:app-devices}~所示。设备的基础优先级用于推荐序列计算，场景整体作为控制激活后的默认目标，不参与设备排序。表中1--4为基础优先级名次，名次越前，用户配置的优先级越高；该名次确定$B(d)$的相对大小，不直接作为式~\eqref{eq:3-route}~的得分代入。
 
 \begin{table}[!htb]
   \centering
   \zihao{5}\renewcommand{\arraystretch}{1.25}
   \bicaption{办公场景的设备关联与参数映射}{Device association and parameter mapping in the office scene}
   \label{tab:app-devices}
-  \begin{tabular}{@{}>{\centering\arraybackslash}p{1.6cm}p{2.4cm}p{3.6cm}p{6.4cm}@{}}
+  \begin{tabular}{@{}>{\centering\arraybackslash}p{2.2cm}p{2.6cm}p{3.2cm}p{6.0cm}@{}}
     \toprule
-    \textbf{切换顺序} & \textbf{控制目标} & \textbf{平移调节参数} & \textbf{映射方式} \\
+    \textbf{基础优先级} & \textbf{控制目标} & \textbf{平移调节参数} & \textbf{映射方式} \\
     \midrule
-    1 & 办公场景 & — & 长握切换场景内设备的预设状态 \\
-    2 & 台灯 & 亮度 & 连续映射 \\
-    3 & 吊灯 & 亮度 & 连续映射 \\
-    4 & 加湿器 & 湿度档位 & 分级阈值切换 \\
-    5 & 窗帘机 & 开合度 & 连续映射 \\
+    — & 办公场景整体 & — & 长握切换场景内设备的预设状态 \\
+    1 & 台灯 & 亮度 & 连续映射 \\
+    2 & 吊灯 & 亮度 & 连续映射 \\
+    3 & 加湿器 & 运行档位 & 分级阈值切换 \\
+    4 & 窗帘机 & 开合度 & 连续映射 \\
     \bottomrule
   \end{tabular}
 \end{table}
