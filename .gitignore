@@ -15,3 +15,6 @@
 *.pdf
 .thesis-import.json
 .image-manifest.json
+opendesign/
+figures/fig-4-04-draft/
+figures/principle/
